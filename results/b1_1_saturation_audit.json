@@ -1,0 +1,303 @@
+{
+  "audit_id": "Stage_B1_1_Prediction_Saturation_Audit",
+  "n_evaluated": 202,
+  "cohort": "202 Frontal CheXpert Validation Chest X-rays",
+  "target_classes_order": [
+    "Atelectasis",
+    "Cardiomegaly",
+    "Consolidation",
+    "Edema",
+    "Pleural Effusion"
+  ],
+  "probability_distributions": {
+    "Atelectasis": {
+      "class_order_index": 0,
+      "pathology": "Atelectasis",
+      "n_samples": 202,
+      "ground_truth_positives": 75,
+      "ground_truth_negatives": 127,
+      "prevalence": 0.3713,
+      "min": 1.0,
+      "max": 1.0,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "percentiles": {
+        "p01": 1.0,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "p99": 1.0
+      },
+      "counts_and_percentages": {
+        "above_0_5_count": 202,
+        "above_0_5_pct": 100.0,
+        "above_0_9_count": 202,
+        "above_0_9_pct": 100.0,
+        "above_0_99_count": 202,
+        "above_0_99_pct": 100.0,
+        "below_0_1_count": 0,
+        "below_0_1_pct": 0.0
+      },
+      "saturation_status": "Complete Saturation at 1.0 (Output Collapse)"
+    },
+    "Cardiomegaly": {
+      "class_order_index": 1,
+      "pathology": "Cardiomegaly",
+      "n_samples": 202,
+      "ground_truth_positives": 66,
+      "ground_truth_negatives": 136,
+      "prevalence": 0.3267,
+      "min": 3.593211e-09,
+      "max": 0.9999894,
+      "mean": 0.371283,
+      "std": 0.415313,
+      "median": 0.085537,
+      "percentiles": {
+        "p01": 0.0,
+        "p05": 1e-06,
+        "p25": 0.000968,
+        "p75": 0.8108,
+        "p95": 0.998683,
+        "p99": 0.999957
+      },
+      "counts_and_percentages": {
+        "above_0_5_count": 75,
+        "above_0_5_pct": 37.13,
+        "above_0_9_count": 47,
+        "above_0_9_pct": 23.27,
+        "above_0_99_count": 25,
+        "above_0_99_pct": 12.38,
+        "below_0_1_count": 102,
+        "below_0_1_pct": 50.5
+      },
+      "saturation_status": "Active Discrimination"
+    },
+    "Consolidation": {
+      "class_order_index": 2,
+      "pathology": "Consolidation",
+      "n_samples": 202,
+      "ground_truth_positives": 32,
+      "ground_truth_negatives": 170,
+      "prevalence": 0.1584,
+      "min": 3.024777e-24,
+      "max": 0.99987733,
+      "mean": 0.066132,
+      "std": 0.21095,
+      "median": 0.0,
+      "percentiles": {
+        "p01": 0.0,
+        "p05": 0.0,
+        "p25": 0.0,
+        "p75": 0.000704,
+        "p95": 0.645386,
+        "p99": 0.988161
+      },
+      "counts_and_percentages": {
+        "above_0_5_count": 11,
+        "above_0_5_pct": 5.45,
+        "above_0_9_count": 8,
+        "above_0_9_pct": 3.96,
+        "above_0_99_count": 2,
+        "above_0_99_pct": 0.99,
+        "below_0_1_count": 180,
+        "below_0_1_pct": 89.11
+      },
+      "saturation_status": "Active Discrimination"
+    },
+    "Edema": {
+      "class_order_index": 3,
+      "pathology": "Edema",
+      "n_samples": 202,
+      "ground_truth_positives": 42,
+      "ground_truth_negatives": 160,
+      "prevalence": 0.2079,
+      "min": 1.0,
+      "max": 1.0,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "percentiles": {
+        "p01": 1.0,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "p99": 1.0
+      },
+      "counts_and_percentages": {
+        "above_0_5_count": 202,
+        "above_0_5_pct": 100.0,
+        "above_0_9_count": 202,
+        "above_0_9_pct": 100.0,
+        "above_0_99_count": 202,
+        "above_0_99_pct": 100.0,
+        "below_0_1_count": 0,
+        "below_0_1_pct": 0.0
+      },
+      "saturation_status": "Complete Saturation at 1.0 (Output Collapse)"
+    },
+    "Pleural Effusion": {
+      "class_order_index": 4,
+      "pathology": "Pleural Effusion",
+      "n_samples": 202,
+      "ground_truth_positives": 64,
+      "ground_truth_negatives": 138,
+      "prevalence": 0.3168,
+      "min": 1.0,
+      "max": 1.0,
+      "mean": 1.0,
+      "std": 0.0,
+      "median": 1.0,
+      "percentiles": {
+        "p01": 1.0,
+        "p05": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0,
+        "p99": 1.0
+      },
+      "counts_and_percentages": {
+        "above_0_5_count": 202,
+        "above_0_5_pct": 100.0,
+        "above_0_9_count": 202,
+        "above_0_9_pct": 100.0,
+        "above_0_99_count": 202,
+        "above_0_99_pct": 100.0,
+        "below_0_1_count": 0,
+        "below_0_1_pct": 0.0
+      },
+      "saturation_status": "Complete Saturation at 1.0 (Output Collapse)"
+    }
+  },
+  "label_consistency_verification": {
+    "total_rows": 202,
+    "missing_values_in_predictions": 0,
+    "missing_values_in_ground_truth": 0,
+    "unique_ground_truth_values": {
+      "Atelectasis": [
+        0,
+        1
+      ],
+      "Cardiomegaly": [
+        1,
+        0
+      ],
+      "Consolidation": [
+        0,
+        1
+      ],
+      "Edema": [
+        0,
+        1
+      ],
+      "Pleural Effusion": [
+        0,
+        1
+      ]
+    },
+    "probabilities_within_0_1_range": true
+  },
+  "confusion_matrix_verification": {
+    "Atelectasis": {
+      "TP": 75,
+      "FP": 127,
+      "TN": 0,
+      "FN": 0,
+      "total_consistent": true
+    },
+    "Cardiomegaly": {
+      "TP": 38,
+      "FP": 37,
+      "TN": 99,
+      "FN": 28,
+      "total_consistent": true
+    },
+    "Consolidation": {
+      "TP": 6,
+      "FP": 5,
+      "TN": 165,
+      "FN": 26,
+      "total_consistent": true
+    },
+    "Edema": {
+      "TP": 42,
+      "FP": 160,
+      "TN": 0,
+      "FN": 0,
+      "total_consistent": true
+    },
+    "Pleural Effusion": {
+      "TP": 64,
+      "FP": 138,
+      "TN": 0,
+      "FN": 0,
+      "total_consistent": true
+    }
+  },
+  "model_weights_and_gradient_audit": {
+    "Atelectasis": {
+      "bias": 0.06768599897623062,
+      "kernel_norm": 1.9670870304107666,
+      "kernel_mean": 0.04039200022816658,
+      "kernel_min": -0.06060200184583664,
+      "kernel_max": 0.16866500675678253,
+      "rmsprop_bias_rms": 8.33776054449158e-18,
+      "rmsprop_mean_kernel_rms": 1.5324207407453257e-18,
+      "rmsprop_max_kernel_rms": 1.7180410297317356e-16
+    },
+    "Cardiomegaly": {
+      "bias": 0.41753101348876953,
+      "kernel_norm": 11.667217254638672,
+      "kernel_mean": 0.08808600157499313,
+      "kernel_min": -1.521828055381775,
+      "kernel_max": 1.0880049467086792,
+      "rmsprop_bias_rms": 2.443291486997623e-05,
+      "rmsprop_mean_kernel_rms": 2.019787825702224e-05,
+      "rmsprop_max_kernel_rms": 0.0012740056263282895
+    },
+    "Consolidation": {
+      "bias": 0.5540990233421326,
+      "kernel_norm": 13.66472053527832,
+      "kernel_mean": 0.0730070024728775,
+      "kernel_min": -1.9847209453582764,
+      "kernel_max": 1.0735909938812256,
+      "rmsprop_bias_rms": 1.2082799003110267e-05,
+      "rmsprop_mean_kernel_rms": 1.015413181448821e-05,
+      "rmsprop_max_kernel_rms": 0.0009936346905305982
+    },
+    "Edema": {
+      "bias": 0.07813999801874161,
+      "kernel_norm": 1.9761769771575928,
+      "kernel_mean": 0.03981199860572815,
+      "kernel_min": -0.0643950030207634,
+      "kernel_max": 0.19197799265384674,
+      "rmsprop_bias_rms": 3.151675924346263e-17,
+      "rmsprop_mean_kernel_rms": 5.7900140657358964e-18,
+      "rmsprop_max_kernel_rms": 6.49340486623271e-16
+    },
+    "Pleural Effusion": {
+      "bias": 0.061767999082803726,
+      "kernel_norm": 1.9341150522232056,
+      "kernel_mean": 0.037721000611782074,
+      "kernel_min": -0.057555001229047775,
+      "kernel_max": 0.15316200256347656,
+      "rmsprop_bias_rms": 4.263421225996313e-17,
+      "rmsprop_mean_kernel_rms": 7.833155555415856e-18,
+      "rmsprop_max_kernel_rms": 8.784046124008763e-16
+    }
+  },
+  "diagnostic_conclusion": {
+    "nature_of_saturation": "Model-Output Collapse (Sigmoid Saturation & Vanishing Gradients during Kaggle B0 Training)",
+    "evidence_summary": [
+      "Atelectasis, Edema, and Pleural Effusion probabilities are 100% clustered at exactly 1.000000 across all 202 validation images.",
+      "Feature extractor GlobalAveragePooling2D outputs are strictly non-negative (ReLU activations) with sum approx 375 across 1024 channels.",
+      "For Atelectasis, Edema, and Pleural Effusion, the Dense weights have a positive mean (~0.04), producing pre-sigmoid logits of +20 to +28 for all images.",
+      "Sigmoid activation saturates for logits > 16.0 (sigmoid(z) = 1.0 in float32 arithmetic).",
+      "Optimizer inspection proves that RMSprop gradient accumulators for these three classes are near machine zero (10^-17 to 10^-18), compared to 10^-5 for Cardiomegaly and Consolidation.",
+      "This conclusively demonstrates that the model collapsed into saturation early in B0 Kaggle training and stopped learning for these three classes, while continuing to learn for Cardiomegaly and Consolidation.",
+      "Preprocessing, image loading, RGB conversion, 224x224 resizing, 1/255 rescaling, and checkpoint integrity were verified as 100% consistent with B0."
+    ]
+  }
+}

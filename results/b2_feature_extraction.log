@@ -1,0 +1,258 @@
+==================================================================
+   FARMUR-CXR: CHUNKED FEATURE EXTRACTION PIPELINE (STAGE B2)    
+==================================================================
+Model Checkpoint:  /Users/aady/Documents/Suvasini Mam Project/Project minor/FARMUR_CXR_B0_Backup/FARMUR_CXR_B0.keras
+Split Table:       /Users/aady/Documents/Minor antigrav/data/splits/b2_train_val_split.csv
+Batch Size:        16
+Chunk Size:        2500
+Execution Mode:    LIVE EXECUTION
+==================================================================
+
+[1/4] Loading patient split alignment table...
+      Verified 191,027 frontal image rows.
+      Train: 162,155 | Internal Val: 28,872
+
+[2/4] Verifying B0 model and feature extractor...
+[Verification] Checkpoint verified: SHA256 matches expected (57be0e1788950e49...)
+[Metadata] Computing cryptographic checksums for reproducibility...
+
+[3/4] Initializing HDF5 storage manager and verifying resume state...
+[Manifest] Loaded existing manifest: 0/191027 samples completed.
+[HDF5] Creating new pre-allocated dataset container: /Users/aady/Documents/Minor antigrav/data/features/b2_densenet121_features.h5
+[HDF5] Pre-allocated datasets and embedded reproducibility metadata successfully.
+      Total Chunks: 77 | Resume Chunk: 0
+
+[4/4] Starting chunked extraction from chunk 0 of 77...
+
+--- Chunk  1/77 (Samples 0 to 2,500 | N=2500) ---
+    Committed Chunk 1 | Time: 102.2s (24.5 img/s) | Progress: 1.31% | RSS: 976.8 MB | ETA: 2.14h
+
+--- Chunk  2/77 (Samples 2,500 to 5,000 | N=2500) ---
+    Committed Chunk 2 | Time: 106.9s (23.4 img/s) | Progress: 2.62% | RSS: 976.8 MB | ETA: 2.16h
+
+--- Chunk  3/77 (Samples 5,000 to 7,500 | N=2500) ---
+    Committed Chunk 3 | Time: 107.2s (23.3 img/s) | Progress: 3.93% | RSS: 976.8 MB | ETA: 2.15h
+
+--- Chunk  4/77 (Samples 7,500 to 10,000 | N=2500) ---
+    Committed Chunk 4 | Time: 108.4s (23.1 img/s) | Progress: 5.23% | RSS: 976.8 MB | ETA: 2.14h
+
+--- Chunk  5/77 (Samples 10,000 to 12,500 | N=2500) ---
+    Committed Chunk 5 | Time: 109.6s (22.8 img/s) | Progress: 6.54% | RSS: 976.8 MB | ETA: 2.12h
+
+--- Chunk  6/77 (Samples 12,500 to 15,000 | N=2500) ---
+    Committed Chunk 6 | Time: 109.7s (22.8 img/s) | Progress: 7.85% | RSS: 976.8 MB | ETA: 2.10h
+
+--- Chunk  7/77 (Samples 15,000 to 17,500 | N=2500) ---
+    Committed Chunk 7 | Time: 110.7s (22.6 img/s) | Progress: 9.16% | RSS: 976.8 MB | ETA: 2.08h
+
+--- Chunk  8/77 (Samples 17,500 to 20,000 | N=2500) ---
+    Committed Chunk 8 | Time: 111.3s (22.5 img/s) | Progress: 10.47% | RSS: 976.8 MB | ETA: 2.06h
+
+--- Chunk  9/77 (Samples 20,000 to 22,500 | N=2500) ---
+    Committed Chunk 9 | Time: 111.6s (22.4 img/s) | Progress: 11.78% | RSS: 976.8 MB | ETA: 2.03h
+
+--- Chunk 10/77 (Samples 22,500 to 25,000 | N=2500) ---
+    Committed Chunk 10 | Time: 111.5s (22.4 img/s) | Progress: 13.09% | RSS: 976.8 MB | ETA: 2.01h
+
+--- Chunk 11/77 (Samples 25,000 to 27,500 | N=2500) ---
+    Committed Chunk 11 | Time: 111.9s (22.3 img/s) | Progress: 14.40% | RSS: 976.8 MB | ETA: 1.98h
+
+--- Chunk 12/77 (Samples 27,500 to 30,000 | N=2500) ---
+    Committed Chunk 12 | Time: 111.1s (22.5 img/s) | Progress: 15.70% | RSS: 976.8 MB | ETA: 1.96h
+
+--- Chunk 13/77 (Samples 30,000 to 32,500 | N=2500) ---
+    Committed Chunk 13 | Time: 113.1s (22.1 img/s) | Progress: 17.01% | RSS: 976.8 MB | ETA: 1.93h
+
+--- Chunk 14/77 (Samples 32,500 to 35,000 | N=2500) ---
+    Committed Chunk 14 | Time: 114.0s (21.9 img/s) | Progress: 18.32% | RSS: 976.8 MB | ETA: 1.91h
+
+--- Chunk 15/77 (Samples 35,000 to 37,500 | N=2500) ---
+    Committed Chunk 15 | Time: 113.2s (22.1 img/s) | Progress: 19.63% | RSS: 976.8 MB | ETA: 1.88h
+
+--- Chunk 16/77 (Samples 37,500 to 40,000 | N=2500) ---
+    Committed Chunk 16 | Time: 115.2s (21.7 img/s) | Progress: 20.94% | RSS: 976.8 MB | ETA: 1.85h
+
+--- Chunk 17/77 (Samples 40,000 to 42,500 | N=2500) ---
+    Committed Chunk 17 | Time: 123.9s (20.2 img/s) | Progress: 22.25% | RSS: 976.8 MB | ETA: 1.84h
+
+--- Chunk 18/77 (Samples 42,500 to 45,000 | N=2500) ---
+    Committed Chunk 18 | Time: 115.6s (21.6 img/s) | Progress: 23.56% | RSS: 976.8 MB | ETA: 1.81h
+
+--- Chunk 19/77 (Samples 45,000 to 47,500 | N=2500) ---
+    Committed Chunk 19 | Time: 112.3s (22.3 img/s) | Progress: 24.87% | RSS: 976.8 MB | ETA: 1.78h
+
+--- Chunk 20/77 (Samples 47,500 to 50,000 | N=2500) ---
+    Committed Chunk 20 | Time: 111.9s (22.3 img/s) | Progress: 26.17% | RSS: 976.8 MB | ETA: 1.75h
+
+--- Chunk 21/77 (Samples 50,000 to 52,500 | N=2500) ---
+    Committed Chunk 21 | Time: 113.1s (22.1 img/s) | Progress: 27.48% | RSS: 976.8 MB | ETA: 1.72h
+
+--- Chunk 22/77 (Samples 52,500 to 55,000 | N=2500) ---
+    Committed Chunk 22 | Time: 114.8s (21.8 img/s) | Progress: 28.79% | RSS: 976.8 MB | ETA: 1.69h
+
+--- Chunk 23/77 (Samples 55,000 to 57,500 | N=2500) ---
+    Committed Chunk 23 | Time: 115.1s (21.7 img/s) | Progress: 30.10% | RSS: 976.8 MB | ETA: 1.66h
+
+--- Chunk 24/77 (Samples 57,500 to 60,000 | N=2500) ---
+    Committed Chunk 24 | Time: 114.9s (21.8 img/s) | Progress: 31.41% | RSS: 976.8 MB | ETA: 1.63h
+
+--- Chunk 25/77 (Samples 60,000 to 62,500 | N=2500) ---
+    Committed Chunk 25 | Time: 114.4s (21.9 img/s) | Progress: 32.72% | RSS: 976.8 MB | ETA: 1.60h
+
+--- Chunk 26/77 (Samples 62,500 to 65,000 | N=2500) ---
+    Committed Chunk 26 | Time: 114.6s (21.8 img/s) | Progress: 34.03% | RSS: 976.8 MB | ETA: 1.57h
+
+--- Chunk 27/77 (Samples 65,000 to 67,500 | N=2500) ---
+    Committed Chunk 27 | Time: 115.0s (21.7 img/s) | Progress: 35.34% | RSS: 976.8 MB | ETA: 1.54h
+
+--- Chunk 28/77 (Samples 67,500 to 70,000 | N=2500) ---
+    Committed Chunk 28 | Time: 118.6s (21.1 img/s) | Progress: 36.64% | RSS: 976.8 MB | ETA: 1.51h
+
+--- Chunk 29/77 (Samples 70,000 to 72,500 | N=2500) ---
+    Committed Chunk 29 | Time: 128.6s (19.4 img/s) | Progress: 37.95% | RSS: 976.8 MB | ETA: 1.49h
+
+--- Chunk 30/77 (Samples 72,500 to 75,000 | N=2500) ---
+    Committed Chunk 30 | Time: 113.6s (22.0 img/s) | Progress: 39.26% | RSS: 976.8 MB | ETA: 1.46h
+
+--- Chunk 31/77 (Samples 75,000 to 77,500 | N=2500) ---
+    Committed Chunk 31 | Time: 114.5s (21.8 img/s) | Progress: 40.57% | RSS: 976.8 MB | ETA: 1.43h
+
+--- Chunk 32/77 (Samples 77,500 to 80,000 | N=2500) ---
+    Committed Chunk 32 | Time: 117.7s (21.2 img/s) | Progress: 41.88% | RSS: 976.8 MB | ETA: 1.40h
+
+--- Chunk 33/77 (Samples 80,000 to 82,500 | N=2500) ---
+    Committed Chunk 33 | Time: 115.5s (21.6 img/s) | Progress: 43.19% | RSS: 976.8 MB | ETA: 1.37h
+
+--- Chunk 34/77 (Samples 82,500 to 85,000 | N=2500) ---
+    Committed Chunk 34 | Time: 115.1s (21.7 img/s) | Progress: 44.50% | RSS: 976.8 MB | ETA: 1.34h
+
+--- Chunk 35/77 (Samples 85,000 to 87,500 | N=2500) ---
+    Committed Chunk 35 | Time: 115.4s (21.7 img/s) | Progress: 45.81% | RSS: 976.8 MB | ETA: 1.31h
+
+--- Chunk 36/77 (Samples 87,500 to 90,000 | N=2500) ---
+    Committed Chunk 36 | Time: 115.6s (21.6 img/s) | Progress: 47.11% | RSS: 976.8 MB | ETA: 1.27h
+
+--- Chunk 37/77 (Samples 90,000 to 92,500 | N=2500) ---
+    Committed Chunk 37 | Time: 115.3s (21.7 img/s) | Progress: 48.42% | RSS: 976.8 MB | ETA: 1.24h
+
+--- Chunk 38/77 (Samples 92,500 to 95,000 | N=2500) ---
+    Committed Chunk 38 | Time: 123.3s (20.3 img/s) | Progress: 49.73% | RSS: 976.8 MB | ETA: 1.22h
+
+--- Chunk 39/77 (Samples 95,000 to 97,500 | N=2500) ---
+    Committed Chunk 39 | Time: 113.2s (22.1 img/s) | Progress: 51.04% | RSS: 976.8 MB | ETA: 1.18h
+
+--- Chunk 40/77 (Samples 97,500 to 100,000 | N=2500) ---
+    Committed Chunk 40 | Time: 110.8s (22.6 img/s) | Progress: 52.35% | RSS: 976.8 MB | ETA: 1.15h
+
+--- Chunk 41/77 (Samples 100,000 to 102,500 | N=2500) ---
+    Committed Chunk 41 | Time: 111.6s (22.4 img/s) | Progress: 53.66% | RSS: 976.8 MB | ETA: 1.12h
+
+--- Chunk 42/77 (Samples 102,500 to 105,000 | N=2500) ---
+    Committed Chunk 42 | Time: 100.9s (24.8 img/s) | Progress: 54.97% | RSS: 976.8 MB | ETA: 1.08h
+
+--- Chunk 43/77 (Samples 105,000 to 107,500 | N=2500) ---
+    Committed Chunk 43 | Time: 97.8s (25.6 img/s) | Progress: 56.27% | RSS: 976.8 MB | ETA: 1.05h
+
+--- Chunk 44/77 (Samples 107,500 to 110,000 | N=2500) ---
+    Committed Chunk 44 | Time: 98.4s (25.4 img/s) | Progress: 57.58% | RSS: 976.8 MB | ETA: 1.01h
+
+--- Chunk 45/77 (Samples 110,000 to 112,500 | N=2500) ---
+    Committed Chunk 45 | Time: 96.9s (25.8 img/s) | Progress: 58.89% | RSS: 976.8 MB | ETA: 0.98h
+
+--- Chunk 46/77 (Samples 112,500 to 115,000 | N=2500) ---
+    Committed Chunk 46 | Time: 100.5s (24.9 img/s) | Progress: 60.20% | RSS: 976.8 MB | ETA: 0.95h
+
+--- Chunk 47/77 (Samples 115,000 to 117,500 | N=2500) ---
+    Committed Chunk 47 | Time: 97.4s (25.7 img/s) | Progress: 61.51% | RSS: 976.8 MB | ETA: 0.91h
+
+--- Chunk 48/77 (Samples 117,500 to 120,000 | N=2500) ---
+    Committed Chunk 48 | Time: 97.7s (25.6 img/s) | Progress: 62.82% | RSS: 976.8 MB | ETA: 0.88h
+
+--- Chunk 49/77 (Samples 120,000 to 122,500 | N=2500) ---
+    Committed Chunk 49 | Time: 96.8s (25.8 img/s) | Progress: 64.13% | RSS: 976.8 MB | ETA: 0.85h
+
+--- Chunk 50/77 (Samples 122,500 to 125,000 | N=2500) ---
+    Committed Chunk 50 | Time: 96.3s (26.0 img/s) | Progress: 65.44% | RSS: 976.8 MB | ETA: 0.81h
+
+--- Chunk 51/77 (Samples 125,000 to 127,500 | N=2500) ---
+    Committed Chunk 51 | Time: 96.3s (26.0 img/s) | Progress: 66.74% | RSS: 976.8 MB | ETA: 0.78h
+
+--- Chunk 52/77 (Samples 127,500 to 130,000 | N=2500) ---
+    Committed Chunk 52 | Time: 96.1s (26.0 img/s) | Progress: 68.05% | RSS: 976.8 MB | ETA: 0.75h
+
+--- Chunk 53/77 (Samples 130,000 to 132,500 | N=2500) ---
+    Committed Chunk 53 | Time: 96.2s (26.0 img/s) | Progress: 69.36% | RSS: 976.8 MB | ETA: 0.72h
+
+--- Chunk 54/77 (Samples 132,500 to 135,000 | N=2500) ---
+    Committed Chunk 54 | Time: 96.9s (25.8 img/s) | Progress: 70.67% | RSS: 976.8 MB | ETA: 0.68h
+
+--- Chunk 55/77 (Samples 135,000 to 137,500 | N=2500) ---
+    Committed Chunk 55 | Time: 97.1s (25.7 img/s) | Progress: 71.98% | RSS: 976.8 MB | ETA: 0.65h
+
+--- Chunk 56/77 (Samples 137,500 to 140,000 | N=2500) ---
+    Committed Chunk 56 | Time: 97.2s (25.7 img/s) | Progress: 73.29% | RSS: 976.8 MB | ETA: 0.62h
+
+--- Chunk 57/77 (Samples 140,000 to 142,500 | N=2500) ---
+    Committed Chunk 57 | Time: 96.1s (26.0 img/s) | Progress: 74.60% | RSS: 976.8 MB | ETA: 0.59h
+
+--- Chunk 58/77 (Samples 142,500 to 145,000 | N=2500) ---
+    Committed Chunk 58 | Time: 96.1s (26.0 img/s) | Progress: 75.91% | RSS: 976.8 MB | ETA: 0.56h
+
+--- Chunk 59/77 (Samples 145,000 to 147,500 | N=2500) ---
+    Committed Chunk 59 | Time: 96.3s (26.0 img/s) | Progress: 77.21% | RSS: 976.8 MB | ETA: 0.53h
+
+--- Chunk 60/77 (Samples 147,500 to 150,000 | N=2500) ---
+    Committed Chunk 60 | Time: 96.1s (26.0 img/s) | Progress: 78.52% | RSS: 976.8 MB | ETA: 0.49h
+
+--- Chunk 61/77 (Samples 150,000 to 152,500 | N=2500) ---
+    Committed Chunk 61 | Time: 96.6s (25.9 img/s) | Progress: 79.83% | RSS: 976.8 MB | ETA: 0.46h
+
+--- Chunk 62/77 (Samples 152,500 to 155,000 | N=2500) ---
+    Committed Chunk 62 | Time: 96.5s (25.9 img/s) | Progress: 81.14% | RSS: 976.8 MB | ETA: 0.43h
+
+--- Chunk 63/77 (Samples 155,000 to 157,500 | N=2500) ---
+    Committed Chunk 63 | Time: 96.1s (26.0 img/s) | Progress: 82.45% | RSS: 976.8 MB | ETA: 0.40h
+
+--- Chunk 64/77 (Samples 157,500 to 160,000 | N=2500) ---
+    Committed Chunk 64 | Time: 96.5s (25.9 img/s) | Progress: 83.76% | RSS: 976.8 MB | ETA: 0.37h
+
+--- Chunk 65/77 (Samples 160,000 to 162,500 | N=2500) ---
+    Committed Chunk 65 | Time: 96.1s (26.0 img/s) | Progress: 85.07% | RSS: 976.8 MB | ETA: 0.34h
+
+--- Chunk 66/77 (Samples 162,500 to 165,000 | N=2500) ---
+    Committed Chunk 66 | Time: 96.1s (26.0 img/s) | Progress: 86.38% | RSS: 976.8 MB | ETA: 0.31h
+
+--- Chunk 67/77 (Samples 165,000 to 167,500 | N=2500) ---
+    Committed Chunk 67 | Time: 96.2s (26.0 img/s) | Progress: 87.68% | RSS: 976.8 MB | ETA: 0.28h
+
+--- Chunk 68/77 (Samples 167,500 to 170,000 | N=2500) ---
+    Committed Chunk 68 | Time: 96.4s (25.9 img/s) | Progress: 88.99% | RSS: 976.8 MB | ETA: 0.25h
+
+--- Chunk 69/77 (Samples 170,000 to 172,500 | N=2500) ---
+    Committed Chunk 69 | Time: 96.8s (25.8 img/s) | Progress: 90.30% | RSS: 976.8 MB | ETA: 0.22h
+
+--- Chunk 70/77 (Samples 172,500 to 175,000 | N=2500) ---
+    Committed Chunk 70 | Time: 96.5s (25.9 img/s) | Progress: 91.61% | RSS: 976.8 MB | ETA: 0.19h
+
+--- Chunk 71/77 (Samples 175,000 to 177,500 | N=2500) ---
+    Committed Chunk 71 | Time: 96.1s (26.0 img/s) | Progress: 92.92% | RSS: 976.8 MB | ETA: 0.16h
+
+--- Chunk 72/77 (Samples 177,500 to 180,000 | N=2500) ---
+    Committed Chunk 72 | Time: 96.5s (25.9 img/s) | Progress: 94.23% | RSS: 976.8 MB | ETA: 0.13h
+
+--- Chunk 73/77 (Samples 180,000 to 182,500 | N=2500) ---
+    Committed Chunk 73 | Time: 96.8s (25.8 img/s) | Progress: 95.54% | RSS: 976.8 MB | ETA: 0.10h
+
+--- Chunk 74/77 (Samples 182,500 to 185,000 | N=2500) ---
+    Committed Chunk 74 | Time: 99.2s (25.2 img/s) | Progress: 96.84% | RSS: 976.8 MB | ETA: 0.07h
+
+--- Chunk 75/77 (Samples 185,000 to 187,500 | N=2500) ---
+    Committed Chunk 75 | Time: 100.4s (24.9 img/s) | Progress: 98.15% | RSS: 976.8 MB | ETA: 0.04h
+
+--- Chunk 76/77 (Samples 187,500 to 190,000 | N=2500) ---
+    Committed Chunk 76 | Time: 97.4s (25.7 img/s) | Progress: 99.46% | RSS: 976.8 MB | ETA: 0.01h
+
+--- Chunk 77/77 (Samples 190,000 to 191,027 | N=1027) ---
+    Committed Chunk 77 | Time: 39.7s (25.9 img/s) | Progress: 100.00% | RSS: 976.8 MB | ETA: 0.00h
+
+[Status] Feature extraction run completed.

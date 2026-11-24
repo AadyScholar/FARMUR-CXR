@@ -1,0 +1,32 @@
+{
+  "checkpoint_version": 2,
+  "commit_status": "COMMITTED",
+  "arm": "b2_a",
+  "seed": 43,
+  "global_step": 20270,
+  "completed_updates": 20270,
+  "next_step_index": 20270,
+  "epoch": 2.0,
+  "epoch_idx": 3,
+  "batch_idx_in_epoch": 0,
+  "batches_per_epoch": 10135,
+  "optimizer_iterations": 20270,
+  "weights_file": "b2_a_seed43_step20270.weights.h5",
+  "weights_sha256": "141676e39efa3a7cbdcd1393873509c0e806cc3553bd0139dae85c04963da224",
+  "optimizer_file": "b2_a_seed43_step20270.optimizer.npz",
+  "optimizer_sha256": "fb21fe8e9b620ede3b478ef46a19cd1e763b1beb596d42beda3380c9921d3b08",
+  "timestamp": "2026-11-17T23:50:36",
+  "weight_norms": {
+    "kernel_norm": 13.012085914611816,
+    "bias_norm": 0.5346295833587646,
+    "kernel_rms_norm": 0.0006001197616569698,
+    "bias_rms_norm": 6.692521310469601e-06
+  },
+  "evaluation_summary": {
+    "macro_auc_logit": 0.48544976566984993,
+    "macro_auc_prob": 0.5214116291234816,
+    "macro_f1": 0.37740091395585784,
+    "macro_soft_f1_cost": 0.6226277351379395,
+    "val_bce_loss": 13.576385498046875
+  }
+}

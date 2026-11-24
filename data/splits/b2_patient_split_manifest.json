@@ -1,0 +1,57 @@
+{
+  "manifest_id": "b2_patient_split_manifest",
+  "description": "Deterministic patient-level train/internal-validation split for CheXpert frontal training images",
+  "random_seed": 42,
+  "split_ratio": {
+    "train_patient_ratio": 0.85,
+    "val_patient_ratio": 0.15
+  },
+  "counts": {
+    "total_frontal_images": 191027,
+    "train_images": 162155,
+    "val_images": 28872,
+    "total_unique_patients": 64534,
+    "train_patients": 54854,
+    "val_patients": 9680
+  },
+  "disjointness_verified": true,
+  "overlapping_patients": 0,
+  "label_policy": "B0 mixed (Atelectasis/Cardiomegaly uncertain->1; Consolidation/Edema/Effusion uncertain->0)",
+  "prevalence_statistics": {
+    "Atelectasis": {
+      "train_positives": 50550,
+      "train_prevalence": 0.3117,
+      "val_positives": 9033,
+      "val_prevalence": 0.3129,
+      "prevalence_delta": 0.0011
+    },
+    "Cardiomegaly": {
+      "train_positives": 25625,
+      "train_prevalence": 0.158,
+      "val_positives": 4467,
+      "val_prevalence": 0.1547,
+      "prevalence_delta": -0.0033
+    },
+    "Consolidation": {
+      "train_positives": 10927,
+      "train_prevalence": 0.0674,
+      "val_positives": 2056,
+      "val_prevalence": 0.0712,
+      "prevalence_delta": 0.0038
+    },
+    "Edema": {
+      "train_positives": 42403,
+      "train_prevalence": 0.2615,
+      "val_positives": 7272,
+      "val_prevalence": 0.2519,
+      "prevalence_delta": -0.0096
+    },
+    "Pleural Effusion": {
+      "train_positives": 65046,
+      "train_prevalence": 0.4011,
+      "val_positives": 11853,
+      "val_prevalence": 0.4105,
+      "prevalence_delta": 0.0094
+    }
+  }
+}

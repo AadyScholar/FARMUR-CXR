@@ -1,0 +1,340 @@
+{
+  "benchmark_id": "20_batch_computational_timing_benchmark",
+  "timestamp": "2026-11-17T14:58:18",
+  "hardware_environment": {
+    "platform": "darwin",
+    "architecture": "Apple M1 (arm64)",
+    "memory_gb": 8.0,
+    "python_version": "3.11.18",
+    "tensorflow_version": "2.21.0",
+    "keras_version": "2.21.0"
+  },
+  "benchmark_summary": {
+    "n_batches_benchmarked": 20,
+    "batch_size": 16,
+    "total_images_benchmarked": 320,
+    "total_elapsed_benchmark_sec": 11.938,
+    "model_loading_time_sec": 1.267,
+    "warmup_batch": {
+      "prep_sec": 0.024,
+      "fwd_sec": 0.683,
+      "total_sec": 0.708
+    },
+    "per_batch_metrics_sec": {
+      "total_batch_time": {
+        "mean": 0.5968,
+        "std": 0.0725,
+        "median": 0.5586,
+        "min": 0.5315,
+        "max": 0.7777,
+        "p25": 0.5458,
+        "p75": 0.638,
+        "p95": 0.7374
+      },
+      "image_prep_time": {
+        "mean": 0.0191,
+        "std": 0.0063,
+        "median": 0.0174,
+        "min": 0.0157,
+        "max": 0.0451
+      },
+      "forward_pass_time": {
+        "mean": 0.5777,
+        "std": 0.0723,
+        "median": 0.5378,
+        "min": 0.5146,
+        "max": 0.7587
+      }
+    },
+    "per_image_metrics_sec": {
+      "mean_total": 0.0373,
+      "mean_prep": 0.0012,
+      "mean_forward": 0.03611,
+      "throughput_images_per_sec": 26.81
+    },
+    "peak_rss_mb": 876.81,
+    "time_breakdown_percentage": {
+      "prep_and_io_pct": 3.2,
+      "forward_pass_pct": 96.8
+    },
+    "extrapolations": {
+      "full_dataset_frontal_images": 191027,
+      "batch_size": 16,
+      "n_batches_required": 11940,
+      "estimates": {
+        "based_on_mean_batch_time": {
+          "total_seconds": 7125.8,
+          "total_minutes": 118.8,
+          "total_hours": 1.98,
+          "formatted": "1h 58m 45s"
+        },
+        "based_on_median_batch_time": {
+          "total_seconds": 6669.7,
+          "total_minutes": 111.2,
+          "total_hours": 1.85,
+          "formatted": "1h 51m"
+        },
+        "optimistic_lower_bound_min_time": {
+          "total_seconds": 6346.1,
+          "total_hours": 1.76
+        },
+        "conservative_upper_bound_p95_time": {
+          "total_seconds": 8804.6,
+          "total_hours": 2.45
+        },
+        "conservative_with_thermal_throttling_plus_25pct": {
+          "total_seconds": 8907.2,
+          "total_hours": 2.47,
+          "formatted": "2h 28m"
+        }
+      },
+      "extrapolation_assumptions_and_uncertainty": [
+        "Thermal Throttling: The M1 MacBook Air is fanless. Continuous multi-hour computation causes CPU core temperatures to reach thermal limits (~90-100C), inducing passive throttling (~20-30% frequency reduction).",
+        "I/O and File System Caching: The 20-batch benchmark accesses 320 files that may benefit from partial OS buffer caching. Full extraction will read 191,027 distinct files across 65,000+ folders, introducing random SSD seek overhead.",
+        "Memory Constraints: With 8 GB unified memory, holding intermediate tensors across 191k images in memory would cause severe paging/OOM. Chunked streaming to disk is strictly mandatory.",
+        "Single-Threaded Preprocessing: Benchmark uses sequential PIL loading. Python multi-processing (e.g. 2 workers) could reduce prep time slightly, but M1 unified memory bandwidth and RAM limits constrain worker scaling."
+      ]
+    },
+    "disk_space_and_cache_sizing": {
+      "feature_dimensions": [
+        191027,
+        1024
+      ],
+      "feature_dtype": "float32 (4 bytes/element)",
+      "feature_array_raw_size_mb": 746.2,
+      "feature_array_raw_size_gb": 0.729,
+      "labels_array_raw_size_mb": 0.91,
+      "estimated_metadata_mb": 15.0,
+      "estimated_total_cache_file_size_gb": 0.744,
+      "available_disk_space_gb": 98.76,
+      "disk_margin_factor": 132.7,
+      "disk_feasibility": "FEASIBLE"
+    },
+    "feasibility_recommendation": {
+      "recommendation": "HIGHLY RECOMMENDED TO CACHE FEATURES IN CHUNKS",
+      "rationale": "Extracting DenseNet-121 features once across 191,027 images will take an estimated 1h 58m 45s (or ~2h 28m with thermal throttling). The resulting float32 cache requires only 0.744 GB of disk space (available: 98.76 GB, a 132.7x safety margin). Once cached, training a linear classification head (BCE or Soft-F1) will take mere seconds per epoch, enabling hyperparameter tuning and controlled experimentation without repeatedly re-running the 7M-parameter DenseNet backbone."
+    }
+  },
+  "raw_batch_records": [
+    {
+      "batch_index": 1,
+      "n_images": 16,
+      "prep_time_sec": 0.0177,
+      "fwd_time_sec": 0.5298,
+      "total_time_sec": 0.5475,
+      "time_per_image_sec": 0.03422,
+      "prep_per_image_sec": 0.00111,
+      "fwd_per_image_sec": 0.03311,
+      "peak_rss_mb": 822.62
+    },
+    {
+      "batch_index": 2,
+      "n_images": 16,
+      "prep_time_sec": 0.0174,
+      "fwd_time_sec": 0.5434,
+      "total_time_sec": 0.5608,
+      "time_per_image_sec": 0.03505,
+      "prep_per_image_sec": 0.00109,
+      "fwd_per_image_sec": 0.03396,
+      "peak_rss_mb": 823.02
+    },
+    {
+      "batch_index": 3,
+      "n_images": 16,
+      "prep_time_sec": 0.0158,
+      "fwd_time_sec": 0.5547,
+      "total_time_sec": 0.5705,
+      "time_per_image_sec": 0.03565,
+      "prep_per_image_sec": 0.00099,
+      "fwd_per_image_sec": 0.03467,
+      "peak_rss_mb": 823.02
+    },
+    {
+      "batch_index": 4,
+      "n_images": 16,
+      "prep_time_sec": 0.0164,
+      "fwd_time_sec": 0.6167,
+      "total_time_sec": 0.6331,
+      "time_per_image_sec": 0.03957,
+      "prep_per_image_sec": 0.00103,
+      "fwd_per_image_sec": 0.03854,
+      "peak_rss_mb": 823.02
+    },
+    {
+      "batch_index": 5,
+      "n_images": 16,
+      "prep_time_sec": 0.0167,
+      "fwd_time_sec": 0.5207,
+      "total_time_sec": 0.5374,
+      "time_per_image_sec": 0.03359,
+      "prep_per_image_sec": 0.00105,
+      "fwd_per_image_sec": 0.03254,
+      "peak_rss_mb": 823.02
+    },
+    {
+      "batch_index": 6,
+      "n_images": 16,
+      "prep_time_sec": 0.0171,
+      "fwd_time_sec": 0.5271,
+      "total_time_sec": 0.5442,
+      "time_per_image_sec": 0.03401,
+      "prep_per_image_sec": 0.00107,
+      "fwd_per_image_sec": 0.03295,
+      "peak_rss_mb": 823.02
+    },
+    {
+      "batch_index": 7,
+      "n_images": 16,
+      "prep_time_sec": 0.0163,
+      "fwd_time_sec": 0.527,
+      "total_time_sec": 0.5433,
+      "time_per_image_sec": 0.03396,
+      "prep_per_image_sec": 0.00102,
+      "fwd_per_image_sec": 0.03294,
+      "peak_rss_mb": 830.02
+    },
+    {
+      "batch_index": 8,
+      "n_images": 16,
+      "prep_time_sec": 0.0174,
+      "fwd_time_sec": 0.5358,
+      "total_time_sec": 0.5533,
+      "time_per_image_sec": 0.03458,
+      "prep_per_image_sec": 0.00109,
+      "fwd_per_image_sec": 0.03349,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 9,
+      "n_images": 16,
+      "prep_time_sec": 0.0166,
+      "fwd_time_sec": 0.5398,
+      "total_time_sec": 0.5564,
+      "time_per_image_sec": 0.03478,
+      "prep_per_image_sec": 0.00104,
+      "fwd_per_image_sec": 0.03374,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 10,
+      "n_images": 16,
+      "prep_time_sec": 0.0185,
+      "fwd_time_sec": 0.523,
+      "total_time_sec": 0.5415,
+      "time_per_image_sec": 0.03384,
+      "prep_per_image_sec": 0.00115,
+      "fwd_per_image_sec": 0.03269,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 11,
+      "n_images": 16,
+      "prep_time_sec": 0.0181,
+      "fwd_time_sec": 0.5304,
+      "total_time_sec": 0.5485,
+      "time_per_image_sec": 0.03428,
+      "prep_per_image_sec": 0.00113,
+      "fwd_per_image_sec": 0.03315,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 12,
+      "n_images": 16,
+      "prep_time_sec": 0.0451,
+      "fwd_time_sec": 0.5238,
+      "total_time_sec": 0.5689,
+      "time_per_image_sec": 0.03555,
+      "prep_per_image_sec": 0.00282,
+      "fwd_per_image_sec": 0.03274,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 13,
+      "n_images": 16,
+      "prep_time_sec": 0.017,
+      "fwd_time_sec": 0.5146,
+      "total_time_sec": 0.5315,
+      "time_per_image_sec": 0.03322,
+      "prep_per_image_sec": 0.00106,
+      "fwd_per_image_sec": 0.03216,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 14,
+      "n_images": 16,
+      "prep_time_sec": 0.0181,
+      "fwd_time_sec": 0.5283,
+      "total_time_sec": 0.5464,
+      "time_per_image_sec": 0.03415,
+      "prep_per_image_sec": 0.00113,
+      "fwd_per_image_sec": 0.03302,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 15,
+      "n_images": 16,
+      "prep_time_sec": 0.0178,
+      "fwd_time_sec": 0.6348,
+      "total_time_sec": 0.6526,
+      "time_per_image_sec": 0.04079,
+      "prep_per_image_sec": 0.00111,
+      "fwd_per_image_sec": 0.03967,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 16,
+      "n_images": 16,
+      "prep_time_sec": 0.0203,
+      "fwd_time_sec": 0.715,
+      "total_time_sec": 0.7353,
+      "time_per_image_sec": 0.04595,
+      "prep_per_image_sec": 0.00127,
+      "fwd_per_image_sec": 0.04469,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 17,
+      "n_images": 16,
+      "prep_time_sec": 0.0157,
+      "fwd_time_sec": 0.5903,
+      "total_time_sec": 0.606,
+      "time_per_image_sec": 0.03787,
+      "prep_per_image_sec": 0.00098,
+      "fwd_per_image_sec": 0.03689,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 18,
+      "n_images": 16,
+      "prep_time_sec": 0.019,
+      "fwd_time_sec": 0.7587,
+      "total_time_sec": 0.7777,
+      "time_per_image_sec": 0.04861,
+      "prep_per_image_sec": 0.00119,
+      "fwd_per_image_sec": 0.04742,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 19,
+      "n_images": 16,
+      "prep_time_sec": 0.0254,
+      "fwd_time_sec": 0.6885,
+      "total_time_sec": 0.7139,
+      "time_per_image_sec": 0.04462,
+      "prep_per_image_sec": 0.00159,
+      "fwd_per_image_sec": 0.04303,
+      "peak_rss_mb": 876.81
+    },
+    {
+      "batch_index": 20,
+      "n_images": 16,
+      "prep_time_sec": 0.0161,
+      "fwd_time_sec": 0.6516,
+      "total_time_sec": 0.6677,
+      "time_per_image_sec": 0.04173,
+      "prep_per_image_sec": 0.00101,
+      "fwd_per_image_sec": 0.04072,
+      "peak_rss_mb": 876.81
+    }
+  ]
+}

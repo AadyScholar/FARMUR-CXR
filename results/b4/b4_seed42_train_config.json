@@ -1,0 +1,25 @@
+{
+  "experiment": "B4_Seed42_Fast_AT_Pilot",
+  "random_seed": 42,
+  "total_epochs": 2,
+  "batch_size": 16,
+  "total_images": 3200,
+  "total_patients": 1007,
+  "batches_per_epoch": 200,
+  "backbone_path": "/Users/aady/Documents/Suvasini Mam Project/Project minor/FARMUR_CXR_B0_Backup/FARMUR_CXR_B0.keras",
+  "initial_weights_ckpt": "checkpoints/b2/b2_b_seed42_step23880.weights.h5",
+  "initial_weights_sha256": "d4ff77a06bc20604c198687508171faac4e4d65d14559ae8da8eab8da1c84628",
+  "fast_at_hyperparameters": {
+    "eps": 0.01568627450980392,
+    "alpha": 0.0196078431372549,
+    "loss_clean_weight": 0.5,
+    "loss_adv_weight": 0.5,
+    "optimizer": "legacy.RMSprop",
+    "learning_rate": 0.0001
+  },
+  "system_info": {
+    "platform": "macOS Apple Silicon (M1 CPU)",
+    "tensorflow_version": "2.21.0",
+    "keras_version": "2.21.0"
+  }
+}

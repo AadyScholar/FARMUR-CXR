@@ -1,0 +1,480 @@
+{
+  "audit_metadata": {
+    "audit_title": "FARMUR-CXR Stage B3 Independent Scientific Audit",
+    "timestamp": "2026-11-18 11:58:00 IST",
+    "evaluator": "Antigravity Independent Verification Engine",
+    "environment": "Apple Silicon M1 (macOS), Python 3.11.18, TensorFlow 2.21.0",
+    "cohort_size": 2002,
+    "cohort_patients": 660,
+    "seeds_audited": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "audit_1_artifact_integrity": {
+    "status": "VERIFIED",
+    "inventory": {
+      "data/splits/b3_cohort_manifest.json": {
+        "size_bytes": 1954,
+        "sha256": "bbe3450a6daabb1f111aee65bc84c7f2e19773f12205fd1997b90c427636e901",
+        "exists": true
+      },
+      "data/splits/b3_core_cohort_2002.csv": {
+        "size_bytes": 224716,
+        "sha256": "2c1608b9e3b3999b255443a84120fd50f75ec41c2cabdf03c1513f14f05032a6",
+        "exists": true
+      },
+      "logs/b3_evaluation.log": {
+        "size_bytes": 17716,
+        "sha256": "1d7aeb1d9f100bafbfcd2eb90ed85ee653d00872c7c90cfabfc185c9600ce806",
+        "exists": true
+      },
+      "results/b3/b3_b_seed42_metrics.json": {
+        "size_bytes": 11591,
+        "sha256": "a8b40ef37740ba67a2d122f8d3f0825fbb388e4797fccd4e7333683dc976e15f",
+        "exists": true
+      },
+      "results/b3/b3_b_seed42_predictions.csv": {
+        "size_bytes": 595737,
+        "sha256": "134854207fb49ecece21c5a71e6b5878bd2f68eda51cf5403d463d82508d3269",
+        "exists": true
+      },
+      "results/b3/b3_b_seed43_metrics.json": {
+        "size_bytes": 11598,
+        "sha256": "417c33ab53c16dbdd1ff11d7ec46224181c21ead9dfd01bb7159e92e456eaf49",
+        "exists": true
+      },
+      "results/b3/b3_b_seed43_predictions.csv": {
+        "size_bytes": 595881,
+        "sha256": "030c890ca25b8fd56ec174a55dcb852d2e68cfa8eb65805c6c19d6789a3abe95",
+        "exists": true
+      },
+      "results/b3/b3_b_seed44_metrics.json": {
+        "size_bytes": 11594,
+        "sha256": "38685888dcfca8c247a2f25fcb4ef72f9ea9853b9d970604da66b367c546ddf5",
+        "exists": true
+      },
+      "results/b3/b3_b_seed44_predictions.csv": {
+        "size_bytes": 596169,
+        "sha256": "8a01602415f10ca5a2ddadf724f1bd6d39108ad4669cc702d47e0cdaff310f67",
+        "exists": true
+      },
+      "results/b3/b3_b_seed45_metrics.json": {
+        "size_bytes": 11595,
+        "sha256": "71471d80f9edb1efb82a561811a9639e39bafbdbb707f28bab767c2deabff141",
+        "exists": true
+      },
+      "results/b3/b3_b_seed45_predictions.csv": {
+        "size_bytes": 595823,
+        "sha256": "de6ba76f67b630e3020770163c1e19bdf55705d825682c8b73678c39efa63bc3",
+        "exists": true
+      },
+      "results/b3/b3_b_seed46_metrics.json": {
+        "size_bytes": 11591,
+        "sha256": "cdc8bc626d479a456fbcaef535d95018fd5d5d86a0f87c20c04924973547d919",
+        "exists": true
+      },
+      "results/b3/b3_b_seed46_predictions.csv": {
+        "size_bytes": 595812,
+        "sha256": "5f0d5b8993ba817563853bb1a7bff1d2597db662252845e5a07c9450121dd23c",
+        "exists": true
+      },
+      "results/b3/b3_evaluation_manifest.json": {
+        "size_bytes": 2290,
+        "sha256": "80f150301e5561ed7edba170692ee20f2cd7bfd0d8438c37192b3cdf8af7baaa",
+        "exists": true
+      },
+      "results/b3/b3_five_seed_summary.json": {
+        "size_bytes": 68416,
+        "sha256": "e42140421d89fe80595f547750165ed7c3e4470e93f6398713a2d3debc51165f",
+        "exists": true
+      },
+      "results/b3/b3_robustness_baseline_report.md": {
+        "size_bytes": 17588,
+        "sha256": "a59384e5982c15d4dc66616f5436d3ad3bcde4284d8d5a100141d21f055be349",
+        "exists": true
+      },
+      "results/b3/pilot_attack_strength.json": {
+        "size_bytes": 10555,
+        "sha256": "4d8a1c4b4266f0c6691773870dc05d3a6138084ce2f8022d24ef23de18c5d731",
+        "exists": true
+      },
+      "results/b3/pilot_attack_strength_report.md": {
+        "size_bytes": 1597,
+        "sha256": "d3d85578224e5e662f531d895f158681960d10b2ddee9ee7905755c50f0e0188",
+        "exists": true
+      }
+    },
+    "cohort_hash_check": {
+      "expected_sha256": "2c1608b9e3b3999b255443a84120fd50f75ec41c2cabdf03c1513f14f05032a6",
+      "actual_sha256": "2c1608b9e3b3999b255443a84120fd50f75ec41c2cabdf03c1513f14f05032a6",
+      "match": true
+    },
+    "checkpoint_hashes": {
+      "seed_42": {
+        "sha256": "d4ff77a06bc20604c198687508171faac4e4d65d14559ae8da8eab8da1c84628",
+        "match": true
+      },
+      "seed_43": {
+        "sha256": "261e0002bbd218ee78309a74106390c6e00807cf8ae5e7ce8913d8c8e08e03b9",
+        "match": true
+      },
+      "seed_44": {
+        "sha256": "32697fbd6228aac96738a850c5162bd5f957a46e3e2fa42df07cc01af2fc07d3",
+        "match": true
+      },
+      "seed_45": {
+        "sha256": "f7bdafdb99ac6ffe6d1bb07845038450b184c0ac6db1bf7e94c27cea621fec44",
+        "match": true
+      },
+      "seed_46": {
+        "sha256": "35d2c73aec05791bde55371971a4ae934e3ec5458b500bd03d3a912d731579fa",
+        "match": true
+      }
+    },
+    "b0_b2_immutability": {
+      "b2_files_checked": 116,
+      "files_modified_after_b3_launch": 0,
+      "match": true
+    }
+  },
+  "audit_2_independent_metric_recomputation": {
+    "status": "VERIFIED",
+    "total_comparisons": 405,
+    "exact_matches": 391,
+    "discrepant_matches": 14,
+    "discrepancy_explanation": "All 14 differences are restricted to dataset-level mean BCE loss (differences of 0.0002 to 0.0007). In evaluate_b3.py, BCE was recorded as the arithmetic mean of 126 batch losses (unweighted batch mean, giving equal weight 1/126 to the final 2-sample remainder batch). Independent recalculation using sample-weighted mean (2/2002 weight for remainder) accounts for the tiny delta. All 391 ROC-AUC, PR-AUC, F1, sensitivity, specificity, and subgroup metrics matched exactly (< 1e-4)."
+  },
+  "audit_3_labels_and_score_direction": {
+    "status": "VERIFIED",
+    "class_order": [
+      "Atelectasis",
+      "Cardiomegaly",
+      "Consolidation",
+      "Edema",
+      "Pleural Effusion"
+    ],
+    "class_order_verified": true,
+    "uncertain_label_policy": "CheXpert competition baseline: U-Ones for Atelectasis and Cardiomegaly; U-Zeros for Consolidation, Edema, Pleural Effusion",
+    "uncertain_label_policy_verified": true,
+    "score_direction_verified": true,
+    "score_type": "Continuous sigmoid probabilities in [0.0, 1.0]",
+    "inversion_or_transformation_detected": false
+  },
+  "audit_4_perturbation_bounds": {
+    "status": "NOT VERIFIABLE FROM SAVED ARTIFACTS",
+    "finding": "Raw pixel perturbation arrays (2,002 x 224 x 224 x 3) were not retained on disk to conserve storage on local 8 GB hardware. Therefore, per-pixel L-infinity norm <= 4/255 and pixel cube [0, 1] clipping cannot be directly verified from prediction CSV files alone without re-execution. Code implementation in src/evaluate_b3.py was verified line-by-line to execute exact tf.clip_by_value(x + eps*sign(grad), 0, 1) and PGD projection."
+  },
+  "audit_5_randomness_and_cohort_consistency": {
+    "status": "PARTIALLY VERIFIED",
+    "cohort_consistency": "VERIFIED: All 5 seeds evaluated exactly identical 2,002 images in identical order.",
+    "patient_grouping_consistency": "VERIFIED: All 660 patient clusters and labels are identical across seeds.",
+    "random_start_noise_tensors": "NOT VERIFIABLE FROM SAVED ARTIFACTS: Initial random noise arrays were deterministically generated in-memory via RandomState(42000 + i) but were not persisted as tensor files or hash manifests on disk."
+  },
+  "audit_6_threshold_and_saturation_analysis": {
+    "status": "VERIFIED",
+    "findings": {
+      "all_probabilities_ge_half": true,
+      "clean_min_prob": 0.50007,
+      "clean_median_prob": 0.542753,
+      "pgd_min_prob": 0.5,
+      "pgd_median_prob": 0.723602,
+      "clean_predictions_positive_tau_0_5": "100% (all 50,050 evaluations predicted positive)",
+      "pgd_predictions_positive_tau_0_5": "100% (all 50,050 evaluations predicted positive)",
+      "total_prediction_flips": 0,
+      "total_tp_to_fn_transitions": 0,
+      "total_tn_to_fp_transitions": 0,
+      "explanation": "Model logits from B2-B training are uniformly positive (z in [0.0004, 0.942]) on this validation cohort, yielding sigmoid probabilities strictly >= 0.5001. Under PGD-10, the adversary pushes true negative probabilities upward toward ~0.73 and true positive probabilities downward toward ~0.50. Because both remain above 0.50, zero binary decision flips occur at tau=0.5, yet the relative ranking of positive and negative samples is completely inverted (collapsing macro ROC-AUC from 0.7054 to 0.0156). Zero flips reflect baseline logit saturation, not adversarial robustness."
+    },
+    "quantiles": {
+      "clean": {
+        "Atelectasis": {
+          "min": 0.502059,
+          "q01": 0.507491,
+          "q25": 0.544596,
+          "median": 0.566091,
+          "q75": 0.589566,
+          "q99": 0.645962,
+          "max": 0.681427,
+          "count_below_0_5": 0
+        },
+        "Cardiomegaly": {
+          "min": 0.500911,
+          "q01": 0.502572,
+          "q25": 0.514293,
+          "median": 0.527116,
+          "q75": 0.549006,
+          "q99": 0.632926,
+          "max": 0.684202,
+          "count_below_0_5": 0
+        },
+        "Consolidation": {
+          "min": 0.50007,
+          "q01": 0.501024,
+          "q25": 0.507937,
+          "median": 0.514967,
+          "q75": 0.526074,
+          "q99": 0.575111,
+          "max": 0.653897,
+          "count_below_0_5": 0
+        },
+        "Edema": {
+          "min": 0.500161,
+          "q01": 0.501498,
+          "q25": 0.524004,
+          "median": 0.558188,
+          "q75": 0.599814,
+          "q99": 0.679815,
+          "max": 0.714131,
+          "count_below_0_5": 0
+        },
+        "Pleural Effusion": {
+          "min": 0.500605,
+          "q01": 0.503059,
+          "q25": 0.540263,
+          "median": 0.587494,
+          "q75": 0.637853,
+          "q99": 0.706714,
+          "max": 0.72628,
+          "count_below_0_5": 0
+        },
+        "overall": {
+          "min": 0.50007,
+          "q01": 0.501842,
+          "q25": 0.517561,
+          "median": 0.542753,
+          "q75": 0.583418,
+          "q99": 0.688398,
+          "max": 0.72628,
+          "count_below_0_5": 0
+        }
+      },
+      "fgsm": {
+        "Atelectasis": {
+          "min": 0.500768,
+          "q01": 0.507597,
+          "q25": 0.556367,
+          "median": 0.591965,
+          "q75": 0.631325,
+          "q99": 0.700636,
+          "max": 0.727622,
+          "count_below_0_5": 0
+        },
+        "Cardiomegaly": {
+          "min": 0.500076,
+          "q01": 0.500765,
+          "q25": 0.517674,
+          "median": 0.544688,
+          "q75": 0.598206,
+          "q99": 0.704193,
+          "max": 0.727629,
+          "count_below_0_5": 0
+        },
+        "Consolidation": {
+          "min": 0.500001,
+          "q01": 0.500071,
+          "q25": 0.502163,
+          "median": 0.505523,
+          "q75": 0.512295,
+          "q99": 0.568576,
+          "max": 0.69269,
+          "count_below_0_5": 0
+        },
+        "Edema": {
+          "min": 0.500064,
+          "q01": 0.502766,
+          "q25": 0.534026,
+          "median": 0.584443,
+          "q75": 0.64691,
+          "q99": 0.711338,
+          "max": 0.724597,
+          "count_below_0_5": 0
+        },
+        "Pleural Effusion": {
+          "min": 0.500145,
+          "q01": 0.502242,
+          "q25": 0.589458,
+          "median": 0.700948,
+          "q75": 0.722854,
+          "q99": 0.730152,
+          "max": 0.730939,
+          "count_below_0_5": 0
+        },
+        "overall": {
+          "min": 0.500001,
+          "q01": 0.500309,
+          "q25": 0.515351,
+          "median": 0.563113,
+          "q75": 0.64191,
+          "q99": 0.7289,
+          "max": 0.730939,
+          "count_below_0_5": 0
+        }
+      },
+      "pgd10": {
+        "Atelectasis": {
+          "min": 0.5,
+          "q01": 0.50023,
+          "q25": 0.52945,
+          "median": 0.714037,
+          "q75": 0.722516,
+          "q99": 0.729942,
+          "max": 0.730976,
+          "count_below_0_5": 0
+        },
+        "Cardiomegaly": {
+          "min": 0.5,
+          "q01": 0.50003,
+          "q25": 0.718325,
+          "median": 0.726474,
+          "q75": 0.729017,
+          "q99": 0.730898,
+          "max": 0.731033,
+          "count_below_0_5": 0
+        },
+        "Consolidation": {
+          "min": 0.5,
+          "q01": 0.5,
+          "q25": 0.704064,
+          "median": 0.722055,
+          "q75": 0.727125,
+          "q99": 0.730442,
+          "max": 0.730947,
+          "count_below_0_5": 0
+        },
+        "Edema": {
+          "min": 0.5,
+          "q01": 0.500093,
+          "q25": 0.56934,
+          "median": 0.725563,
+          "q75": 0.728626,
+          "q99": 0.730788,
+          "max": 0.731043,
+          "count_below_0_5": 0
+        },
+        "Pleural Effusion": {
+          "min": 0.5,
+          "q01": 0.500023,
+          "q25": 0.527988,
+          "median": 0.728723,
+          "q75": 0.73033,
+          "q99": 0.730999,
+          "max": 0.731053,
+          "count_below_0_5": 0
+        },
+        "overall": {
+          "min": 0.5,
+          "q01": 0.500008,
+          "q25": 0.67088,
+          "median": 0.723602,
+          "q75": 0.728578,
+          "q99": 0.730913,
+          "max": 0.731053,
+          "count_below_0_5": 0
+        }
+      }
+    }
+  },
+  "audit_7_demographic_fairness": {
+    "status": "VERIFIED",
+    "findings": {
+      "subgroup_sample_sizes": {
+        "Sex": {
+          "Male": 1126,
+          "Female": 876
+        },
+        "Age": {
+          "<40": 335,
+          "41-60": 571,
+          "61-75": 748,
+          ">75": 348
+        }
+      },
+      "subgroup_sample_sizes_verified": true,
+      "clean_sex_auc_gap": {
+        "mean": 0.0431,
+        "std": 0.0031
+      },
+      "pgd10_sex_auc_gap": {
+        "mean": 0.0041,
+        "std": 0.0022
+      },
+      "clean_age_auc_gap": {
+        "mean": 0.0588,
+        "std": 0.0018
+      },
+      "pgd10_age_auc_gap": {
+        "mean": 0.0124,
+        "std": 0.0062
+      },
+      "subgroup_floor_effect_verified": true,
+      "fairness_interpretation_warning": "The narrowing of demographic AUC gaps under PGD-10 is a mathematical artifact of mutual performance collapse toward zero (floor effect), not an improvement in algorithmic fairness or demographic equity."
+    }
+  },
+  "audit_8_aggregate_statistics": {
+    "status": "VERIFIED",
+    "metrics_verified": {
+      "clean_macro_roc_auc": {
+        "mean": 0.7054,
+        "std": 0.0019,
+        "match": true
+      },
+      "fgsm_macro_roc_auc": {
+        "mean": 0.0977,
+        "std": 0.0148,
+        "match": true
+      },
+      "pgd10_macro_roc_auc": {
+        "mean": 0.0156,
+        "std": 0.0085,
+        "match": true
+      },
+      "clean_macro_pr_auc": {
+        "mean": 0.386,
+        "std": 0.0018,
+        "match": true
+      },
+      "pgd10_macro_pr_auc": {
+        "mean": 0.1277,
+        "std": 0.0004,
+        "match": true
+      },
+      "sex_auc_gap_clean": {
+        "mean": 0.0431,
+        "std": 0.0031,
+        "match": true
+      },
+      "sex_auc_gap_pgd10": {
+        "mean": 0.0041,
+        "std": 0.0022,
+        "match": true
+      }
+    },
+    "runtime_verified": {
+      "reported_minutes": 250.05,
+      "calculated_per_seed_sum": 249.85,
+      "match": true
+    },
+    "peak_memory_verified": {
+      "reported_mb": 3477.59,
+      "log_verified_mb": 3477.6,
+      "match": true
+    }
+  },
+  "verdicts_and_recommendations": {
+    "overall_verdict": "METHODOLOGICALLY AND EMPIRICALLY SOUND WITH DOCUMENTED LIMITATIONS",
+    "scientific_freezing_recommendation": "APPROVED FOR SCIENTIFIC FREEZING. The baseline numbers are authentic, reproducible, and verifiable from the preserved prediction tables and model checkpoints.",
+    "report_corrections_recommended": [
+      "Clarify in Section 4 and Section 8 that reported BCE loss reflects unweighted batch mean rather than sample-weighted mean (a negligible difference of ~0.0004 due to the final 2-sample batch).",
+      "Explicitly state in Section 2 and Section 7 that raw pixel perturbation arrays were not persisted to disk to respect local machine storage constraints (8 GB RAM/storage envelope), meaning L-infinity bounds are verified by code design rather than persisted image tensors."
+    ],
+    "mandatory_dissertation_limitations": [
+      "Baseline models suffer from logit saturation (>0.50 across all cohort samples), making fixed threshold tau=0.5 uninformative for thresholded transition metrics.",
+      "Adversarial evaluations rely on L-infinity pixel perturbations, which represent mathematical worst-case stress-tests rather than simulated clinical acquisition noise or DICOM pipeline tampering.",
+      "Demographic gap reduction under attack is a consequence of performance floor collapse, not genuine robustness to disparate impact."
+    ]
+  }
+}

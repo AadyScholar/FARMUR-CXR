@@ -1,0 +1,58 @@
+{
+  "manifest_type": "b3_adversarial_baseline_evaluation",
+  "timestamp": "2026-11-17 20:44:00 UTC",
+  "hardware": {
+    "platform": "Darwin (Apple Silicon M1, 8 GB Unified Memory)",
+    "device": "/physical_device:CPU:0",
+    "framework": "TensorFlow 2.21.0 / tf_keras 2.21.0"
+  },
+  "backbone_model": {
+    "path": "/Users/aady/Documents/Suvasini Mam Project/Project minor/FARMUR_CXR_B0_Backup/FARMUR_CXR_B0.keras",
+    "architecture": "DenseNet-121",
+    "sha256": "57be0e1788950e496a24625cdc13982baaf01eb9a86f50821732e75e891eba4b"
+  },
+  "checkpoints": {
+    "seed_42": {
+      "path": "checkpoints/b2/b2_b_seed42_step23880.weights.h5",
+      "sha256": "d4ff77a06bc20604c198687508171faac4e4d65d14559ae8da8eab8da1c84628"
+    },
+    "seed_43": {
+      "path": "checkpoints/b2/b2_b_seed43_step23880.weights.h5",
+      "sha256": "261e0002bbd218ee78309a74106390c6e00807cf8ae5e7ce8913d8c8e08e03b9"
+    },
+    "seed_44": {
+      "path": "checkpoints/b2/b2_b_seed44_step23880.weights.h5",
+      "sha256": "32697fbd6228aac96738a850c5162bd5f957a46e3e2fa42df07cc01af2fc07d3"
+    },
+    "seed_45": {
+      "path": "checkpoints/b2/b2_b_seed45_step23880.weights.h5",
+      "sha256": "f7bdafdb99ac6ffe6d1bb07845038450b184c0ac6db1bf7e94c27cea621fec44"
+    },
+    "seed_46": {
+      "path": "checkpoints/b2/b2_b_seed46_step23880.weights.h5",
+      "sha256": "35d2c73aec05791bde55371971a4ae934e3ec5458b500bd03d3a912d731579fa"
+    }
+  },
+  "cohort": {
+    "file": "data/splits/b3_core_cohort_2002.csv",
+    "sha256": "2c1608b9e3b3999b255443a84120fd50f75ec41c2cabdf03c1513f14f05032a6",
+    "total_images": 2002,
+    "total_patients": 660,
+    "batch_size": 16,
+    "total_batches": 126
+  },
+  "attack_configurations": {
+    "norm": "L_infinity",
+    "eps": 0.01568627450980392,
+    "alpha": 0.00392156862745098,
+    "pgd_steps": 10,
+    "random_start_policy": "Uniform U(-eps, +eps) deterministic per-sample seed (42000 + i)",
+    "valid_pixel_bounds": [0.0, 1.0],
+    "loss_objective": "Multi-label Binary Cross-Entropy with logits"
+  },
+  "evaluation_standards": {
+    "primary_threshold": 0.5,
+    "threshold_leakage_prevention": "Strictly no threshold optimization on evaluation cohort",
+    "pilot_verdict": "PGD-10 verified empirically adequate on 160-image pilot against PGD-20 and PGD-10-2R"
+  }
+}

@@ -1,0 +1,93 @@
+
+==============================================================================
+  FARMUR-CXR: STAGE B2 TRAINING — ARM: B2_B | SEED: 46
+==============================================================================
+Objective Formulation: Numerically Stable BCE with Logits (z)
+Optimizer Budget: 23,880 updates (~2.356 epochs)
+Batch Size: 16 | Learning Rate: 0.001 | RMSprop (rho=0.9, eps=1e-7)
+Output Directory: /Users/aady/Documents/Minor antigrav/results/b2
+Checkpoint Directory: /Users/aady/Documents/Minor antigrav/checkpoints/b2
+==============================================================================
+
+[Data] Loading feature cache from: /Users/aady/Documents/Minor antigrav/data/features/b2_densenet121_features.h5
+[Data] Partition counts: 162,155 Train images, 28,872 Internal Validation images
+[Data] Patient disjointness verified: 0 overlapping patients (54,854 train, 9,680 val)
+[Data] Reading feature arrays into memory...
+[Data] Features loaded in 0.40s. Shape: (191027, 1024), dtype: float32
+[Data] Loading demographic metadata from: /Users/aady/Downloads/archive/train.csv
+[Model] Initialized Dense(5) with GlorotUniform(seed=46).
+[Model] Kernel norm: 3.1687, Mean: -0.000181, Bias: [0. 0. 0. 0. 0.]
+[Training] Batches per full epoch: 10,135 (Remainder batch: 11 samples)
+[Step  1000 / 23880] Epoch: 0.10 | Loss: 0.4901 | ||g_W||: 1.3524 | ||g_b||: 0.0489 | 8190.2 img/s
+[Step  2000 / 23880] Epoch: 0.20 | Loss: 0.4781 | ||g_W||: 1.3316 | ||g_b||: 0.0483 | 9173.5 img/s
+[Step  3000 / 23880] Epoch: 0.30 | Loss: 0.4751 | ||g_W||: 1.3207 | ||g_b||: 0.0477 | 9180.5 img/s
+[Step  4000 / 23880] Epoch: 0.39 | Loss: 0.4701 | ||g_W||: 1.3039 | ||g_b||: 0.0472 | 9260.5 img/s
+[Step  5000 / 23880] Epoch: 0.49 | Loss: 0.4706 | ||g_W||: 1.2983 | ||g_b||: 0.0469 | 9301.8 img/s
+[Step  6000 / 23880] Epoch: 0.59 | Loss: 0.4648 | ||g_W||: 1.3122 | ||g_b||: 0.0476 | 9324.2 img/s
+[Step  7000 / 23880] Epoch: 0.69 | Loss: 0.4667 | ||g_W||: 1.3066 | ||g_b||: 0.0472 | 9376.8 img/s
+[Step  8000 / 23880] Epoch: 0.79 | Loss: 0.4663 | ||g_W||: 1.3039 | ||g_b||: 0.0471 | 9145.6 img/s
+[Step  9000 / 23880] Epoch: 0.89 | Loss: 0.4666 | ||g_W||: 1.2958 | ||g_b||: 0.0469 | 9427.7 img/s
+[Step 10000 / 23880] Epoch: 0.99 | Loss: 0.4653 | ||g_W||: 1.3032 | ||g_b||: 0.0472 | 9391.8 img/s
+
+---> Evaluating on Internal Validation Cohort (N=28,872) at Step 10,135 (Epoch 1.00)...
+     Val Macro ROC-AUC (Logits): 0.6986 | Val Macro ROC-AUC (Probs): 0.6986
+     Val Macro-F1 (0.5 th): 0.2667 | Val Soft-F1 Cost: 0.6864 | Val BCE: 0.4737
+     Class Saturation & Accumulator Diagnostics:
+       • Atelectasis        | Logit Mean:  -0.56 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 3.21e-04
+       • Cardiomegaly       | Logit Mean:  -1.13 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 4.12e-04
+       • Consolidation      | Logit Mean:  -3.52 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 6.27e-05
+       • Edema              | Logit Mean:  -1.92 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 3.77e-04
+       • Pleural Effusion   | Logit Mean:  -0.74 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 5.15e-04
+[Checkpoint] Atomically committed complete checkpoint at step 10,135:
+             Weights: /Users/aady/Documents/Minor antigrav/checkpoints/b2/b2_b_seed46_step10135.weights.h5 (SHA256: 4b1fd2a6b802...)
+             Optimizer State: /Users/aady/Documents/Minor antigrav/checkpoints/b2/b2_b_seed46_step10135.optimizer.npz (iterations=10135, SHA256: d6ee3c0cbe12...)
+             Execution State: /Users/aady/Documents/Minor antigrav/checkpoints/b2/b2_b_seed46_step10135_state.json
+------------------------------------------------------------------------------
+[Step 11000 / 23880] Epoch: 1.09 | Loss: 0.4665 | ||g_W||: 1.3087 | ||g_b||: 0.0475 | 7745.6 img/s
+[Step 12000 / 23880] Epoch: 1.18 | Loss: 0.4667 | ||g_W||: 1.2982 | ||g_b||: 0.0469 | 8925.5 img/s
+[Step 13000 / 23880] Epoch: 1.28 | Loss: 0.4670 | ||g_W||: 1.2782 | ||g_b||: 0.0461 | 9221.0 img/s
+[Step 14000 / 23880] Epoch: 1.38 | Loss: 0.4626 | ||g_W||: 1.2800 | ||g_b||: 0.0461 | 9287.4 img/s
+[Step 15000 / 23880] Epoch: 1.48 | Loss: 0.4654 | ||g_W||: 1.3107 | ||g_b||: 0.0475 | 8152.0 img/s
+[Step 16000 / 23880] Epoch: 1.58 | Loss: 0.4684 | ||g_W||: 1.3039 | ||g_b||: 0.0472 | 8444.5 img/s
+[Step 17000 / 23880] Epoch: 1.68 | Loss: 0.4614 | ||g_W||: 1.2978 | ||g_b||: 0.0469 | 7304.7 img/s
+[Step 18000 / 23880] Epoch: 1.78 | Loss: 0.4682 | ||g_W||: 1.3076 | ||g_b||: 0.0473 | 7841.2 img/s
+[Step 19000 / 23880] Epoch: 1.87 | Loss: 0.4624 | ||g_W||: 1.2962 | ||g_b||: 0.0469 | 8796.9 img/s
+[Step 20000 / 23880] Epoch: 1.97 | Loss: 0.4645 | ||g_W||: 1.3042 | ||g_b||: 0.0473 | 9078.6 img/s
+
+---> Evaluating on Internal Validation Cohort (N=28,872) at Step 20,270 (Epoch 2.00)...
+     Val Macro ROC-AUC (Logits): 0.6986 | Val Macro ROC-AUC (Probs): 0.6986
+     Val Macro-F1 (0.5 th): 0.2631 | Val Soft-F1 Cost: 0.6838 | Val BCE: 0.4611
+     Class Saturation & Accumulator Diagnostics:
+       • Atelectasis        | Logit Mean:  -0.72 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 9.74e-04
+       • Cardiomegaly       | Logit Mean:  -1.70 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 4.42e-04
+       • Consolidation      | Logit Mean:  -3.58 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 1.28e-04
+       • Edema              | Logit Mean:  -1.61 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 3.16e-04
+       • Pleural Effusion   | Logit Mean:  -0.66 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 5.57e-04
+[Checkpoint] Atomically committed complete checkpoint at step 20,270:
+             Weights: /Users/aady/Documents/Minor antigrav/checkpoints/b2/b2_b_seed46_step20270.weights.h5 (SHA256: c097d2c0db36...)
+             Optimizer State: /Users/aady/Documents/Minor antigrav/checkpoints/b2/b2_b_seed46_step20270.optimizer.npz (iterations=20270, SHA256: 37020f82f539...)
+             Execution State: /Users/aady/Documents/Minor antigrav/checkpoints/b2/b2_b_seed46_step20270_state.json
+------------------------------------------------------------------------------
+[Step 21000 / 23880] Epoch: 2.07 | Loss: 0.4644 | ||g_W||: 1.2915 | ||g_b||: 0.0466 | 8246.5 img/s
+[Step 22000 / 23880] Epoch: 2.17 | Loss: 0.4663 | ||g_W||: 1.2988 | ||g_b||: 0.0468 | 9205.9 img/s
+[Step 23000 / 23880] Epoch: 2.27 | Loss: 0.4632 | ||g_W||: 1.2928 | ||g_b||: 0.0468 | 9127.1 img/s
+[Step 23880 / 23880] Epoch: 2.36 | Loss: 0.4635 | ||g_W||: 1.2765 | ||g_b||: 0.0459 | 9143.1 img/s
+
+---> Evaluating on Internal Validation Cohort (N=28,872) at Step 23,880 (Epoch 2.36)...
+     Val Macro ROC-AUC (Logits): 0.6992 | Val Macro ROC-AUC (Probs): 0.6992
+     Val Macro-F1 (0.5 th): 0.2444 | Val Soft-F1 Cost: 0.6872 | Val BCE: 0.4857
+     Class Saturation & Accumulator Diagnostics:
+       • Atelectasis        | Logit Mean:  -1.33 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 7.57e-04
+       • Cardiomegaly       | Logit Mean:  -1.38 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 2.55e-04
+       • Consolidation      | Logit Mean:  -2.52 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 8.62e-05
+       • Edema              | Logit Mean:  -0.64 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 4.37e-04
+       • Pleural Effusion   | Logit Mean:  -1.28 | High Sat (>=0.99):   0.0% | RMS Acc (v_W): 5.02e-04
+[Checkpoint] Atomically committed complete checkpoint at step 23,880:
+             Weights: /Users/aady/Documents/Minor antigrav/checkpoints/b2/b2_b_seed46_step23880.weights.h5 (SHA256: 35d2c73aec05...)
+             Optimizer State: /Users/aady/Documents/Minor antigrav/checkpoints/b2/b2_b_seed46_step23880.optimizer.npz (iterations=23880, SHA256: 7721294830e5...)
+             Execution State: /Users/aady/Documents/Minor antigrav/checkpoints/b2/b2_b_seed46_step23880_state.json
+------------------------------------------------------------------------------
+
+[Complete] Arm B2_B (Seed 46) completed 23,880 updates in 43.61s (0.73 min).
+[Results] Detailed training history written to: /Users/aady/Documents/Minor antigrav/results/b2/b2_b_seed46_history.json
+[Log] Master experiment row appended to: /Users/aady/Documents/Minor antigrav/results/experiment_log.csv

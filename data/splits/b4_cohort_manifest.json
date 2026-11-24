@@ -1,0 +1,58 @@
+{
+  "manifest_type": "b4_train_cohort_3200",
+  "cohort_file": "data/splits/b4_train_cohort_3200.csv",
+  "cohort_sha256": "81af58af3b86208caa24bc9ae9489b5a7d42d4e216fdb779c5c8dc1384b84eda",
+  "parameters": {
+    "source_split_csv": "data/splits/b2_train_val_split.csv",
+    "sampling_seed": 42,
+    "total_images": 3200,
+    "total_patients": 1007,
+    "batch_size": 16,
+    "total_batches": 200
+  },
+  "verifications": {
+    "zero_leakage_to_val": true,
+    "zero_overlap_with_b3_cohort": true,
+    "atomic_clustering_preserved": true,
+    "all_images_exist_on_disk": true
+  },
+  "label_prevalences": {
+    "label_Atelectasis": {
+      "full_train_prev": 0.3117,
+      "b4_cohort_prev": 0.3113,
+      "abs_diff": -0.0005
+    },
+    "label_Cardiomegaly": {
+      "full_train_prev": 0.158,
+      "b4_cohort_prev": 0.1647,
+      "abs_diff": 0.0067
+    },
+    "label_Consolidation": {
+      "full_train_prev": 0.0674,
+      "b4_cohort_prev": 0.0616,
+      "abs_diff": -0.0058
+    },
+    "label_Edema": {
+      "full_train_prev": 0.2615,
+      "b4_cohort_prev": 0.2606,
+      "abs_diff": -0.0009
+    },
+    "label_Pleural Effusion": {
+      "full_train_prev": 0.4011,
+      "b4_cohort_prev": 0.4253,
+      "abs_diff": 0.0242
+    }
+  },
+  "demographics": {
+    "Sex": {
+      "Male": 1986,
+      "Female": 1214
+    },
+    "age_bins": {
+      "<40": 456,
+      "41-60": 1059,
+      "61-75": 1003,
+      ">75": 682
+    }
+  }
+}

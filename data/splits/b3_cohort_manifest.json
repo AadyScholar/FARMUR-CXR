@@ -1,0 +1,77 @@
+{
+  "manifest_type": "b3_core_evaluation_cohort",
+  "cohort_file": "data/splits/b3_core_cohort_2002.csv",
+  "cohort_sha256": "2c1608b9e3b3999b255443a84120fd50f75ec41c2cabdf03c1513f14f05032a6",
+  "parameters": {
+    "source_split_csv": "data/splits/b2_train_val_split.csv",
+    "source_raw_train_csv": "/Users/aady/Downloads/archive/train.csv",
+    "sampling_seed": 42,
+    "total_images": 2002,
+    "total_patients": 660,
+    "min_images_target": 1990,
+    "max_images_target": 2010
+  },
+  "verifications": {
+    "zero_leakage_to_train": true,
+    "atomic_clustering_preserved": true,
+    "all_images_exist_on_disk": true,
+    "selection_independent_of_models": true
+  },
+  "label_prevalences": {
+    "label_Atelectasis": {
+      "full_val_prev": 0.3129,
+      "core_cohort_prev": 0.3007,
+      "abs_diff": -0.0122
+    },
+    "label_Cardiomegaly": {
+      "full_val_prev": 0.1547,
+      "core_cohort_prev": 0.1339,
+      "abs_diff": -0.0209
+    },
+    "label_Consolidation": {
+      "full_val_prev": 0.0712,
+      "core_cohort_prev": 0.0604,
+      "abs_diff": -0.0108
+    },
+    "label_Edema": {
+      "full_val_prev": 0.2519,
+      "core_cohort_prev": 0.2687,
+      "abs_diff": 0.0169
+    },
+    "label_Pleural Effusion": {
+      "full_val_prev": 0.4105,
+      "core_cohort_prev": 0.3756,
+      "abs_diff": -0.0349
+    }
+  },
+  "demographics": {
+    "Sex": {
+      "Male": {
+        "full_val_prop": 0.5914,
+        "core_cohort_prop": 0.5624
+      },
+      "Female": {
+        "full_val_prop": 0.4086,
+        "core_cohort_prop": 0.4376
+      }
+    },
+    "age_bins": {
+      "<40": {
+        "full_val_prop": 0.1482,
+        "core_cohort_prop": 0.1673
+      },
+      "41-60": {
+        "full_val_prop": 0.3155,
+        "core_cohort_prop": 0.2852
+      },
+      "61-75": {
+        "full_val_prop": 0.3105,
+        "core_cohort_prop": 0.3736
+      },
+      ">75": {
+        "full_val_prop": 0.2257,
+        "core_cohort_prop": 0.1738
+      }
+    }
+  }
+}

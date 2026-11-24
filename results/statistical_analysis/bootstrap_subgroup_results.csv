@@ -1,0 +1,61 @@
+model,condition,subgroup_type,subgroup,metric,point_estimate,bootstrap_mean,bootstrap_std,ci_2_5,ci_97_5,n_valid_reps,n_invalid_reps,pct_valid
+B3_Seed42,clean,Sex,Male,Macro ROC-AUC,0.723,0.7223,0.0115,0.6997,0.7452,10000,0,100.0
+B3_Seed42,clean,Sex,Male,Macro Average Precision,0.419,0.4218,0.0175,0.3863,0.4562,10000,0,100.0
+B3_Seed42,clean,Sex,Female,Macro ROC-AUC,0.6816,0.6817,0.014,0.6544,0.7086,10000,0,100.0
+B3_Seed42,clean,Sex,Female,Macro Average Precision,0.3523,0.3567,0.0175,0.3219,0.3909,10000,0,100.0
+B3_Seed42,clean,Sex,Sex_Gap,Absolute AUC Gap,0.0413,0.0407,0.0179,0.0062,0.0758,10000,0,100.0
+B3_Seed42,clean,Age,<40,Macro ROC-AUC,0.7015,0.7002,0.0233,0.6553,0.7472,10000,0,100.0
+B3_Seed42,clean,Age,<40,Macro Average Precision,0.3328,0.3403,0.027,0.2842,0.3914,10000,0,100.0
+B3_Seed42,clean,Age,41-60,Macro ROC-AUC,0.7367,0.7362,0.0144,0.7075,0.7644,10000,0,100.0
+B3_Seed42,clean,Age,41-60,Macro Average Precision,0.4031,0.4097,0.0214,0.3672,0.4507,10000,0,100.0
+B3_Seed42,clean,Age,61-75,Macro ROC-AUC,0.6902,0.6887,0.0149,0.6586,0.7173,10000,0,100.0
+B3_Seed42,clean,Age,61-75,Macro Average Precision,0.4022,0.4051,0.0224,0.3606,0.448,10000,0,100.0
+B3_Seed42,clean,Age,>75,Macro ROC-AUC,0.6797,0.6795,0.0176,0.6447,0.7143,9999,1,99.99
+B3_Seed42,clean,Age,>75,Macro Average Precision,0.4021,0.411,0.0263,0.3594,0.4628,9999,1,99.99
+B3_Seed42,clean,Age,Age_Gap,Max-Min AUC Gap,0.057,0.0659,0.0194,0.0296,0.1062,9999,1,99.99
+B3_Seed42,pgd10,Sex,Male,Macro ROC-AUC,0.0185,0.0184,0.0025,0.0135,0.0232,10000,0,100.0
+B3_Seed42,pgd10,Sex,Male,Macro Average Precision,0.132,0.1321,0.0073,0.1181,0.1468,10000,0,100.0
+B3_Seed42,pgd10,Sex,Female,Macro ROC-AUC,0.0145,0.0145,0.0019,0.0108,0.0183,10000,0,100.0
+B3_Seed42,pgd10,Sex,Female,Macro Average Precision,0.1228,0.1233,0.007,0.1095,0.1367,10000,0,100.0
+B3_Seed42,pgd10,Sex,Sex_Gap,Absolute AUC Gap,0.004,0.0042,0.0027,0.0002,0.01,10000,0,100.0
+B3_Seed42,pgd10,Age,<40,Macro ROC-AUC,0.0054,0.0055,0.0018,0.0022,0.0094,10000,0,100.0
+B3_Seed42,pgd10,Age,<40,Macro Average Precision,0.0937,0.0947,0.0115,0.0722,0.1167,10000,0,100.0
+B3_Seed42,pgd10,Age,41-60,Macro ROC-AUC,0.0159,0.0158,0.0022,0.0115,0.0202,10000,0,100.0
+B3_Seed42,pgd10,Age,41-60,Macro Average Precision,0.125,0.1259,0.0087,0.1088,0.143,10000,0,100.0
+B3_Seed42,pgd10,Age,61-75,Macro ROC-AUC,0.0198,0.0196,0.0033,0.013,0.026,10000,0,100.0
+B3_Seed42,pgd10,Age,61-75,Macro Average Precision,0.1415,0.1416,0.0094,0.1233,0.1604,10000,0,100.0
+B3_Seed42,pgd10,Age,>75,Macro ROC-AUC,0.0191,0.019,0.0039,0.0116,0.0268,9999,1,99.99
+B3_Seed42,pgd10,Age,>75,Macro Average Precision,0.1419,0.1435,0.0097,0.1248,0.1625,9999,1,99.99
+B3_Seed42,pgd10,Age,Age_Gap,Max-Min AUC Gap,0.0144,0.016,0.0034,0.0097,0.0229,9999,1,99.99
+B4_Seed42,clean,Sex,Male,Macro ROC-AUC,0.6709,0.6706,0.0119,0.6471,0.6941,10000,0,100.0
+B4_Seed42,clean,Sex,Male,Macro Average Precision,0.3555,0.3578,0.0146,0.3284,0.3855,10000,0,100.0
+B4_Seed42,clean,Sex,Female,Macro ROC-AUC,0.6303,0.6302,0.0141,0.6024,0.6573,10000,0,100.0
+B4_Seed42,clean,Sex,Female,Macro Average Precision,0.3107,0.316,0.0172,0.2823,0.3492,10000,0,100.0
+B4_Seed42,clean,Sex,Sex_Gap,Absolute AUC Gap,0.0406,0.0405,0.0181,0.0055,0.0766,10000,0,100.0
+B4_Seed42,clean,Age,<40,Macro ROC-AUC,0.6702,0.6692,0.0232,0.6239,0.7153,10000,0,100.0
+B4_Seed42,clean,Age,<40,Macro Average Precision,0.2921,0.3006,0.0273,0.241,0.3484,10000,0,100.0
+B4_Seed42,clean,Age,41-60,Macro ROC-AUC,0.6816,0.6814,0.016,0.6493,0.7122,10000,0,100.0
+B4_Seed42,clean,Age,41-60,Macro Average Precision,0.3442,0.3526,0.025,0.305,0.4036,10000,0,100.0
+B4_Seed42,clean,Age,61-75,Macro ROC-AUC,0.6374,0.6363,0.0151,0.6068,0.6652,10000,0,100.0
+B4_Seed42,clean,Age,61-75,Macro Average Precision,0.3569,0.3597,0.0184,0.3212,0.3936,10000,0,100.0
+B4_Seed42,clean,Age,>75,Macro ROC-AUC,0.6039,0.6037,0.0192,0.5663,0.6415,9999,1,99.99
+B4_Seed42,clean,Age,>75,Macro Average Precision,0.3229,0.3303,0.0227,0.2853,0.3749,9999,1,99.99
+B4_Seed42,clean,Age,Age_Gap,Max-Min AUC Gap,0.0777,0.0853,0.0231,0.0418,0.1318,9999,1,99.99
+B4_Seed42,pgd10,Sex,Male,Macro ROC-AUC,0.2661,0.2659,0.0104,0.2459,0.2866,10000,0,100.0
+B4_Seed42,pgd10,Sex,Male,Macro Average Precision,0.1538,0.1546,0.0078,0.139,0.1698,10000,0,100.0
+B4_Seed42,pgd10,Sex,Female,Macro ROC-AUC,0.2493,0.2496,0.0118,0.2272,0.2735,10000,0,100.0
+B4_Seed42,pgd10,Sex,Female,Macro Average Precision,0.1421,0.1432,0.0077,0.1279,0.158,10000,0,100.0
+B4_Seed42,pgd10,Sex,Sex_Gap,Absolute AUC Gap,0.0168,0.0188,0.0126,0.0008,0.0468,10000,0,100.0
+B4_Seed42,pgd10,Age,<40,Macro ROC-AUC,0.3161,0.3159,0.0254,0.267,0.366,10000,0,100.0
+B4_Seed42,pgd10,Age,<40,Macro Average Precision,0.1258,0.1302,0.015,0.0999,0.1582,10000,0,100.0
+B4_Seed42,pgd10,Age,41-60,Macro ROC-AUC,0.2301,0.2303,0.0122,0.2077,0.2556,10000,0,100.0
+B4_Seed42,pgd10,Age,41-60,Macro Average Precision,0.1413,0.1429,0.0093,0.1245,0.1612,10000,0,100.0
+B4_Seed42,pgd10,Age,61-75,Macro ROC-AUC,0.2537,0.2539,0.0117,0.2314,0.2769,10000,0,100.0
+B4_Seed42,pgd10,Age,61-75,Macro Average Precision,0.1624,0.1634,0.0098,0.1436,0.182,10000,0,100.0
+B4_Seed42,pgd10,Age,>75,Macro ROC-AUC,0.2472,0.2474,0.0197,0.2095,0.2874,9999,1,99.99
+B4_Seed42,pgd10,Age,>75,Macro Average Precision,0.1627,0.166,0.0111,0.1446,0.1884,9999,1,99.99
+B4_Seed42,pgd10,Age,Age_Gap,Max-Min AUC Gap,0.0859,0.0893,0.0275,0.0373,0.1441,9999,1,99.99
+Paired_Diff_(B4-B3_S42),clean,Sex,Delta_Sex_Gap,Difference in Sex AUC Gap,-0.0008,-0.0002,0.0129,-0.0243,0.026,10000,0,100.0
+Paired_Diff_(B4-B3_S42),clean,Age,Delta_Age_Gap,Difference in Age AUC Gap,0.0207,0.0194,0.0219,-0.0228,0.0629,9999,1,99.99
+Paired_Diff_(B4-B3_S42),pgd10,Sex,Delta_Sex_Gap,Difference in Sex AUC Gap,0.0127,0.0146,0.0132,-0.0052,0.0437,10000,0,100.0
+Paired_Diff_(B4-B3_S42),pgd10,Age,Delta_Age_Gap,Difference in Age AUC Gap,0.0715,0.0733,0.0281,0.0203,0.13,9999,1,99.99

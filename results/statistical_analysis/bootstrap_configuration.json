@@ -1,0 +1,73 @@
+{
+  "random_seed": 20261119,
+  "n_repetitions": 10000,
+  "sampling_unit": "patient_id",
+  "n_clusters": 660,
+  "n_cohort_images": 2002,
+  "chunk_size": 1000,
+  "is_pilot": false,
+  "start_iso": "2026-11-19T02:40:47.966922",
+  "end_iso": "2026-11-19T02:40:48.455542",
+  "total_duration_seconds": 0.49,
+  "peak_rss_mb": 183.58,
+  "platform": {
+    "system": "Darwin",
+    "release": "27.0.0",
+    "machine": "arm64",
+    "python_version": "3.11.18 (main, Oct 25 2026, 19:41:29) [Clang 21.0.0 (clang-2100.3.34.2)]"
+  },
+  "input_artifacts": {
+    "cohort": {
+      "path": "data/splits/b3_core_cohort_2002.csv",
+      "sha256": "2c1608b9e3b3999b255443a84120fd50f75ec41c2cabdf03c1513f14f05032a6"
+    },
+    "b4_preds": {
+      "path": "results/b4/b4_seed42_predictions.csv",
+      "sha256": "2d99f373559792a331b37387427fae0f74e65b64bf16b8ad140b73e74e3e52db"
+    },
+    "b4_metrics": {
+      "path": "results/b4/b4_seed42_metrics.json",
+      "sha256": "d90a15a851da5e2902aa08831aba5e168226d35bc5c6e4d45c8288ac45b8169d"
+    },
+    "b3_preds_seed42": {
+      "path": "results/b3/b3_b_seed42_predictions.csv",
+      "sha256": "134854207fb49ecece21c5a71e6b5878bd2f68eda51cf5403d463d82508d3269"
+    },
+    "b3_metrics_seed42": {
+      "path": "results/b3/b3_b_seed42_metrics.json",
+      "sha256": "a8b40ef37740ba67a2d122f8d3f0825fbb388e4797fccd4e7333683dc976e15f"
+    },
+    "b3_preds_seed43": {
+      "path": "results/b3/b3_b_seed43_predictions.csv",
+      "sha256": "030c890ca25b8fd56ec174a55dcb852d2e68cfa8eb65805c6c19d6789a3abe95"
+    },
+    "b3_metrics_seed43": {
+      "path": "results/b3/b3_b_seed43_metrics.json",
+      "sha256": "417c33ab53c16dbdd1ff11d7ec46224181c21ead9dfd01bb7159e92e456eaf49"
+    },
+    "b3_preds_seed44": {
+      "path": "results/b3/b3_b_seed44_predictions.csv",
+      "sha256": "8a01602415f10ca5a2ddadf724f1bd6d39108ad4669cc702d47e0cdaff310f67"
+    },
+    "b3_metrics_seed44": {
+      "path": "results/b3/b3_b_seed44_metrics.json",
+      "sha256": "38685888dcfca8c247a2f25fcb4ef72f9ea9853b9d970604da66b367c546ddf5"
+    },
+    "b3_preds_seed45": {
+      "path": "results/b3/b3_b_seed45_predictions.csv",
+      "sha256": "de6ba76f67b630e3020770163c1e19bdf55705d825682c8b73678c39efa63bc3"
+    },
+    "b3_metrics_seed45": {
+      "path": "results/b3/b3_b_seed45_metrics.json",
+      "sha256": "71471d80f9edb1efb82a561811a9639e39bafbdbb707f28bab767c2deabff141"
+    },
+    "b3_preds_seed46": {
+      "path": "results/b3/b3_b_seed46_predictions.csv",
+      "sha256": "5f0d5b8993ba817563853bb1a7bff1d2597db662252845e5a07c9450121dd23c"
+    },
+    "b3_metrics_seed46": {
+      "path": "results/b3/b3_b_seed46_metrics.json",
+      "sha256": "cdc8bc626d479a456fbcaef535d95018fd5d5d86a0f87c20c04924973547d919"
+    }
+  }
+}

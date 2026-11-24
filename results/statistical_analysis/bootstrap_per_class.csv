@@ -1,0 +1,211 @@
+model,condition,pathology,metric,point_estimate,bootstrap_mean,bootstrap_std,ci_2_5,ci_97_5,n_valid_reps,n_invalid_reps,pct_valid
+B3_Seed42,clean,Atelectasis,ROC-AUC,0.6632,0.6633,0.0145,0.6348,0.6917,10000,0,100.0
+B3_Seed42,clean,Atelectasis,Average Precision,0.435,0.4372,0.0242,0.3901,0.4852,10000,0,100.0
+B3_Seed42,clean,Cardiomegaly,ROC-AUC,0.6925,0.6922,0.0244,0.6435,0.7391,10000,0,100.0
+B3_Seed42,clean,Cardiomegaly,Average Precision,0.2723,0.2758,0.0379,0.2059,0.3549,10000,0,100.0
+B3_Seed42,clean,Consolidation,ROC-AUC,0.6559,0.656,0.026,0.6035,0.7058,10000,0,100.0
+B3_Seed42,clean,Consolidation,Average Precision,0.1174,0.1221,0.0222,0.0824,0.1694,10000,0,100.0
+B3_Seed42,clean,Edema,ROC-AUC,0.7522,0.7516,0.0151,0.7217,0.7806,10000,0,100.0
+B3_Seed42,clean,Edema,Average Precision,0.4726,0.4728,0.0323,0.408,0.5339,10000,0,100.0
+B3_Seed42,clean,Pleural Effusion,ROC-AUC,0.7669,0.7668,0.0127,0.7418,0.7912,10000,0,100.0
+B3_Seed42,clean,Pleural Effusion,Average Precision,0.6437,0.6432,0.0281,0.5869,0.6958,10000,0,100.0
+B3_Seed42,fgsm,Atelectasis,ROC-AUC,0.0336,0.0336,0.0038,0.0265,0.0414,10000,0,100.0
+B3_Seed42,fgsm,Atelectasis,Average Precision,0.1704,0.1707,0.0086,0.1542,0.1877,10000,0,100.0
+B3_Seed42,fgsm,Cardiomegaly,ROC-AUC,0.113,0.1127,0.0111,0.0919,0.1354,10000,0,100.0
+B3_Seed42,fgsm,Cardiomegaly,Average Precision,0.0739,0.0741,0.0076,0.0602,0.0898,10000,0,100.0
+B3_Seed42,fgsm,Consolidation,ROC-AUC,0.1963,0.196,0.0192,0.1589,0.2336,10000,0,100.0
+B3_Seed42,fgsm,Consolidation,Average Precision,0.035,0.0354,0.0039,0.028,0.0432,10000,0,100.0
+B3_Seed42,fgsm,Edema,ROC-AUC,0.1321,0.1322,0.0131,0.1075,0.1586,10000,0,100.0
+B3_Seed42,fgsm,Edema,Average Precision,0.1598,0.1597,0.0135,0.1335,0.1867,10000,0,100.0
+B3_Seed42,fgsm,Pleural Effusion,ROC-AUC,0.0165,0.0164,0.0026,0.0116,0.0218,10000,0,100.0
+B3_Seed42,fgsm,Pleural Effusion,Average Precision,0.2182,0.218,0.0156,0.1878,0.2492,10000,0,100.0
+B3_Seed42,pgd10,Atelectasis,ROC-AUC,0.0,0.0,0.0,0.0,0.0,10000,0,100.0
+B3_Seed42,pgd10,Atelectasis,Average Precision,0.1685,0.1687,0.0085,0.1524,0.1855,10000,0,100.0
+B3_Seed42,pgd10,Cardiomegaly,ROC-AUC,0.0049,0.0048,0.0019,0.0016,0.0088,10000,0,100.0
+B3_Seed42,pgd10,Cardiomegaly,Average Precision,0.0706,0.0708,0.0073,0.0572,0.0859,10000,0,100.0
+B3_Seed42,pgd10,Consolidation,ROC-AUC,0.0696,0.0694,0.0071,0.0558,0.0833,10000,0,100.0
+B3_Seed42,pgd10,Consolidation,Average Precision,0.033,0.0332,0.0036,0.0263,0.0405,10000,0,100.0
+B3_Seed42,pgd10,Edema,ROC-AUC,0.0006,0.0006,0.0004,0.0,0.0016,10000,0,100.0
+B3_Seed42,pgd10,Edema,Average Precision,0.1486,0.1485,0.0131,0.1233,0.1746,10000,0,100.0
+B3_Seed42,pgd10,Pleural Effusion,ROC-AUC,0.0082,0.0081,0.0025,0.0035,0.0133,10000,0,100.0
+B3_Seed42,pgd10,Pleural Effusion,Average Precision,0.2174,0.2172,0.0156,0.187,0.2482,10000,0,100.0
+B3_Seed43,clean,Atelectasis,ROC-AUC,0.6586,0.6586,0.0149,0.6289,0.6879,10000,0,100.0
+B3_Seed43,clean,Atelectasis,Average Precision,0.4228,0.4248,0.0234,0.3804,0.4712,10000,0,100.0
+B3_Seed43,clean,Cardiomegaly,ROC-AUC,0.6901,0.6898,0.0247,0.6403,0.7373,10000,0,100.0
+B3_Seed43,clean,Cardiomegaly,Average Precision,0.2771,0.2794,0.0398,0.2068,0.3618,10000,0,100.0
+B3_Seed43,clean,Consolidation,ROC-AUC,0.6626,0.6624,0.0257,0.6115,0.7122,10000,0,100.0
+B3_Seed43,clean,Consolidation,Average Precision,0.1077,0.1107,0.0177,0.0785,0.1473,10000,0,100.0
+B3_Seed43,clean,Edema,ROC-AUC,0.749,0.7483,0.0155,0.7172,0.7782,10000,0,100.0
+B3_Seed43,clean,Edema,Average Precision,0.4731,0.473,0.0336,0.4058,0.5362,10000,0,100.0
+B3_Seed43,clean,Pleural Effusion,ROC-AUC,0.7737,0.7735,0.0127,0.7486,0.798,10000,0,100.0
+B3_Seed43,clean,Pleural Effusion,Average Precision,0.651,0.6509,0.0273,0.5952,0.7016,10000,0,100.0
+B3_Seed43,fgsm,Atelectasis,ROC-AUC,0.1479,0.148,0.0088,0.1315,0.1658,10000,0,100.0
+B3_Seed43,fgsm,Atelectasis,Average Precision,0.1821,0.1825,0.0091,0.1649,0.2007,10000,0,100.0
+B3_Seed43,fgsm,Cardiomegaly,ROC-AUC,0.0405,0.0404,0.0059,0.0294,0.0527,10000,0,100.0
+B3_Seed43,fgsm,Cardiomegaly,Average Precision,0.0712,0.0713,0.0073,0.0577,0.0865,10000,0,100.0
+B3_Seed43,fgsm,Consolidation,ROC-AUC,0.1973,0.197,0.0193,0.1599,0.2354,10000,0,100.0
+B3_Seed43,fgsm,Consolidation,Average Precision,0.035,0.0355,0.0039,0.0281,0.0432,10000,0,100.0
+B3_Seed43,fgsm,Edema,ROC-AUC,0.1218,0.1218,0.013,0.0978,0.1486,10000,0,100.0
+B3_Seed43,fgsm,Edema,Average Precision,0.1579,0.1578,0.0136,0.1315,0.185,10000,0,100.0
+B3_Seed43,fgsm,Pleural Effusion,ROC-AUC,0.0292,0.029,0.0046,0.0204,0.0385,10000,0,100.0
+B3_Seed43,fgsm,Pleural Effusion,Average Precision,0.2189,0.2186,0.0157,0.1882,0.2499,10000,0,100.0
+B3_Seed43,pgd10,Atelectasis,ROC-AUC,0.0,0.0,0.0,0.0,0.0,10000,0,100.0
+B3_Seed43,pgd10,Atelectasis,Average Precision,0.1684,0.1687,0.0085,0.1524,0.1855,10000,0,100.0
+B3_Seed43,pgd10,Cardiomegaly,ROC-AUC,0.0008,0.0008,0.0006,0.0,0.0021,10000,0,100.0
+B3_Seed43,pgd10,Cardiomegaly,Average Precision,0.0704,0.0706,0.0072,0.0571,0.0856,10000,0,100.0
+B3_Seed43,pgd10,Consolidation,ROC-AUC,0.0512,0.051,0.0067,0.0386,0.0648,10000,0,100.0
+B3_Seed43,pgd10,Consolidation,Average Precision,0.0325,0.0327,0.0036,0.0259,0.0398,10000,0,100.0
+B3_Seed43,pgd10,Edema,ROC-AUC,0.0002,0.0002,0.0002,0.0,0.0007,10000,0,100.0
+B3_Seed43,pgd10,Edema,Average Precision,0.1486,0.1485,0.0131,0.1233,0.1745,10000,0,100.0
+B3_Seed43,pgd10,Pleural Effusion,ROC-AUC,0.0558,0.0552,0.0115,0.0347,0.0793,10000,0,100.0
+B3_Seed43,pgd10,Pleural Effusion,Average Precision,0.2213,0.2215,0.0165,0.1899,0.2549,10000,0,100.0
+B3_Seed44,clean,Atelectasis,ROC-AUC,0.6636,0.6637,0.015,0.634,0.6934,10000,0,100.0
+B3_Seed44,clean,Atelectasis,Average Precision,0.4393,0.441,0.0246,0.3933,0.4903,10000,0,100.0
+B3_Seed44,clean,Cardiomegaly,ROC-AUC,0.6868,0.6866,0.0253,0.6363,0.7352,10000,0,100.0
+B3_Seed44,clean,Cardiomegaly,Average Precision,0.277,0.2782,0.0394,0.2063,0.3593,10000,0,100.0
+B3_Seed44,clean,Consolidation,ROC-AUC,0.6425,0.6427,0.0269,0.5894,0.6951,10000,0,100.0
+B3_Seed44,clean,Consolidation,Average Precision,0.1068,0.1125,0.0195,0.0778,0.1543,10000,0,100.0
+B3_Seed44,clean,Edema,ROC-AUC,0.7472,0.7466,0.0152,0.7164,0.7761,10000,0,100.0
+B3_Seed44,clean,Edema,Average Precision,0.4683,0.4688,0.0332,0.4027,0.5316,10000,0,100.0
+B3_Seed44,clean,Pleural Effusion,ROC-AUC,0.7721,0.7721,0.0127,0.747,0.7966,10000,0,100.0
+B3_Seed44,clean,Pleural Effusion,Average Precision,0.6444,0.6447,0.0272,0.5901,0.6962,10000,0,100.0
+B3_Seed44,fgsm,Atelectasis,ROC-AUC,0.0302,0.0302,0.0036,0.0234,0.0374,10000,0,100.0
+B3_Seed44,fgsm,Atelectasis,Average Precision,0.1699,0.1702,0.0085,0.1536,0.1871,10000,0,100.0
+B3_Seed44,fgsm,Cardiomegaly,ROC-AUC,0.0748,0.0746,0.0087,0.0583,0.0924,10000,0,100.0
+B3_Seed44,fgsm,Cardiomegaly,Average Precision,0.0723,0.0725,0.0074,0.0587,0.0879,10000,0,100.0
+B3_Seed44,fgsm,Consolidation,ROC-AUC,0.301,0.3009,0.0249,0.2531,0.3505,10000,0,100.0
+B3_Seed44,fgsm,Consolidation,Average Precision,0.0396,0.0402,0.0044,0.0317,0.0489,10000,0,100.0
+B3_Seed44,fgsm,Edema,ROC-AUC,0.1544,0.1544,0.0141,0.1281,0.1835,10000,0,100.0
+B3_Seed44,fgsm,Edema,Average Precision,0.1623,0.1622,0.0138,0.1355,0.1898,10000,0,100.0
+B3_Seed44,fgsm,Pleural Effusion,ROC-AUC,0.0181,0.018,0.0027,0.013,0.0236,10000,0,100.0
+B3_Seed44,fgsm,Pleural Effusion,Average Precision,0.2186,0.2183,0.0156,0.1881,0.2495,10000,0,100.0
+B3_Seed44,pgd10,Atelectasis,ROC-AUC,0.0,0.0,0.0,0.0,0.0,10000,0,100.0
+B3_Seed44,pgd10,Atelectasis,Average Precision,0.1684,0.1687,0.0085,0.1524,0.1855,10000,0,100.0
+B3_Seed44,pgd10,Cardiomegaly,ROC-AUC,0.0015,0.0014,0.0008,0.0,0.0033,10000,0,100.0
+B3_Seed44,pgd10,Cardiomegaly,Average Precision,0.0705,0.0706,0.0072,0.0571,0.0857,10000,0,100.0
+B3_Seed44,pgd10,Consolidation,ROC-AUC,0.1236,0.1232,0.0101,0.1036,0.1435,10000,0,100.0
+B3_Seed44,pgd10,Consolidation,Average Precision,0.0344,0.0347,0.0038,0.0274,0.0423,10000,0,100.0
+B3_Seed44,pgd10,Edema,ROC-AUC,0.0013,0.0013,0.0009,0.0,0.0032,10000,0,100.0
+B3_Seed44,pgd10,Edema,Average Precision,0.1487,0.1486,0.0131,0.1235,0.1747,10000,0,100.0
+B3_Seed44,pgd10,Pleural Effusion,ROC-AUC,0.0019,0.0018,0.001,0.0003,0.0041,10000,0,100.0
+B3_Seed44,pgd10,Pleural Effusion,Average Precision,0.2173,0.2171,0.0155,0.187,0.248,10000,0,100.0
+B3_Seed45,clean,Atelectasis,ROC-AUC,0.6526,0.6525,0.0147,0.6232,0.6813,10000,0,100.0
+B3_Seed45,clean,Atelectasis,Average Precision,0.4189,0.4207,0.0232,0.3757,0.4672,10000,0,100.0
+B3_Seed45,clean,Cardiomegaly,ROC-AUC,0.6935,0.6932,0.0243,0.6448,0.74,10000,0,100.0
+B3_Seed45,clean,Cardiomegaly,Average Precision,0.2834,0.2853,0.0399,0.2109,0.3666,10000,0,100.0
+B3_Seed45,clean,Consolidation,ROC-AUC,0.6709,0.6708,0.0237,0.6238,0.7162,10000,0,100.0
+B3_Seed45,clean,Consolidation,Average Precision,0.1096,0.1132,0.0185,0.0798,0.152,10000,0,100.0
+B3_Seed45,clean,Edema,ROC-AUC,0.7485,0.7479,0.0151,0.7178,0.7771,10000,0,100.0
+B3_Seed45,clean,Edema,Average Precision,0.4667,0.4671,0.0328,0.4013,0.5292,10000,0,100.0
+B3_Seed45,clean,Pleural Effusion,ROC-AUC,0.7697,0.7697,0.0129,0.7443,0.7949,10000,0,100.0
+B3_Seed45,clean,Pleural Effusion,Average Precision,0.6429,0.6429,0.0278,0.5875,0.6955,10000,0,100.0
+B3_Seed45,fgsm,Atelectasis,ROC-AUC,0.0572,0.0571,0.0055,0.0467,0.0683,10000,0,100.0
+B3_Seed45,fgsm,Atelectasis,Average Precision,0.1718,0.1722,0.0086,0.1554,0.1893,10000,0,100.0
+B3_Seed45,fgsm,Cardiomegaly,ROC-AUC,0.1166,0.1164,0.0119,0.0937,0.1409,10000,0,100.0
+B3_Seed45,fgsm,Cardiomegaly,Average Precision,0.0741,0.0743,0.0075,0.0603,0.0898,10000,0,100.0
+B3_Seed45,fgsm,Consolidation,ROC-AUC,0.0893,0.089,0.0114,0.0672,0.1116,10000,0,100.0
+B3_Seed45,fgsm,Consolidation,Average Precision,0.0323,0.0326,0.0035,0.0259,0.0397,10000,0,100.0
+B3_Seed45,fgsm,Edema,ROC-AUC,0.1056,0.1057,0.0117,0.0843,0.1295,10000,0,100.0
+B3_Seed45,fgsm,Edema,Average Precision,0.1566,0.1565,0.0134,0.1306,0.1835,10000,0,100.0
+B3_Seed45,fgsm,Pleural Effusion,ROC-AUC,0.0219,0.0218,0.003,0.0162,0.0281,10000,0,100.0
+B3_Seed45,fgsm,Pleural Effusion,Average Precision,0.2186,0.2183,0.0156,0.1881,0.2495,10000,0,100.0
+B3_Seed45,pgd10,Atelectasis,ROC-AUC,0.0,0.0,0.0,0.0,0.0,10000,0,100.0
+B3_Seed45,pgd10,Atelectasis,Average Precision,0.1684,0.1687,0.0085,0.1523,0.1855,10000,0,100.0
+B3_Seed45,pgd10,Cardiomegaly,ROC-AUC,0.0043,0.0042,0.0014,0.0016,0.0071,10000,0,100.0
+B3_Seed45,pgd10,Cardiomegaly,Average Precision,0.0706,0.0707,0.0073,0.0572,0.0859,10000,0,100.0
+B3_Seed45,pgd10,Consolidation,ROC-AUC,0.0199,0.0198,0.0032,0.0136,0.0262,10000,0,100.0
+B3_Seed45,pgd10,Consolidation,Average Precision,0.0316,0.0319,0.0035,0.0252,0.0388,10000,0,100.0
+B3_Seed45,pgd10,Edema,ROC-AUC,0.0,0.0,0.0,0.0,0.0,10000,0,100.0
+B3_Seed45,pgd10,Edema,Average Precision,0.1486,0.1485,0.0131,0.1233,0.1745,10000,0,100.0
+B3_Seed45,pgd10,Pleural Effusion,ROC-AUC,0.0016,0.0016,0.0013,0.0,0.0044,10000,0,100.0
+B3_Seed45,pgd10,Pleural Effusion,Average Precision,0.2174,0.2171,0.0155,0.187,0.248,10000,0,100.0
+B3_Seed46,clean,Atelectasis,ROC-AUC,0.6649,0.6649,0.0145,0.6366,0.6936,10000,0,100.0
+B3_Seed46,clean,Atelectasis,Average Precision,0.4292,0.4308,0.0233,0.3858,0.4778,10000,0,100.0
+B3_Seed46,clean,Cardiomegaly,ROC-AUC,0.6836,0.6833,0.0252,0.6325,0.7317,10000,0,100.0
+B3_Seed46,clean,Cardiomegaly,Average Precision,0.2694,0.2717,0.0379,0.2018,0.3504,10000,0,100.0
+B3_Seed46,clean,Consolidation,ROC-AUC,0.6576,0.6574,0.0256,0.6068,0.7063,10000,0,100.0
+B3_Seed46,clean,Consolidation,Average Precision,0.1052,0.1111,0.0192,0.0778,0.1534,10000,0,100.0
+B3_Seed46,clean,Edema,ROC-AUC,0.7487,0.7479,0.0153,0.7174,0.7775,10000,0,100.0
+B3_Seed46,clean,Edema,Average Precision,0.4707,0.471,0.0334,0.4043,0.5339,10000,0,100.0
+B3_Seed46,clean,Pleural Effusion,ROC-AUC,0.7681,0.768,0.0125,0.7437,0.7922,10000,0,100.0
+B3_Seed46,clean,Pleural Effusion,Average Precision,0.6457,0.6453,0.0272,0.5904,0.6959,10000,0,100.0
+B3_Seed46,fgsm,Atelectasis,ROC-AUC,0.1016,0.1016,0.0072,0.0874,0.1158,10000,0,100.0
+B3_Seed46,fgsm,Atelectasis,Average Precision,0.1759,0.1763,0.0088,0.1592,0.1938,10000,0,100.0
+B3_Seed46,fgsm,Cardiomegaly,ROC-AUC,0.0273,0.0272,0.0044,0.0191,0.0365,10000,0,100.0
+B3_Seed46,fgsm,Cardiomegaly,Average Precision,0.0709,0.071,0.0073,0.0575,0.0862,10000,0,100.0
+B3_Seed46,fgsm,Consolidation,ROC-AUC,0.1633,0.1629,0.0176,0.1288,0.1975,10000,0,100.0
+B3_Seed46,fgsm,Consolidation,Average Precision,0.034,0.0344,0.0038,0.0273,0.0419,10000,0,100.0
+B3_Seed46,fgsm,Edema,ROC-AUC,0.0987,0.0986,0.0106,0.0787,0.1206,10000,0,100.0
+B3_Seed46,fgsm,Edema,Average Precision,0.1552,0.1552,0.0135,0.129,0.1822,10000,0,100.0
+B3_Seed46,fgsm,Pleural Effusion,ROC-AUC,0.054,0.0538,0.0053,0.0438,0.0645,10000,0,100.0
+B3_Seed46,fgsm,Pleural Effusion,Average Precision,0.2214,0.2212,0.0159,0.1905,0.2526,10000,0,100.0
+B3_Seed46,pgd10,Atelectasis,ROC-AUC,0.0,0.0,0.0,0.0,0.0,10000,0,100.0
+B3_Seed46,pgd10,Atelectasis,Average Precision,0.1684,0.1687,0.0085,0.1524,0.1855,10000,0,100.0
+B3_Seed46,pgd10,Cardiomegaly,ROC-AUC,0.0,0.0,0.0,0.0,0.0,10000,0,100.0
+B3_Seed46,pgd10,Cardiomegaly,Average Precision,0.0704,0.0705,0.0072,0.057,0.0856,10000,0,100.0
+B3_Seed46,pgd10,Consolidation,ROC-AUC,0.0391,0.039,0.0056,0.0286,0.0504,10000,0,100.0
+B3_Seed46,pgd10,Consolidation,Average Precision,0.0322,0.0324,0.0035,0.0256,0.0395,10000,0,100.0
+B3_Seed46,pgd10,Edema,ROC-AUC,0.0008,0.0008,0.0007,0.0,0.0025,10000,0,100.0
+B3_Seed46,pgd10,Edema,Average Precision,0.1486,0.1485,0.0131,0.1233,0.1745,10000,0,100.0
+B3_Seed46,pgd10,Pleural Effusion,ROC-AUC,0.0051,0.0051,0.0021,0.0015,0.0095,10000,0,100.0
+B3_Seed46,pgd10,Pleural Effusion,Average Precision,0.2174,0.2171,0.0155,0.187,0.248,10000,0,100.0
+B3_5Seed_Mean,clean,Atelectasis,ROC-AUC,0.6606,0.6606,0.0142,0.6324,0.6887,10000,0,100.0
+B3_5Seed_Mean,clean,Atelectasis,Average Precision,0.429,0.4309,0.0231,0.3859,0.4765,10000,0,100.0
+B3_5Seed_Mean,clean,Cardiomegaly,ROC-AUC,0.6893,0.689,0.0246,0.6398,0.7362,10000,0,100.0
+B3_5Seed_Mean,clean,Cardiomegaly,Average Precision,0.2759,0.2781,0.0386,0.2076,0.3581,10000,0,100.0
+B3_5Seed_Mean,clean,Consolidation,ROC-AUC,0.6579,0.6579,0.0244,0.6088,0.7053,10000,0,100.0
+B3_5Seed_Mean,clean,Consolidation,Average Precision,0.1093,0.1139,0.0185,0.0803,0.1531,10000,0,100.0
+B3_5Seed_Mean,clean,Edema,ROC-AUC,0.7491,0.7485,0.0151,0.7184,0.7776,10000,0,100.0
+B3_5Seed_Mean,clean,Edema,Average Precision,0.4703,0.4705,0.0328,0.4049,0.5323,10000,0,100.0
+B3_5Seed_Mean,clean,Pleural Effusion,ROC-AUC,0.7701,0.77,0.0126,0.7452,0.7942,10000,0,100.0
+B3_5Seed_Mean,clean,Pleural Effusion,Average Precision,0.6455,0.6454,0.0274,0.5905,0.6967,10000,0,100.0
+B3_5Seed_Mean,fgsm,Atelectasis,ROC-AUC,0.0741,0.0741,0.0049,0.0646,0.0841,10000,0,100.0
+B3_5Seed_Mean,fgsm,Atelectasis,Average Precision,0.174,0.1744,0.0087,0.1575,0.1917,10000,0,100.0
+B3_5Seed_Mean,fgsm,Cardiomegaly,ROC-AUC,0.0744,0.0742,0.0078,0.0597,0.0901,10000,0,100.0
+B3_5Seed_Mean,fgsm,Cardiomegaly,Average Precision,0.0725,0.0726,0.0074,0.0589,0.088,10000,0,100.0
+B3_5Seed_Mean,fgsm,Consolidation,ROC-AUC,0.1894,0.1892,0.0171,0.1557,0.2232,10000,0,100.0
+B3_5Seed_Mean,fgsm,Consolidation,Average Precision,0.0352,0.0356,0.0039,0.0282,0.0433,10000,0,100.0
+B3_5Seed_Mean,fgsm,Edema,ROC-AUC,0.1225,0.1226,0.0121,0.1002,0.1472,10000,0,100.0
+B3_5Seed_Mean,fgsm,Edema,Average Precision,0.1583,0.1583,0.0136,0.132,0.1854,10000,0,100.0
+B3_5Seed_Mean,fgsm,Pleural Effusion,ROC-AUC,0.0279,0.0278,0.0033,0.0216,0.0345,10000,0,100.0
+B3_5Seed_Mean,fgsm,Pleural Effusion,Average Precision,0.2191,0.2189,0.0157,0.1885,0.2501,10000,0,100.0
+B3_5Seed_Mean,pgd10,Atelectasis,ROC-AUC,0.0,0.0,0.0,0.0,0.0,10000,0,100.0
+B3_5Seed_Mean,pgd10,Atelectasis,Average Precision,0.1684,0.1687,0.0085,0.1524,0.1855,10000,0,100.0
+B3_5Seed_Mean,pgd10,Cardiomegaly,ROC-AUC,0.0023,0.0023,0.0008,0.0009,0.0039,10000,0,100.0
+B3_5Seed_Mean,pgd10,Cardiomegaly,Average Precision,0.0705,0.0707,0.0073,0.0571,0.0857,10000,0,100.0
+B3_5Seed_Mean,pgd10,Consolidation,ROC-AUC,0.0607,0.0605,0.0058,0.0494,0.0723,10000,0,100.0
+B3_5Seed_Mean,pgd10,Consolidation,Average Precision,0.0327,0.033,0.0036,0.0261,0.0402,10000,0,100.0
+B3_5Seed_Mean,pgd10,Edema,ROC-AUC,0.0006,0.0006,0.0003,0.0001,0.0012,10000,0,100.0
+B3_5Seed_Mean,pgd10,Edema,Average Precision,0.1486,0.1485,0.0131,0.1233,0.1746,10000,0,100.0
+B3_5Seed_Mean,pgd10,Pleural Effusion,ROC-AUC,0.0145,0.0143,0.0031,0.0087,0.0206,10000,0,100.0
+B3_5Seed_Mean,pgd10,Pleural Effusion,Average Precision,0.2182,0.218,0.0157,0.1876,0.2495,10000,0,100.0
+B4_Seed42,clean,Atelectasis,ROC-AUC,0.6023,0.6021,0.0139,0.5746,0.6295,10000,0,100.0
+B4_Seed42,clean,Atelectasis,Average Precision,0.3525,0.3542,0.0181,0.3191,0.39,10000,0,100.0
+B4_Seed42,clean,Cardiomegaly,ROC-AUC,0.6322,0.6322,0.0254,0.5826,0.6816,10000,0,100.0
+B4_Seed42,clean,Cardiomegaly,Average Precision,0.2325,0.2348,0.036,0.1701,0.3099,10000,0,100.0
+B4_Seed42,clean,Consolidation,ROC-AUC,0.6013,0.6016,0.0284,0.5449,0.6562,10000,0,100.0
+B4_Seed42,clean,Consolidation,Average Precision,0.0885,0.0928,0.0157,0.0658,0.1266,10000,0,100.0
+B4_Seed42,clean,Edema,ROC-AUC,0.7343,0.7337,0.0159,0.7013,0.7641,10000,0,100.0
+B4_Seed42,clean,Edema,Average Precision,0.4562,0.4564,0.033,0.3896,0.5183,10000,0,100.0
+B4_Seed42,clean,Pleural Effusion,ROC-AUC,0.7004,0.7001,0.0159,0.6692,0.7312,10000,0,100.0
+B4_Seed42,clean,Pleural Effusion,Average Precision,0.538,0.5383,0.0326,0.4735,0.6015,10000,0,100.0
+B4_Seed42,fgsm,Atelectasis,ROC-AUC,0.2261,0.2254,0.0158,0.195,0.2568,10000,0,100.0
+B4_Seed42,fgsm,Atelectasis,Average Precision,0.2111,0.2116,0.0103,0.192,0.2318,10000,0,100.0
+B4_Seed42,fgsm,Cardiomegaly,ROC-AUC,0.3034,0.303,0.019,0.266,0.3408,10000,0,100.0
+B4_Seed42,fgsm,Cardiomegaly,Average Precision,0.1004,0.101,0.01,0.0824,0.1216,10000,0,100.0
+B4_Seed42,fgsm,Consolidation,ROC-AUC,0.4383,0.4381,0.0307,0.3781,0.4977,10000,0,100.0
+B4_Seed42,fgsm,Consolidation,Average Precision,0.0576,0.0608,0.0101,0.0445,0.0844,10000,0,100.0
+B4_Seed42,fgsm,Edema,ROC-AUC,0.202,0.2021,0.0141,0.1756,0.231,10000,0,100.0
+B4_Seed42,fgsm,Edema,Average Precision,0.1955,0.1955,0.017,0.163,0.2295,10000,0,100.0
+B4_Seed42,fgsm,Pleural Effusion,ROC-AUC,0.0695,0.0698,0.0071,0.0562,0.0844,10000,0,100.0
+B4_Seed42,fgsm,Pleural Effusion,Average Precision,0.2757,0.2752,0.0197,0.2373,0.3145,10000,0,100.0
+B4_Seed42,pgd10,Atelectasis,ROC-AUC,0.1847,0.1849,0.0119,0.1621,0.2087,10000,0,100.0
+B4_Seed42,pgd10,Atelectasis,Average Precision,0.1865,0.1871,0.0096,0.1686,0.2065,10000,0,100.0
+B4_Seed42,pgd10,Cardiomegaly,ROC-AUC,0.3149,0.3147,0.0188,0.2787,0.3525,10000,0,100.0
+B4_Seed42,pgd10,Cardiomegaly,Average Precision,0.0913,0.0917,0.0098,0.0739,0.1122,10000,0,100.0
+B4_Seed42,pgd10,Consolidation,ROC-AUC,0.4765,0.4764,0.0279,0.4208,0.5301,10000,0,100.0
+B4_Seed42,pgd10,Consolidation,Average Precision,0.0548,0.056,0.0073,0.0424,0.0711,10000,0,100.0
+B4_Seed42,pgd10,Edema,ROC-AUC,0.3083,0.3087,0.016,0.2776,0.3405,10000,0,100.0
+B4_Seed42,pgd10,Edema,Average Precision,0.188,0.1881,0.0156,0.1579,0.2188,10000,0,100.0
+B4_Seed42,pgd10,Pleural Effusion,ROC-AUC,0.0131,0.0131,0.003,0.0077,0.0193,10000,0,100.0
+B4_Seed42,pgd10,Pleural Effusion,Average Precision,0.2193,0.219,0.0156,0.1889,0.25,10000,0,100.0

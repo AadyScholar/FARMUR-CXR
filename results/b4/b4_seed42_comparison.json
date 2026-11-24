@@ -1,0 +1,158 @@
+{
+  "summary_table": {
+    "clean_roc_auc": {
+      "B2_B": 0.7061,
+      "B4": 0.6541,
+      "delta": -0.052
+    },
+    "fgsm_roc_auc": {
+      "B2_B": 0.0983,
+      "B4": 0.2479,
+      "delta": 0.1496
+    },
+    "pgd10_roc_auc": {
+      "B2_B": 0.0166,
+      "B4": 0.2595,
+      "delta": 0.2429
+    },
+    "clean_pr_auc": {
+      "B2_B": 0.3882,
+      "B4": 0.3335,
+      "delta": -0.0547
+    },
+    "fgsm_pr_auc": {
+      "B2_B": 0.1315,
+      "B4": 0.168,
+      "delta": 0.0365
+    },
+    "pgd10_pr_auc": {
+      "B2_B": 0.1276,
+      "B4": 0.148,
+      "delta": 0.0204
+    },
+    "clean_pos_pred_rate": {
+      "B2_B": 1.0,
+      "B4": 1.0,
+      "delta": 0.0
+    },
+    "fgsm_pos_pred_rate": {
+      "B2_B": 1.0,
+      "B4": 1.0,
+      "delta": 0.0
+    },
+    "pgd10_pos_pred_rate": {
+      "B2_B": 1.0,
+      "B4": 1.0,
+      "delta": 0.0
+    },
+    "clean_f1": {
+      "B2_B": 0.3564,
+      "B4": 0.3564,
+      "delta": 0.0
+    },
+    "fgsm_f1": {
+      "B2_B": 0.3564,
+      "B4": 0.3564,
+      "delta": 0.0
+    },
+    "pgd10_f1": {
+      "B2_B": 0.3564,
+      "B4": 0.3564,
+      "delta": 0.0
+    },
+    "clean_sensitivity": {
+      "B2_B": 1.0,
+      "B4": 1.0,
+      "delta": 0.0
+    },
+    "pgd10_sensitivity": {
+      "B2_B": 1.0,
+      "B4": 1.0,
+      "delta": 0.0
+    },
+    "clean_specificity": {
+      "B2_B": 0.0,
+      "B4": 0.0,
+      "delta": 0.0
+    },
+    "pgd10_specificity": {
+      "B2_B": 0.0,
+      "B4": 0.0,
+      "delta": 0.0
+    },
+    "clean_sex_auc_gap": {
+      "B2_B": 0.0414,
+      "B4": 0.0406,
+      "delta": -0.0008
+    },
+    "pgd10_sex_auc_gap": {
+      "B2_B": 0.004,
+      "B4": 0.0168,
+      "delta": 0.0128
+    },
+    "clean_age_auc_gap": {
+      "B2_B": 0.057,
+      "B4": 0.0777,
+      "delta": 0.0207
+    },
+    "pgd10_age_auc_gap": {
+      "B2_B": 0.0144,
+      "B4": 0.0859,
+      "delta": 0.0715
+    }
+  },
+  "per_class_pgd10_auc": {
+    "label_Atelectasis": {
+      "B2_B": 0.0,
+      "B4": 0.1847,
+      "delta": null
+    },
+    "label_Cardiomegaly": {
+      "B2_B": 0.0049,
+      "B4": 0.3149,
+      "delta": 0.31
+    },
+    "label_Consolidation": {
+      "B2_B": 0.0696,
+      "B4": 0.4765,
+      "delta": 0.4069
+    },
+    "label_Edema": {
+      "B2_B": 0.0006,
+      "B4": 0.3083,
+      "delta": 0.3077
+    },
+    "label_Pleural Effusion": {
+      "B2_B": 0.0082,
+      "B4": 0.0131,
+      "delta": 0.0049
+    }
+  },
+  "per_class_clean_auc": {
+    "label_Atelectasis": {
+      "B2_B": 0.6632,
+      "B4": 0.6023,
+      "delta": -0.0609
+    },
+    "label_Cardiomegaly": {
+      "B2_B": 0.6925,
+      "B4": 0.6322,
+      "delta": -0.0603
+    },
+    "label_Consolidation": {
+      "B2_B": 0.6559,
+      "B4": 0.6013,
+      "delta": -0.0546
+    },
+    "label_Edema": {
+      "B2_B": 0.7522,
+      "B4": 0.7343,
+      "delta": -0.0179
+    },
+    "label_Pleural Effusion": {
+      "B2_B": 0.7669,
+      "B4": 0.7004,
+      "delta": -0.0665
+    }
+  }
+}

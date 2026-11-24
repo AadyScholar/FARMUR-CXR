@@ -1,0 +1,428 @@
+{
+  "seed": 45,
+  "checkpoint": "checkpoints/b2/b2_b_seed45_step23880.weights.h5",
+  "n_samples": 2002,
+  "primary_threshold": 0.5,
+  "eps": 0.01568627450980392,
+  "alpha": 0.00392156862745098,
+  "pgd_steps": 10,
+  "runtimes": {
+    "total_seconds": 2979.62,
+    "total_minutes": 49.66
+  },
+  "losses": {
+    "clean_bce": 0.7317,
+    "fgsm_bce": 0.844,
+    "pgd10_bce": 1.1367
+  },
+  "evaluations": {
+    "clean": {
+      "macro_roc_auc": 0.707,
+      "macro_pr_auc": 0.3843,
+      "macro_f1": 0.3564,
+      "macro_sensitivity": 1.0,
+      "macro_specificity": 0.0,
+      "macro_fnr": 0.0,
+      "macro_fpr": 1.0,
+      "total_tp_to_fn_transitions": 0,
+      "total_tn_to_fp_transitions": 0,
+      "total_prediction_flips": 0,
+      "per_class": {
+        "label_Atelectasis": {
+          "n_positive": 602,
+          "n_negative": 1400,
+          "roc_auc": 0.6526,
+          "pr_auc": 0.4189,
+          "f1": 0.4624,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Cardiomegaly": {
+          "n_positive": 268,
+          "n_negative": 1734,
+          "roc_auc": 0.6935,
+          "pr_auc": 0.2834,
+          "f1": 0.2361,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Consolidation": {
+          "n_positive": 121,
+          "n_negative": 1881,
+          "roc_auc": 0.6709,
+          "pr_auc": 0.1096,
+          "f1": 0.114,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Edema": {
+          "n_positive": 538,
+          "n_negative": 1464,
+          "roc_auc": 0.7485,
+          "pr_auc": 0.4667,
+          "f1": 0.4236,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Pleural Effusion": {
+          "n_positive": 752,
+          "n_negative": 1250,
+          "roc_auc": 0.7697,
+          "pr_auc": 0.6429,
+          "f1": 0.5461,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        }
+      },
+      "demographics": {
+        "Sex": {
+          "subgroups": {
+            "Male": {
+              "n_samples": 1126,
+              "macro_roc_auc": 0.7229,
+              "macro_pr_auc": 0.4127,
+              "macro_f1": 0.3653
+            },
+            "Female": {
+              "n_samples": 876,
+              "macro_roc_auc": 0.684,
+              "macro_pr_auc": 0.3498,
+              "macro_f1": 0.3445
+            }
+          },
+          "auc_gap": 0.0389
+        },
+        "Age": {
+          "subgroups": {
+            "<40": {
+              "n_samples": 335,
+              "macro_roc_auc": 0.7109,
+              "macro_pr_auc": 0.3381,
+              "macro_f1": 0.2869
+            },
+            "41-60": {
+              "n_samples": 571,
+              "macro_roc_auc": 0.7338,
+              "macro_pr_auc": 0.3972,
+              "macro_f1": 0.3443
+            },
+            "61-75": {
+              "n_samples": 748,
+              "macro_roc_auc": 0.6909,
+              "macro_pr_auc": 0.3965,
+              "macro_f1": 0.3794
+            },
+            ">75": {
+              "n_samples": 348,
+              "macro_roc_auc": 0.6752,
+              "macro_pr_auc": 0.3928,
+              "macro_f1": 0.3834
+            }
+          },
+          "auc_gap": 0.0586
+        }
+      }
+    },
+    "fgsm": {
+      "macro_roc_auc": 0.0781,
+      "macro_pr_auc": 0.1307,
+      "macro_f1": 0.3564,
+      "macro_sensitivity": 1.0,
+      "macro_specificity": 0.0,
+      "macro_fnr": 0.0,
+      "macro_fpr": 1.0,
+      "total_tp_to_fn_transitions": 0,
+      "total_tn_to_fp_transitions": 0,
+      "total_prediction_flips": 0,
+      "per_class": {
+        "label_Atelectasis": {
+          "n_positive": 602,
+          "n_negative": 1400,
+          "roc_auc": 0.0572,
+          "pr_auc": 0.1718,
+          "f1": 0.4624,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Cardiomegaly": {
+          "n_positive": 268,
+          "n_negative": 1734,
+          "roc_auc": 0.1166,
+          "pr_auc": 0.0741,
+          "f1": 0.2361,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Consolidation": {
+          "n_positive": 121,
+          "n_negative": 1881,
+          "roc_auc": 0.0893,
+          "pr_auc": 0.0323,
+          "f1": 0.114,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Edema": {
+          "n_positive": 538,
+          "n_negative": 1464,
+          "roc_auc": 0.1056,
+          "pr_auc": 0.1566,
+          "f1": 0.4236,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Pleural Effusion": {
+          "n_positive": 752,
+          "n_negative": 1250,
+          "roc_auc": 0.0219,
+          "pr_auc": 0.2186,
+          "f1": 0.5461,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        }
+      },
+      "demographics": {
+        "Sex": {
+          "subgroups": {
+            "Male": {
+              "n_samples": 1126,
+              "macro_roc_auc": 0.0828,
+              "macro_pr_auc": 0.1354,
+              "macro_f1": 0.3653
+            },
+            "Female": {
+              "n_samples": 876,
+              "macro_roc_auc": 0.0708,
+              "macro_pr_auc": 0.1254,
+              "macro_f1": 0.3445
+            }
+          },
+          "auc_gap": 0.012
+        },
+        "Age": {
+          "subgroups": {
+            "<40": {
+              "n_samples": 335,
+              "macro_roc_auc": 0.0996,
+              "macro_pr_auc": 0.0974,
+              "macro_f1": 0.2869
+            },
+            "41-60": {
+              "n_samples": 571,
+              "macro_roc_auc": 0.0696,
+              "macro_pr_auc": 0.1281,
+              "macro_f1": 0.3443
+            },
+            "61-75": {
+              "n_samples": 748,
+              "macro_roc_auc": 0.0777,
+              "macro_pr_auc": 0.1448,
+              "macro_f1": 0.3794
+            },
+            ">75": {
+              "n_samples": 348,
+              "macro_roc_auc": 0.0609,
+              "macro_pr_auc": 0.1443,
+              "macro_f1": 0.3834
+            }
+          },
+          "auc_gap": 0.0388
+        }
+      }
+    },
+    "pgd10": {
+      "macro_roc_auc": 0.0051,
+      "macro_pr_auc": 0.1273,
+      "macro_f1": 0.3564,
+      "macro_sensitivity": 1.0,
+      "macro_specificity": 0.0,
+      "macro_fnr": 0.0,
+      "macro_fpr": 1.0,
+      "total_tp_to_fn_transitions": 0,
+      "total_tn_to_fp_transitions": 0,
+      "total_prediction_flips": 0,
+      "per_class": {
+        "label_Atelectasis": {
+          "n_positive": 602,
+          "n_negative": 1400,
+          "roc_auc": 0.0,
+          "pr_auc": 0.1684,
+          "f1": 0.4624,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Cardiomegaly": {
+          "n_positive": 268,
+          "n_negative": 1734,
+          "roc_auc": 0.0043,
+          "pr_auc": 0.0706,
+          "f1": 0.2361,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Consolidation": {
+          "n_positive": 121,
+          "n_negative": 1881,
+          "roc_auc": 0.0199,
+          "pr_auc": 0.0316,
+          "f1": 0.114,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Edema": {
+          "n_positive": 538,
+          "n_negative": 1464,
+          "roc_auc": 0.0,
+          "pr_auc": 0.1486,
+          "f1": 0.4236,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        },
+        "label_Pleural Effusion": {
+          "n_positive": 752,
+          "n_negative": 1250,
+          "roc_auc": 0.0016,
+          "pr_auc": 0.2174,
+          "f1": 0.5461,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "fnr": 0.0,
+          "fpr": 1.0,
+          "tp_to_fn_transitions": 0,
+          "tn_to_fp_transitions": 0,
+          "prediction_flips": 0
+        }
+      },
+      "demographics": {
+        "Sex": {
+          "subgroups": {
+            "Male": {
+              "n_samples": 1126,
+              "macro_roc_auc": 0.0065,
+              "macro_pr_auc": 0.1316,
+              "macro_f1": 0.3653
+            },
+            "Female": {
+              "n_samples": 876,
+              "macro_roc_auc": 0.0033,
+              "macro_pr_auc": 0.1226,
+              "macro_f1": 0.3445
+            }
+          },
+          "auc_gap": 0.0032
+        },
+        "Age": {
+          "subgroups": {
+            "<40": {
+              "n_samples": 335,
+              "macro_roc_auc": 0.0013,
+              "macro_pr_auc": 0.0936,
+              "macro_f1": 0.2869
+            },
+            "41-60": {
+              "n_samples": 571,
+              "macro_roc_auc": 0.0039,
+              "macro_pr_auc": 0.1248,
+              "macro_f1": 0.3443
+            },
+            "61-75": {
+              "n_samples": 748,
+              "macro_roc_auc": 0.0067,
+              "macro_pr_auc": 0.1411,
+              "macro_f1": 0.3794
+            },
+            ">75": {
+              "n_samples": 348,
+              "macro_roc_auc": 0.0067,
+              "macro_pr_auc": 0.1417,
+              "macro_f1": 0.3834
+            }
+          },
+          "auc_gap": 0.0055
+        }
+      }
+    }
+  },
+  "robustness_deltas": {
+    "fgsm_delta_roc_auc": 0.6289,
+    "pgd10_delta_roc_auc": 0.7019,
+    "fgsm_delta_pr_auc": 0.2536,
+    "pgd10_delta_pr_auc": 0.257
+  },
+  "probability_shifts": {
+    "fgsm_mean_abs_prob_shift": 0.0533,
+    "pgd10_mean_abs_prob_shift": 0.1524,
+    "fgsm_max_prob_shift": 0.2157,
+    "pgd10_max_prob_shift": 0.2303
+  }
+}

@@ -1,0 +1,2 @@
+model_checkpoint_path: "test_weights_tmp.h5.tmp"
+all_model_checkpoint_paths: "test_weights_tmp.h5.tmp"
