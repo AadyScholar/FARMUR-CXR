@@ -1,0 +1,158 @@
+================================================================================
+  FARMUR-CXR: PHASE B7 — ADVERSARIAL ROBUSTNESS & COMMON CORRUPTIONS
+================================================================================
+[1/4] Loading evaluation cohort metadata...
+  Total Held-Out Cohort: 2002 images across 660 patients.
+  Stratified Core Cohort (N=256): 244 images across 68 patients (0 overlap).
+  PGD-10 Core Cohort (N=128):     128 images across 17 patients (0 overlap).
+
+[2/4] Pre-loading image arrays for N=256 cohort...
+  Images loaded in 0.26s ((244, 224, 224, 3), 140.1 MB).
+
+[3/4] Evaluating Common Corruptions across models on N=256 cohort...
+
+  Loading Model: Standard BCE (Clean Baseline)...
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [bce_seed42         | None        ]  7.5s | ROC-AUC: 0.7066 | PR-AUC: 0.4190 | F1: 0.3560 | ECE: 0.0801
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [bce_seed42         | sigma_0.05  ]  6.6s | ROC-AUC: 0.6723 | PR-AUC: 0.3870 | F1: 0.2657 | ECE: 0.1335
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [bce_seed42         | sigma_0.10  ]  6.7s | ROC-AUC: 0.6374 | PR-AUC: 0.3303 | F1: 0.2261 | ECE: 0.1125
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [bce_seed42         | factor_0.75 ]  6.8s | ROC-AUC: 0.7108 | PR-AUC: 0.4407 | F1: 0.4113 | ECE: 0.0868
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [bce_seed42         | factor_0.50 ]  6.4s | ROC-AUC: 0.7031 | PR-AUC: 0.4003 | F1: 0.4204 | ECE: 0.1044
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [bce_seed42         | delta_+0.15 ]  6.4s | ROC-AUC: 0.7032 | PR-AUC: 0.4079 | F1: 0.3839 | ECE: 0.0691
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [bce_seed42         | delta_-0.15 ]  6.5s | ROC-AUC: 0.7076 | PR-AUC: 0.4378 | F1: 0.4060 | ECE: 0.0776
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [bce_seed42         | sigma_1.0   ]  6.8s | ROC-AUC: 0.6899 | PR-AUC: 0.3855 | F1: 0.3107 | ECE: 0.0832
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [bce_seed42         | sigma_1.6   ]  7.0s | ROC-AUC: 0.6544 | PR-AUC: 0.3431 | F1: 0.2307 | ECE: 0.0837
+
+  Loading Model: Fast-AT (Adversarially Trained)...
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [b4_seed42          | None        ]  8.0s | ROC-AUC: 0.6667 | PR-AUC: 0.3777 | F1: 0.0000 | ECE: 0.2352
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [b4_seed42          | sigma_0.05  ]  7.3s | ROC-AUC: 0.6749 | PR-AUC: 0.3562 | F1: 0.0000 | ECE: 0.2352
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [b4_seed42          | sigma_0.10  ]  7.6s | ROC-AUC: 0.6534 | PR-AUC: 0.3515 | F1: 0.0000 | ECE: 0.2352
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [b4_seed42          | factor_0.75 ]  7.1s | ROC-AUC: 0.6742 | PR-AUC: 0.3769 | F1: 0.0000 | ECE: 0.2352
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [b4_seed42          | factor_0.50 ]  7.0s | ROC-AUC: 0.6730 | PR-AUC: 0.3583 | F1: 0.0078 | ECE: 0.2352
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [b4_seed42          | delta_+0.15 ]  6.9s | ROC-AUC: 0.6799 | PR-AUC: 0.3707 | F1: 0.0000 | ECE: 0.2352
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [b4_seed42          | delta_-0.15 ]  7.1s | ROC-AUC: 0.6641 | PR-AUC: 0.3901 | F1: 0.0000 | ECE: 0.2352
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [b4_seed42          | sigma_1.0   ] 11.0s | ROC-AUC: 0.6544 | PR-AUC: 0.3532 | F1: 0.0000 | ECE: 0.2352
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [b4_seed42          | sigma_1.6   ]  9.5s | ROC-AUC: 0.6325 | PR-AUC: 0.3335 | F1: 0.0000 | ECE: 0.2352
+
+  Loading Model: Class-Weighted BCE (B6)...
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [weighted_bce_seed42 | None        ]  9.3s | ROC-AUC: 0.7079 | PR-AUC: 0.4238 | F1: 0.3938 | ECE: 0.1083
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [weighted_bce_seed42 | sigma_0.05  ]  8.5s | ROC-AUC: 0.6731 | PR-AUC: 0.3880 | F1: 0.3039 | ECE: 0.1301
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [weighted_bce_seed42 | sigma_0.10  ]  7.9s | ROC-AUC: 0.6367 | PR-AUC: 0.3321 | F1: 0.2254 | ECE: 0.1142
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [weighted_bce_seed42 | factor_0.75 ]  7.7s | ROC-AUC: 0.7120 | PR-AUC: 0.4420 | F1: 0.4302 | ECE: 0.1428
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [weighted_bce_seed42 | factor_0.50 ]  7.7s | ROC-AUC: 0.7048 | PR-AUC: 0.4028 | F1: 0.4113 | ECE: 0.2076
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [weighted_bce_seed42 | delta_+0.15 ]  7.3s | ROC-AUC: 0.7033 | PR-AUC: 0.4088 | F1: 0.4031 | ECE: 0.1103
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [weighted_bce_seed42 | delta_-0.15 ]  6.8s | ROC-AUC: 0.7097 | PR-AUC: 0.4476 | F1: 0.4006 | ECE: 0.1079
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [weighted_bce_seed42 | sigma_1.0   ]  7.5s | ROC-AUC: 0.6903 | PR-AUC: 0.3878 | F1: 0.3053 | ECE: 0.0963
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+    [weighted_bce_seed42 | sigma_1.6   ]  7.3s | ROC-AUC: 0.6530 | PR-AUC: 0.3405 | F1: 0.2509 | ECE: 0.1047
+
+  Corruption analysis saved: /Users/aady/Documents/Minor antigrav/research_advancement/B7/b7_corruption_analysis.csv
+
+[4/4] Evaluating Multi-Budget Adversarial Attacks (FGSM & PGD-10)...
+
+--- Model: Standard BCE (Clean Baseline) ---
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+  [FGSM eps=1/255] Time: 44.9s | ROC-AUC: 0.0725 | PR-AUC: 0.1391 | F1: 0.0268
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+  [FGSM eps=2/255] Time: 34.4s | ROC-AUC: 0.0596 | PR-AUC: 0.1377 | F1: 0.0261
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+  [FGSM eps=4/255] Time: 35.4s | ROC-AUC: 0.0641 | PR-AUC: 0.1377 | F1: 0.0376
+  [PGD-10 eps=1/255] Time: 147.3s | ROC-AUC: 0.0723 | PR-AUC: 0.1391 | F1: 0.0095
+  [PGD-10 eps=2/255] Time: 152.9s | ROC-AUC: 0.0643 | PR-AUC: 0.1378 | F1: 0.0125
+  [PGD-10 eps=4/255] Time: 166.7s | ROC-AUC: 0.0510 | PR-AUC: 0.1373 | F1: 0.0093
+
+--- Model: Fast-AT (Adversarially Trained) ---
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+  [FGSM eps=1/255] Time: 49.9s | ROC-AUC: 0.2190 | PR-AUC: 0.1545 | F1: 0.0000
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+  [FGSM eps=2/255] Time: 41.8s | ROC-AUC: 0.1972 | PR-AUC: 0.1512 | F1: 0.0000
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+  [FGSM eps=4/255] Time: 41.0s | ROC-AUC: 0.1958 | PR-AUC: 0.1500 | F1: 0.0000
+  [PGD-10 eps=1/255] Time: 212.7s | ROC-AUC: 0.0816 | PR-AUC: 0.1432 | F1: 0.0000
+  [PGD-10 eps=2/255] Time: 218.4s | ROC-AUC: 0.1256 | PR-AUC: 0.1961 | F1: 0.0000
+  [PGD-10 eps=4/255] Time: 213.7s | ROC-AUC: 0.2283 | PR-AUC: 0.2281 | F1: 0.0000
+
+--- Model: Class-Weighted BCE (B6) ---
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+  [FGSM eps=1/255] Time: 54.8s | ROC-AUC: 0.0931 | PR-AUC: 0.1403 | F1: 0.0615
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+  [FGSM eps=2/255] Time: 45.8s | ROC-AUC: 0.0743 | PR-AUC: 0.1385 | F1: 0.0547
+/Users/aady/Documents/Minor antigrav/.venv/lib/python3.11/site-packages/sklearn/metrics/_ranking.py:469: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+  warnings.warn(
+  [FGSM eps=4/255] Time: 47.9s | ROC-AUC: 0.0733 | PR-AUC: 0.1381 | F1: 0.0540
+  [PGD-10 eps=1/255] Time: 223.1s | ROC-AUC: 0.0903 | PR-AUC: 0.1400 | F1: 0.0690
+  [PGD-10 eps=2/255] Time: 233.6s | ROC-AUC: 0.0758 | PR-AUC: 0.1386 | F1: 0.0580
+  [PGD-10 eps=4/255] Time: 212.6s | ROC-AUC: 0.0728 | PR-AUC: 0.1384 | F1: 0.0360
+
+Writing final deliverables...
+  Robustness curves CSV: /Users/aady/Documents/Minor antigrav/research_advancement/B7/b7_robustness_curves.csv
+
+================================================================================
+  PHASE B7 ADVERSARIAL & CORRUPTION EVALUATION COMPLETE
+================================================================================

@@ -1,0 +1,418 @@
+================================================================================
+  FARMUR-CXR: PHASE B6 — ADVANCED LOSS-FUNCTION EXPERIMENTAL COMPARISON
+================================================================================
+Target Classes: ['Atelectasis', 'Cardiomegaly', 'Consolidation', 'Edema', 'Pleural Effusion']
+Arms: ['bce', 'weighted_bce', 'focal_loss', 'asymmetric_loss']
+Seeds: [42, 43, 44, 45, 46]
+Total Updates per Model: 23,880 (Batch Size 16)
+================================================================================
+
+[1/4] Loading cached features and setting up patient cohorts...
+  Feature loading completed in 37.04s.
+  Train:      N = 162,155 samples
+  Dev Cohort: N = 26,870 samples (9020 unique patients)
+  Eval Cohort:N = 2,002 samples (660 unique patients)
+  Patient Disjointness Check: PASSED (0 overlap)
+
+[2/4] Executing training and evaluation across 20 experimental configurations...
+
+--- [1/20] Arm: BCE | Seed: 42 ---
+  [Resume] Found existing checkpoint: /Users/aady/Documents/Minor antigrav/checkpoints/b6/bce_seed42_step23880.weights.h5. Loading weights...
+  [Eval Results — Seed 42]
+    Eval ROC-AUC:      0.7061
+    Eval PR-AUC:       0.3882
+    Eval F1 (Univ 0.5):0.1930 (Sens: 0.1665, Spec: 0.9381)
+    Eval F1 (Dev-Opt): 0.4405 (Sens: 0.6679, Spec: 0.6181)
+    Eval ECE:          0.0384 | Brier: 0.1451
+    Sex AUC Gap:       0.0413 | Age AUC Gap: 0.0570
+
+--- [2/20] Arm: BCE | Seed: 43 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.5463
+    Step 10000 / 23880 | Loss: 0.4228
+    Step 15000 / 23880 | Loss: 0.4732
+    Step 20000 / 23880 | Loss: 0.4252
+    Step 23880 / 23880 | Loss: 0.5954
+  [Train] Completed in 6.2s (61692.9 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/bce_seed43_step23880.weights.h5
+  [Eval Results — Seed 43]
+    Eval ROC-AUC:      0.7068
+    Eval PR-AUC:       0.3864
+    Eval F1 (Univ 0.5):0.2455 (Sens: 0.2505, Spec: 0.8952)
+    Eval F1 (Dev-Opt): 0.4430 (Sens: 0.6763, Spec: 0.6220)
+    Eval ECE:          0.0700 | Brier: 0.1502
+    Sex AUC Gap:       0.0440 | Age AUC Gap: 0.0589
+
+--- [3/20] Arm: BCE | Seed: 44 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.4760
+    Step 10000 / 23880 | Loss: 0.4477
+    Step 15000 / 23880 | Loss: 0.4608
+    Step 20000 / 23880 | Loss: 0.5793
+    Step 23880 / 23880 | Loss: 0.4183
+  [Train] Completed in 5.8s (65728.6 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/bce_seed44_step23880.weights.h5
+  [Eval Results — Seed 44]
+    Eval ROC-AUC:      0.7025
+    Eval PR-AUC:       0.3872
+    Eval F1 (Univ 0.5):0.2239 (Sens: 0.1830, Spec: 0.9332)
+    Eval F1 (Dev-Opt): 0.4378 (Sens: 0.6789, Spec: 0.6125)
+    Eval ECE:          0.0387 | Brier: 0.1449
+    Sex AUC Gap:       0.0473 | Age AUC Gap: 0.0576
+
+--- [4/20] Arm: BCE | Seed: 45 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.5262
+    Step 10000 / 23880 | Loss: 0.3872
+    Step 15000 / 23880 | Loss: 0.5889
+    Step 20000 / 23880 | Loss: 0.5678
+    Step 23880 / 23880 | Loss: 0.5402
+  [Train] Completed in 5.8s (65762.4 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/bce_seed45_step23880.weights.h5
+  [Eval Results — Seed 45]
+    Eval ROC-AUC:      0.7070
+    Eval PR-AUC:       0.3843
+    Eval F1 (Univ 0.5):0.1895 (Sens: 0.1381, Spec: 0.9538)
+    Eval F1 (Dev-Opt): 0.4436 (Sens: 0.6840, Spec: 0.6197)
+    Eval ECE:          0.0396 | Brier: 0.1454
+    Sex AUC Gap:       0.0389 | Age AUC Gap: 0.0586
+
+--- [5/20] Arm: BCE | Seed: 46 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.4381
+    Step 10000 / 23880 | Loss: 0.4766
+    Step 15000 / 23880 | Loss: 0.5141
+    Step 20000 / 23880 | Loss: 0.4519
+    Step 23880 / 23880 | Loss: 0.4333
+  [Train] Completed in 6.0s (63698.6 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/bce_seed46_step23880.weights.h5
+  [Eval Results — Seed 46]
+    Eval ROC-AUC:      0.7046
+    Eval PR-AUC:       0.3841
+    Eval F1 (Univ 0.5):0.2364 (Sens: 0.2087, Spec: 0.9315)
+    Eval F1 (Dev-Opt): 0.4425 (Sens: 0.6661, Spec: 0.6290)
+    Eval ECE:          0.0848 | Brier: 0.1530
+    Sex AUC Gap:       0.0438 | Age AUC Gap: 0.0616
+
+--- [6/20] Arm: WEIGHTED_BCE | Seed: 42 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.7540
+    Step 10000 / 23880 | Loss: 0.7919
+    Step 15000 / 23880 | Loss: 0.6410
+    Step 20000 / 23880 | Loss: 0.6816
+    Step 23880 / 23880 | Loss: 0.6877
+  [Train] Completed in 6.0s (63624.5 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/weighted_bce_seed42_step23880.weights.h5
+  [Eval Results — Seed 42]
+    Eval ROC-AUC:      0.7058
+    Eval PR-AUC:       0.3871
+    Eval F1 (Univ 0.5):0.3326 (Sens: 0.3073, Spec: 0.8683)
+    Eval F1 (Dev-Opt): 0.4388 (Sens: 0.6655, Spec: 0.6160)
+    Eval ECE:          0.0784 | Brier: 0.1525
+    Sex AUC Gap:       0.0410 | Age AUC Gap: 0.0554
+
+--- [7/20] Arm: WEIGHTED_BCE | Seed: 43 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.7916
+    Step 10000 / 23880 | Loss: 0.5587
+    Step 15000 / 23880 | Loss: 0.6826
+    Step 20000 / 23880 | Loss: 0.6146
+    Step 23880 / 23880 | Loss: 0.9797
+  [Train] Completed in 5.8s (65328.7 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/weighted_bce_seed43_step23880.weights.h5
+  [Eval Results — Seed 43]
+    Eval ROC-AUC:      0.7057
+    Eval PR-AUC:       0.3844
+    Eval F1 (Univ 0.5):0.3461 (Sens: 0.4137, Spec: 0.8095)
+    Eval F1 (Dev-Opt): 0.4456 (Sens: 0.6901, Spec: 0.6175)
+    Eval ECE:          0.1455 | Brier: 0.1733
+    Sex AUC Gap:       0.0432 | Age AUC Gap: 0.0587
+
+--- [8/20] Arm: WEIGHTED_BCE | Seed: 44 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.6442
+    Step 10000 / 23880 | Loss: 0.6615
+    Step 15000 / 23880 | Loss: 0.6722
+    Step 20000 / 23880 | Loss: 0.8670
+    Step 23880 / 23880 | Loss: 0.5649
+  [Train] Completed in 5.9s (65134.8 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/weighted_bce_seed44_step23880.weights.h5
+  [Eval Results — Seed 44]
+    Eval ROC-AUC:      0.7022
+    Eval PR-AUC:       0.3853
+    Eval F1 (Univ 0.5):0.3325 (Sens: 0.3186, Spec: 0.8580)
+    Eval F1 (Dev-Opt): 0.4367 (Sens: 0.7003, Spec: 0.5872)
+    Eval ECE:          0.0728 | Brier: 0.1519
+    Sex AUC Gap:       0.0476 | Age AUC Gap: 0.0567
+
+--- [9/20] Arm: WEIGHTED_BCE | Seed: 45 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.7325
+    Step 10000 / 23880 | Loss: 0.5690
+    Step 15000 / 23880 | Loss: 0.7960
+    Step 20000 / 23880 | Loss: 0.8159
+    Step 23880 / 23880 | Loss: 0.8217
+  [Train] Completed in 5.9s (64821.5 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/weighted_bce_seed45_step23880.weights.h5
+  [Eval Results — Seed 45]
+    Eval ROC-AUC:      0.7064
+    Eval PR-AUC:       0.3834
+    Eval F1 (Univ 0.5):0.3428 (Sens: 0.3232, Spec: 0.8674)
+    Eval F1 (Dev-Opt): 0.4430 (Sens: 0.6921, Spec: 0.6168)
+    Eval ECE:          0.0977 | Brier: 0.1640
+    Sex AUC Gap:       0.0383 | Age AUC Gap: 0.0589
+
+--- [10/20] Arm: WEIGHTED_BCE | Seed: 46 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.6115
+    Step 10000 / 23880 | Loss: 0.7071
+    Step 15000 / 23880 | Loss: 0.7434
+    Step 20000 / 23880 | Loss: 0.6400
+    Step 23880 / 23880 | Loss: 0.6743
+  [Train] Completed in 5.9s (64232.8 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/weighted_bce_seed46_step23880.weights.h5
+  [Eval Results — Seed 46]
+    Eval ROC-AUC:      0.7041
+    Eval PR-AUC:       0.3832
+    Eval F1 (Univ 0.5):0.3232 (Sens: 0.3716, Spec: 0.8338)
+    Eval F1 (Dev-Opt): 0.4401 (Sens: 0.6634, Spec: 0.6297)
+    Eval ECE:          0.1478 | Brier: 0.1790
+    Sex AUC Gap:       0.0429 | Age AUC Gap: 0.0599
+
+--- [11/20] Arm: FOCAL_LOSS | Seed: 42 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.0507
+    Step 10000 / 23880 | Loss: 0.0597
+    Step 15000 / 23880 | Loss: 0.0482
+    Step 20000 / 23880 | Loss: 0.0495
+    Step 23880 / 23880 | Loss: 0.0551
+  [Train] Completed in 6.3s (60580.2 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/focal_loss_seed42_step23880.weights.h5
+  [Eval Results — Seed 42]
+    Eval ROC-AUC:      0.6991
+    Eval PR-AUC:       0.3804
+    Eval F1 (Univ 0.5):0.0918 (Sens: 0.0609, Spec: 0.9846)
+    Eval F1 (Dev-Opt): 0.4325 (Sens: 0.6791, Spec: 0.5975)
+    Eval ECE:          0.0866 | Brier: 0.1530
+    Sex AUC Gap:       0.0351 | Age AUC Gap: 0.0548
+
+--- [12/20] Arm: FOCAL_LOSS | Seed: 43 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.0585
+    Step 10000 / 23880 | Loss: 0.0446
+    Step 15000 / 23880 | Loss: 0.0490
+    Step 20000 / 23880 | Loss: 0.0445
+    Step 23880 / 23880 | Loss: 0.0665
+  [Train] Completed in 6.1s (63033.6 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/focal_loss_seed43_step23880.weights.h5
+  [Eval Results — Seed 43]
+    Eval ROC-AUC:      0.7005
+    Eval PR-AUC:       0.3791
+    Eval F1 (Univ 0.5):0.1583 (Sens: 0.1153, Spec: 0.9676)
+    Eval F1 (Dev-Opt): 0.4429 (Sens: 0.6867, Spec: 0.6092)
+    Eval ECE:          0.1307 | Brier: 0.1644
+    Sex AUC Gap:       0.0431 | Age AUC Gap: 0.0655
+
+--- [13/20] Arm: FOCAL_LOSS | Seed: 44 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.0508
+    Step 10000 / 23880 | Loss: 0.0460
+    Step 15000 / 23880 | Loss: 0.0528
+    Step 20000 / 23880 | Loss: 0.0583
+    Step 23880 / 23880 | Loss: 0.0452
+  [Train] Completed in 6.2s (61831.5 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/focal_loss_seed44_step23880.weights.h5
+  [Eval Results — Seed 44]
+    Eval ROC-AUC:      0.6972
+    Eval PR-AUC:       0.3828
+    Eval F1 (Univ 0.5):0.0601 (Sens: 0.0366, Spec: 0.9927)
+    Eval F1 (Dev-Opt): 0.4365 (Sens: 0.6797, Spec: 0.5999)
+    Eval ECE:          0.0751 | Brier: 0.1516
+    Sex AUC Gap:       0.0456 | Age AUC Gap: 0.0513
+
+--- [14/20] Arm: FOCAL_LOSS | Seed: 45 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.0545
+    Step 10000 / 23880 | Loss: 0.0393
+    Step 15000 / 23880 | Loss: 0.0671
+    Step 20000 / 23880 | Loss: 0.0594
+    Step 23880 / 23880 | Loss: 0.0602
+  [Train] Completed in 6.1s (62753.3 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/focal_loss_seed45_step23880.weights.h5
+  [Eval Results — Seed 45]
+    Eval ROC-AUC:      0.7002
+    Eval PR-AUC:       0.3788
+    Eval F1 (Univ 0.5):0.0052 (Sens: 0.0027, Spec: 0.9998)
+    Eval F1 (Dev-Opt): 0.4356 (Sens: 0.6755, Spec: 0.6131)
+    Eval ECE:          0.1089 | Brier: 0.1635
+    Sex AUC Gap:       0.0349 | Age AUC Gap: 0.0603
+
+--- [15/20] Arm: FOCAL_LOSS | Seed: 46 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.0483
+    Step 10000 / 23880 | Loss: 0.0494
+    Step 15000 / 23880 | Loss: 0.0555
+    Step 20000 / 23880 | Loss: 0.0487
+    Step 23880 / 23880 | Loss: 0.0480
+  [Train] Completed in 6.1s (62873.0 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/focal_loss_seed46_step23880.weights.h5
+  [Eval Results — Seed 46]
+    Eval ROC-AUC:      0.7001
+    Eval PR-AUC:       0.3814
+    Eval F1 (Univ 0.5):0.0240 (Sens: 0.0125, Spec: 0.9968)
+    Eval F1 (Dev-Opt): 0.4342 (Sens: 0.7031, Spec: 0.5820)
+    Eval ECE:          0.1107 | Brier: 0.1614
+    Sex AUC Gap:       0.0420 | Age AUC Gap: 0.0564
+
+--- [16/20] Arm: ASYMMETRIC_LOSS | Seed: 42 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.1627
+    Step 10000 / 23880 | Loss: 0.1879
+    Step 15000 / 23880 | Loss: 0.1636
+    Step 20000 / 23880 | Loss: 0.1694
+    Step 23880 / 23880 | Loss: 0.1884
+  [Train] Completed in 6.5s (58467.1 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/asymmetric_loss_seed42_step23880.weights.h5
+  [Eval Results — Seed 42]
+    Eval ROC-AUC:      0.6996
+    Eval PR-AUC:       0.3824
+    Eval F1 (Univ 0.5):0.4102 (Sens: 0.6609, Spec: 0.5189)
+    Eval F1 (Dev-Opt): 0.4335 (Sens: 0.6742, Spec: 0.6022)
+    Eval ECE:          0.2996 | Brier: 0.2391
+    Sex AUC Gap:       0.0346 | Age AUC Gap: 0.0506
+
+--- [17/20] Arm: ASYMMETRIC_LOSS | Seed: 43 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.1983
+    Step 10000 / 23880 | Loss: 0.1555
+    Step 15000 / 23880 | Loss: 0.1575
+    Step 20000 / 23880 | Loss: 0.1511
+    Step 23880 / 23880 | Loss: 0.2080
+  [Train] Completed in 6.2s (61597.5 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/asymmetric_loss_seed43_step23880.weights.h5
+  [Eval Results — Seed 43]
+    Eval ROC-AUC:      0.7011
+    Eval PR-AUC:       0.3813
+    Eval F1 (Univ 0.5):0.3511 (Sens: 0.7737, Spec: 0.3784)
+    Eval F1 (Dev-Opt): 0.4438 (Sens: 0.6812, Spec: 0.6144)
+    Eval ECE:          0.3349 | Brier: 0.2739
+    Sex AUC Gap:       0.0431 | Age AUC Gap: 0.0590
+
+--- [18/20] Arm: ASYMMETRIC_LOSS | Seed: 44 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.1734
+    Step 10000 / 23880 | Loss: 0.1572
+    Step 15000 / 23880 | Loss: 0.1670
+    Step 20000 / 23880 | Loss: 0.1959
+    Step 23880 / 23880 | Loss: 0.1511
+  [Train] Completed in 6.1s (62797.6 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/asymmetric_loss_seed44_step23880.weights.h5
+  [Eval Results — Seed 44]
+    Eval ROC-AUC:      0.6977
+    Eval PR-AUC:       0.3845
+    Eval F1 (Univ 0.5):0.3924 (Sens: 0.5943, Spec: 0.5910)
+    Eval F1 (Dev-Opt): 0.4379 (Sens: 0.6756, Spec: 0.6041)
+    Eval ECE:          0.2582 | Brier: 0.2163
+    Sex AUC Gap:       0.0446 | Age AUC Gap: 0.0485
+
+--- [19/20] Arm: ASYMMETRIC_LOSS | Seed: 45 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.1859
+    Step 10000 / 23880 | Loss: 0.1295
+    Step 15000 / 23880 | Loss: 0.2268
+    Step 20000 / 23880 | Loss: 0.1981
+    Step 23880 / 23880 | Loss: 0.1871
+  [Train] Completed in 6.1s (62506.6 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/asymmetric_loss_seed45_step23880.weights.h5
+  [Eval Results — Seed 45]
+    Eval ROC-AUC:      0.7014
+    Eval PR-AUC:       0.3814
+    Eval F1 (Univ 0.5):0.4250 (Sens: 0.7125, Spec: 0.5665)
+    Eval F1 (Dev-Opt): 0.4372 (Sens: 0.6996, Spec: 0.5939)
+    Eval ECE:          0.2670 | Brier: 0.2302
+    Sex AUC Gap:       0.0339 | Age AUC Gap: 0.0574
+
+--- [20/20] Arm: ASYMMETRIC_LOSS | Seed: 46 ---
+  [Train] Initiating training: 23,880 updates...
+    Step  5000 / 23880 | Loss: 0.1556
+    Step 10000 / 23880 | Loss: 0.1623
+    Step 15000 / 23880 | Loss: 0.1888
+    Step 20000 / 23880 | Loss: 0.1589
+    Step 23880 / 23880 | Loss: 0.1521
+  [Train] Completed in 6.1s (62863.8 samples/s)
+  [Save] Checkpoint saved: /Users/aady/Documents/Minor antigrav/checkpoints/b6/asymmetric_loss_seed46_step23880.weights.h5
+  [Eval Results — Seed 46]
+    Eval ROC-AUC:      0.7000
+    Eval PR-AUC:       0.3823
+    Eval F1 (Univ 0.5):0.4163 (Sens: 0.8185, Spec: 0.4333)
+    Eval F1 (Dev-Opt): 0.4356 (Sens: 0.6671, Spec: 0.6155)
+    Eval ECE:          0.3048 | Brier: 0.2509
+    Sex AUC Gap:       0.0418 | Age AUC Gap: 0.0522
+
+[3/4] Performing paired statistical significance tests vs. Baseline BCE across 5 seeds...
+
+[4/4] Writing structured deliverables...
+  Summary comparison CSV: /Users/aady/Documents/Minor antigrav/research_advancement/B6/b6_loss_comparison.csv
+  Per-class metrics CSV:  /Users/aady/Documents/Minor antigrav/research_advancement/B6/b6_per_class_metrics.csv
+  Statistical tests JSON: /Users/aady/Documents/Minor antigrav/research_advancement/B6/b6_statistical_tests.json
+  Aggregate summary JSON: /Users/aady/Documents/Minor antigrav/research_advancement/B6/b6_aggregate_summary.json
+
+================================================================================
+  PHASE B6 EXPERIMENTAL RUN COMPLETED SUCCESSFULLY
+================================================================================
+
+Arm: BCE
+  eval_macro_roc_auc    : 0.7054 +/- 0.0019
+  eval_macro_pr_auc     : 0.3860 +/- 0.0018
+  eval_macro_f1_univ    : 0.2177 +/- 0.0253
+  eval_macro_sens_univ  : 0.1894 +/- 0.0427
+  eval_macro_spec_univ  : 0.9304 +/- 0.0215
+  eval_macro_f1_opt     : 0.4415 +/- 0.0024
+  eval_macro_sens_opt   : 0.6746 +/- 0.0075
+  eval_macro_spec_opt   : 0.6203 +/- 0.0060
+  eval_macro_ece        : 0.0543 +/- 0.0217
+  eval_macro_brier      : 0.1477 +/- 0.0037
+  eval_sex_auc_gap      : 0.0431 +/- 0.0032
+  eval_age_auc_gap      : 0.0587 +/- 0.0018
+
+Arm: WEIGHTED_BCE
+  eval_macro_roc_auc    : 0.7048 +/- 0.0017
+  eval_macro_pr_auc     : 0.3847 +/- 0.0016
+  eval_macro_f1_univ    : 0.3354 +/- 0.0091
+  eval_macro_sens_univ  : 0.3469 +/- 0.0447
+  eval_macro_spec_univ  : 0.8474 +/- 0.0254
+  eval_macro_f1_opt     : 0.4408 +/- 0.0035
+  eval_macro_sens_opt   : 0.6823 +/- 0.0167
+  eval_macro_spec_opt   : 0.6134 +/- 0.0157
+  eval_macro_ece        : 0.1084 +/- 0.0361
+  eval_macro_brier      : 0.1641 +/- 0.0121
+  eval_sex_auc_gap      : 0.0426 +/- 0.0034
+  eval_age_auc_gap      : 0.0579 +/- 0.0018
+
+Arm: FOCAL_LOSS
+  eval_macro_roc_auc    : 0.6994 +/- 0.0013
+  eval_macro_pr_auc     : 0.3805 +/- 0.0017
+  eval_macro_f1_univ    : 0.0679 +/- 0.0605
+  eval_macro_sens_univ  : 0.0456 +/- 0.0450
+  eval_macro_spec_univ  : 0.9883 +/- 0.0129
+  eval_macro_f1_opt     : 0.4363 +/- 0.0040
+  eval_macro_sens_opt   : 0.6848 +/- 0.0110
+  eval_macro_spec_opt   : 0.6003 +/- 0.0121
+  eval_macro_ece        : 0.1024 +/- 0.0218
+  eval_macro_brier      : 0.1588 +/- 0.0060
+  eval_sex_auc_gap      : 0.0401 +/- 0.0049
+  eval_age_auc_gap      : 0.0577 +/- 0.0054
+
+Arm: ASYMMETRIC_LOSS
+  eval_macro_roc_auc    : 0.7000 +/- 0.0015
+  eval_macro_pr_auc     : 0.3824 +/- 0.0013
+  eval_macro_f1_univ    : 0.3990 +/- 0.0293
+  eval_macro_sens_univ  : 0.7120 +/- 0.0889
+  eval_macro_spec_univ  : 0.4976 +/- 0.0898
+  eval_macro_f1_opt     : 0.4376 +/- 0.0039
+  eval_macro_sens_opt   : 0.6795 +/- 0.0123
+  eval_macro_spec_opt   : 0.6060 +/- 0.0090
+  eval_macro_ece        : 0.2929 +/- 0.0309
+  eval_macro_brier      : 0.2421 +/- 0.0218
+  eval_sex_auc_gap      : 0.0396 +/- 0.0050
+  eval_age_auc_gap      : 0.0535 +/- 0.0045

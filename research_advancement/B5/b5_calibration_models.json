@@ -1,0 +1,31 @@
+{
+  "temperature_scaling_parameters": {
+    "Atelectasis": 0.9927,
+    "Cardiomegaly": 1.3294,
+    "Consolidation": 1.1007,
+    "Edema": 1.2245,
+    "Pleural Effusion": 1.0551
+  },
+  "platt_scaling_parameters": {
+    "Atelectasis": {
+      "coef": 0.8692108392715454,
+      "intercept": -0.15064574778079987
+    },
+    "Cardiomegaly": {
+      "coef": 0.860522449016571,
+      "intercept": 0.261292040348053
+    },
+    "Consolidation": {
+      "coef": 0.5254441499710083,
+      "intercept": -1.074895977973938
+    },
+    "Edema": {
+      "coef": 0.9158658385276794,
+      "intercept": 0.18886157870292664
+    },
+    "Pleural Effusion": {
+      "coef": 0.9359169006347656,
+      "intercept": -0.0883171558380127
+    }
+  }
+}

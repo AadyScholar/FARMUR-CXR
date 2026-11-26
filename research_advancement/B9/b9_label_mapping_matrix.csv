@@ -1,0 +1,6 @@
+target_class,chexpert_label,mimic_cxr_label,nih_chestxray14_label,padchest_label,harmonization_confidence,clinical_concordance_notes
+Atelectasis,Atelectasis,Atelectasis,Atelectasis,atelectasis / laminar atelectasis / segmental atelectasis,High (Direct 1:1 mapping),Subsegmental vs lobar collapse criteria vary across institutions
+Cardiomegaly,Cardiomegaly,Cardiomegaly,Cardiomegaly,cardiomegaly,High (Direct 1:1 mapping),Cardiothoracic ratio > 0.50 on PA; AP projections artificially magnify heart
+Consolidation,Consolidation,Consolidation,Consolidation,consolidation / alveolar pattern,Moderate-High (Overlaps with Pneumonia/Infiltration),"In NIH-14, 'Infiltration' frequently absorbs clinical consolidations"
+Edema,Edema,Edema,Edema,pulmonary edema / interstitial edema,High (Direct 1:1 mapping),"Includes vascular congestion, Kerley B-lines, and alveolar bat-wing edema"
+Pleural Effusion,Pleural Effusion,Pleural Effusion,Effusion,pleural effusion,High (Direct 1:1 mapping),Blunting of costophrenic angles on erect PA; meniscus sign on AP

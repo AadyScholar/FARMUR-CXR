@@ -1,0 +1,59 @@
+================================================================================
+  FARMUR-CXR: PHASE B8 — DEMOGRAPHIC FAIRNESS MITIGATION ENGINE
+================================================================================
+[1/5] Loading metadata and aligning demographic partitions...
+  Training partition: 162155 samples across 54854 patients.
+  Dev partition:      28872 samples across 9680 patients.
+  Held-Out Cohort:    2002 samples across 660 patients.
+
+[2/5] Loading frozen DenseNet-121 feature arrays from cache...
+  Features loaded in 1.81s: X_train=(162155, 1024), X_val=(28872, 1024), X_eval=(2002, 1024).
+
+[3/5] Training 25 classification heads (5 arms x 5 seeds)...
+
+--- Arm: bce_erm ---
+  [Seed 42] 51.3s | Macro AUC: 0.7061 | F1: 0.4410 | Sex Gap: 0.0413 | Age Gap: 0.0570
+  [Seed 43] 43.3s | Macro AUC: 0.7068 | F1: 0.4430 | Sex Gap: 0.0440 | Age Gap: 0.0589
+  [Seed 44] 44.6s | Macro AUC: 0.7025 | F1: 0.4356 | Sex Gap: 0.0473 | Age Gap: 0.0577
+  [Seed 45] 44.4s | Macro AUC: 0.7070 | F1: 0.4465 | Sex Gap: 0.0389 | Age Gap: 0.0586
+  [Seed 46] 44.4s | Macro AUC: 0.7046 | F1: 0.4425 | Sex Gap: 0.0438 | Age Gap: 0.0616
+
+--- Arm: group_balanced_sex ---
+  [Seed 42] 45.3s | Macro AUC: 0.7064 | F1: 0.4394 | Sex Gap: 0.0400 | Age Gap: 0.0600
+  [Seed 43] 40.6s | Macro AUC: 0.7067 | F1: 0.4435 | Sex Gap: 0.0429 | Age Gap: 0.0588
+  [Seed 44] 42.3s | Macro AUC: 0.7031 | F1: 0.4380 | Sex Gap: 0.0451 | Age Gap: 0.0609
+  [Seed 45] 40.2s | Macro AUC: 0.7079 | F1: 0.4449 | Sex Gap: 0.0381 | Age Gap: 0.0601
+  [Seed 46] 42.1s | Macro AUC: 0.7039 | F1: 0.4388 | Sex Gap: 0.0428 | Age Gap: 0.0633
+
+--- Arm: group_balanced_age ---
+  [Seed 42] 48.5s | Macro AUC: 0.7051 | F1: 0.4384 | Sex Gap: 0.0402 | Age Gap: 0.0552
+  [Seed 43] 26.7s | Macro AUC: 0.7048 | F1: 0.4401 | Sex Gap: 0.0422 | Age Gap: 0.0588
+  [Seed 44] 26.6s | Macro AUC: 0.7019 | F1: 0.4365 | Sex Gap: 0.0468 | Age Gap: 0.0608
+  [Seed 45] 31.3s | Macro AUC: 0.7061 | F1: 0.4427 | Sex Gap: 0.0348 | Age Gap: 0.0613
+  [Seed 46] 36.8s | Macro AUC: 0.7026 | F1: 0.4391 | Sex Gap: 0.0416 | Age Gap: 0.0577
+
+--- Arm: group_balanced_intersection ---
+  [Seed 42] 40.4s | Macro AUC: 0.7050 | F1: 0.4403 | Sex Gap: 0.0388 | Age Gap: 0.0569
+  [Seed 43] 32.7s | Macro AUC: 0.7044 | F1: 0.4442 | Sex Gap: 0.0408 | Age Gap: 0.0588
+  [Seed 44] 48.5s | Macro AUC: 0.7017 | F1: 0.4364 | Sex Gap: 0.0440 | Age Gap: 0.0642
+  [Seed 45] 43.1s | Macro AUC: 0.7067 | F1: 0.4423 | Sex Gap: 0.0340 | Age Gap: 0.0612
+  [Seed 46] 43.6s | Macro AUC: 0.7017 | F1: 0.4371 | Sex Gap: 0.0402 | Age Gap: 0.0588
+
+--- Arm: combined_class_and_group ---
+  [Seed 42] 44.9s | Macro AUC: 0.7060 | F1: 0.4411 | Sex Gap: 0.0395 | Age Gap: 0.0587
+  [Seed 43] 44.0s | Macro AUC: 0.7056 | F1: 0.4439 | Sex Gap: 0.0422 | Age Gap: 0.0596
+  [Seed 44] 54.6s | Macro AUC: 0.7027 | F1: 0.4373 | Sex Gap: 0.0452 | Age Gap: 0.0595
+  [Seed 45] 48.4s | Macro AUC: 0.7075 | F1: 0.4436 | Sex Gap: 0.0374 | Age Gap: 0.0610
+  [Seed 46] 47.2s | Macro AUC: 0.7035 | F1: 0.4393 | Sex Gap: 0.0417 | Age Gap: 0.0619
+
+[4/5] Computing statistical significance and bootstrap confidence intervals...
+  Running patient-clustered bootstrap (1,000 resamples)...
+
+[5/5] Saving Phase B8 CSV and JSON deliverables...
+  Saved: /Users/aady/Documents/Minor antigrav/research_advancement/B8/b8_fairness_intervention.csv
+  Saved: /Users/aady/Documents/Minor antigrav/research_advancement/B8/b8_subgroup_metrics.csv
+  Saved: /Users/aady/Documents/Minor antigrav/research_advancement/B8/b8_statistical_tests.json
+
+================================================================================
+  PHASE B8 TRAINING AND EVALUATION COMPLETED SUCCESSFULLY
+================================================================================

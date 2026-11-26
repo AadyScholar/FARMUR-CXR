@@ -1,0 +1,58 @@
+{
+  "bce": {
+    "eval_macro_roc_auc": "0.7054 +/- 0.0019",
+    "eval_macro_pr_auc": "0.3860 +/- 0.0018",
+    "eval_macro_f1_univ": "0.2177 +/- 0.0253",
+    "eval_macro_sens_univ": "0.1894 +/- 0.0427",
+    "eval_macro_spec_univ": "0.9304 +/- 0.0215",
+    "eval_macro_f1_opt": "0.4415 +/- 0.0024",
+    "eval_macro_sens_opt": "0.6746 +/- 0.0075",
+    "eval_macro_spec_opt": "0.6203 +/- 0.0060",
+    "eval_macro_ece": "0.0543 +/- 0.0217",
+    "eval_macro_brier": "0.1477 +/- 0.0037",
+    "eval_sex_auc_gap": "0.0431 +/- 0.0032",
+    "eval_age_auc_gap": "0.0587 +/- 0.0018"
+  },
+  "weighted_bce": {
+    "eval_macro_roc_auc": "0.7048 +/- 0.0017",
+    "eval_macro_pr_auc": "0.3847 +/- 0.0016",
+    "eval_macro_f1_univ": "0.3354 +/- 0.0091",
+    "eval_macro_sens_univ": "0.3469 +/- 0.0447",
+    "eval_macro_spec_univ": "0.8474 +/- 0.0254",
+    "eval_macro_f1_opt": "0.4408 +/- 0.0035",
+    "eval_macro_sens_opt": "0.6823 +/- 0.0167",
+    "eval_macro_spec_opt": "0.6134 +/- 0.0157",
+    "eval_macro_ece": "0.1084 +/- 0.0361",
+    "eval_macro_brier": "0.1641 +/- 0.0121",
+    "eval_sex_auc_gap": "0.0426 +/- 0.0034",
+    "eval_age_auc_gap": "0.0579 +/- 0.0018"
+  },
+  "focal_loss": {
+    "eval_macro_roc_auc": "0.6994 +/- 0.0013",
+    "eval_macro_pr_auc": "0.3805 +/- 0.0017",
+    "eval_macro_f1_univ": "0.0679 +/- 0.0605",
+    "eval_macro_sens_univ": "0.0456 +/- 0.0450",
+    "eval_macro_spec_univ": "0.9883 +/- 0.0129",
+    "eval_macro_f1_opt": "0.4363 +/- 0.0040",
+    "eval_macro_sens_opt": "0.6848 +/- 0.0110",
+    "eval_macro_spec_opt": "0.6003 +/- 0.0121",
+    "eval_macro_ece": "0.1024 +/- 0.0218",
+    "eval_macro_brier": "0.1588 +/- 0.0060",
+    "eval_sex_auc_gap": "0.0401 +/- 0.0049",
+    "eval_age_auc_gap": "0.0577 +/- 0.0054"
+  },
+  "asymmetric_loss": {
+    "eval_macro_roc_auc": "0.7000 +/- 0.0015",
+    "eval_macro_pr_auc": "0.3824 +/- 0.0013",
+    "eval_macro_f1_univ": "0.3990 +/- 0.0293",
+    "eval_macro_sens_univ": "0.7120 +/- 0.0889",
+    "eval_macro_spec_univ": "0.4976 +/- 0.0898",
+    "eval_macro_f1_opt": "0.4376 +/- 0.0039",
+    "eval_macro_sens_opt": "0.6795 +/- 0.0123",
+    "eval_macro_spec_opt": "0.6060 +/- 0.0090",
+    "eval_macro_ece": "0.2929 +/- 0.0309",
+    "eval_macro_brier": "0.2421 +/- 0.0218",
+    "eval_sex_auc_gap": "0.0396 +/- 0.0050",
+    "eval_age_auc_gap": "0.0535 +/- 0.0045"
+  }
+}
