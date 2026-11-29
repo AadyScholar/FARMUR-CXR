@@ -1,0 +1,12 @@
+test_id,test_name,status,details,tolerance,max_error
+TEST-00-CKPT-INTEGRITY,B2-B Seed 42 Checkpoint SHA-256,PASS,SHA-256 verified: d4ff77a06bc20604...,,
+TEST-01-TENSOR-SHAPES,Model Input/Output Tensor Shapes,PASS,"Input: (None, 224, 224, 3), Output: (None, 5)",,
+TEST-02-NO-SIGMOID-HEAD,Classification Head Activation is None,PASS,Head activation is 'linear' (True unbounded logits),,
+TEST-02B-LOGIT-EQUIV,Equivalence with Original B2-B Probabilities,PASS,Max absolute discrepancy = 0.00e+00 < 1e-5,1e-05,0.0
+TEST-03-BCE-NUMERICAL,BCE Implementation vs Analytical Reference,PASS,Max discrepancy = 2.98e-08 < 1e-6,1e-06,2.9802322387695312e-08
+TEST-04-FINITE-DIFF,Head Analytical Gradients vs Finite Difference,PASS,Max relative finite-difference error = 3.02e-10 < 1e-3,0.001,3.018091788258572e-10
+TEST-05-INPUT-GRADIENTS,Input Gradients Nonzero & Finite through Backbone,PASS,"Input grad norm = 0.7119, mean abs = 0.000939, all finite = True",,
+TEST-06-PERTURBATION-BUDGET,"Fast-AT Perturbation Budget L_inf <= 4/255 and [0,1] Clipping",PASS,"Max perturbation = 0.01568628 <= 0.01568627, pixel range = [0.0000, 1.0000]",0.01568627450980392,0.01568627543747425
+TEST-07-HEAD-UPDATES,Only Classification Head Variables Receive Updates,PASS,"Trainable variables (2): ['linear_head/kernel:0', 'linear_head/bias:0']. Weights successfully updated.",,
+TEST-08-BACKBONE-IMMUTABLE,DenseNet Backbone Parameters Strictly Frozen,PASS,conv1/conv and conv1/bn weights identical before and after optimizer step.,,
+TEST-09-PILOT-BATCH-TIMING,5-Batch Pilot Execution & Runtime Estimation,PASS,"Avg batch time = 8.84s, Estimated 2-epoch training time = 59.0 minutes",,
