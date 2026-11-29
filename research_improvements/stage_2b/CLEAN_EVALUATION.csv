@@ -1,0 +1,3 @@
+model_id,model_name,macro_roc_auc,macro_pr_auc,macro_f1_univ05,macro_f1_devopt,macro_sensitivity_univ05,macro_specificity_univ05,macro_pos_rate_univ05,macro_ece,macro_brier
+ModelA,B2-B Baseline (Seed 42),0.7061,0.3882,0.193,0.4414,0.1665,0.9381,0.0989,0.0384,0.1451
+ModelB,Corrected B4 Fast-AT (Seed 42),0.7055,0.3839,0.1865,0.4271,0.1403,0.9522,0.0778,0.0316,0.1444

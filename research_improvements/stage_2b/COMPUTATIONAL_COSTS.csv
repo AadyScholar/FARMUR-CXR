@@ -1,0 +1,5 @@
+component,hardware,runtime_seconds,runtime_minutes,peak_rss_mb
+"B4 Corrected Fast-AT Training (2 Epochs, 3,200 images, 400 updates)",Apple M1 (8GB),978.4,16.31,2533.6
+"Core Cohort Matched Clean & Adversarial Evaluation (2,002 images x 2 models x 3 conditions)",Apple M1 (8GB),6115.0,101.92,3086.3
+"Patient-Clustered Bootstrap Paired Tests (1,000 resamples, 660 patient clusters)",Apple M1 (8GB),35.2,0.59,1850.0
+"Publication Figures Generation (4 high-resolution 300 DPI figures)",Apple M1 (8GB),3.2,0.05,450.0

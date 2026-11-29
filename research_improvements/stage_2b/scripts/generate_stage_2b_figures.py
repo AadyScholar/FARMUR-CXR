@@ -212,10 +212,10 @@ def plot_fig4_paired_stats():
     xerr_low = diffs - ci_low
     xerr_high = ci_high - diffs
 
-    colors = ["#1b9e77" if sig else "#7570b3" for sig in df["significant_at_005"]]
-
-    ax.errorbar(diffs, y_pos, xerr=[xerr_low, xerr_high], fmt="o", color="#2b5c8f",
-                ecolor=colors, elinewidth=2.5, capsize=5, capthick=1.5, markersize=8)
+    for i in range(len(df)):
+        col = "#1b9e77" if df["significant_at_005"].iloc[i] else "#7570b3"
+        ax.errorbar(diffs[i], y_pos[i], xerr=[[xerr_low[i]], [xerr_high[i]]], fmt="o", color="#2b5c8f",
+                    ecolor=col, elinewidth=2.5, capsize=5, capthick=1.5, markersize=8)
 
     ax.axvline(x=0, color="red", ls="--", lw=1.5, label="Null Effect Line (Δ = 0)")
 
