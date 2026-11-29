@@ -25,3 +25,8 @@ Thumbs.db
 
 # Temporary / Scratch Tmp Files
 *.tmp
+*.log
+
+# Model Weights and Checkpoints (>10MB, binary checkpoints)
+checkpoints/b4_corrected/
+*.weights.h5

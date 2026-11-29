@@ -1,0 +1,42 @@
+{
+  "experiment_id": "B4_CORRECTED_SEED42",
+  "seed": 42,
+  "total_epochs": 2,
+  "batch_size": 16,
+  "total_samples": 3200,
+  "total_patients": 1007,
+  "batches_per_epoch": 200,
+  "total_updates": 400,
+  "backbone_path": "/Users/aady/Documents/Suvasini Mam Project/Project minor/FARMUR_CXR_B0_Backup/FARMUR_CXR_B0.keras",
+  "initial_weights_ckpt": "checkpoints/b2/b2_b_seed42_step23880.weights.h5",
+  "initial_weights_sha256": "d4ff77a06bc20604c198687508171faac4e4d65d14559ae8da8eab8da1c84628",
+  "fast_at_hyperparameters": {
+    "eps": 0.01568627450980392,
+    "alpha": 0.0196078431372549,
+    "loss_clean_weight": 0.5,
+    "loss_adv_weight": 0.5,
+    "optimizer": "legacy.RMSprop",
+    "learning_rate": 0.0001,
+    "architecture": "DenseNet-121 (frozen) -> GAP -> Dense(5, activation=None)",
+    "loss_function": "tf.nn.sigmoid_cross_entropy_with_logits on unbounded logits"
+  },
+  "system_info": {
+    "platform": "macOS Apple Silicon (M1 CPU)",
+    "tensorflow_version": "2.21.0",
+    "keras_version": "2.21.0"
+  },
+  "completion_summary": {
+    "final_checkpoint_path": "checkpoints/b4_corrected/b4_corrected_seed42_final.weights.h5",
+    "final_checkpoint_sha256": "b1176d8042fff97dfe563686a3fe6442c5d0b8c9bf7524b25a874d186cd0470c",
+    "total_training_time_sec": 978.37,
+    "total_training_time_min": 16.31,
+    "peak_rss_mb": 2533.56,
+    "final_head_weight_norm": 10.2996187210083,
+    "final_head_bias_norm": 0.23663482069969177,
+    "displacement_delta_W": 0.44799894094467163,
+    "displacement_delta_b": 0.00456754257902503,
+    "final_epoch_mean_clean_loss": 0.45662040457129477,
+    "final_epoch_mean_adv_loss": 1.2800686928629874,
+    "final_epoch_mean_total_loss": 0.8683445510268212
+  }
+}
