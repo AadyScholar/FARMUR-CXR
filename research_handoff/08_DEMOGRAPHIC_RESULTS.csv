@@ -1,0 +1,18 @@
+stage,model,subgroup_category,subgroup,sample_size,prevalence_macro,macro_roc_auc,macro_f1,gap_name,gap_value,notes
+B1,FARMUR_CXR_B0,Sex,Male,108,0.2796,0.6278,0.4411,Sex AUC Gap,0.0541,Validation cohort N=202
+B1,FARMUR_CXR_B0,Sex,Female,94,0.2702,0.5737,0.437,Sex AUC Gap,0.0541,Validation cohort N=202
+B1,FARMUR_CXR_B0,Age,<=40,39,0.1795,0.5828,0.2989,Age AUC Gap,0.061,Validation cohort N=202
+B1,FARMUR_CXR_B0,Age,41-60,55,0.2582,0.639,0.4727,Age AUC Gap,0.061,Validation cohort N=202
+B1,FARMUR_CXR_B0,Age,61-75,60,0.27,0.5898,0.4785,Age AUC Gap,0.061,Validation cohort N=202
+B1,FARMUR_CXR_B0,Age,>75,48,0.3833,0.578,0.5413,Age AUC Gap,0.061,Validation cohort N=202
+B3,BCE Seed 42 (Clean),Sex,Male,1126,0.2458,0.723,0.2415,Sex AUC Gap,0.0414,"Core cohort N=2,002 (354 patients)"
+B3,BCE Seed 42 (Clean),Sex,Female,876,0.2078,0.6816,0.2223,Sex AUC Gap,0.0414,"Core cohort N=2,002 (306 patients)"
+B3,BCE Seed 42 (Clean),Age,<40,335,0.1684,0.7015,0.1837,Age AUC Gap,0.057,"Core cohort N=2,002 (108 patients)"
+B3,BCE Seed 42 (Clean),Age,41-60,571,0.2084,0.7367,0.2405,Age AUC Gap,0.057,"Core cohort N=2,002 (200 patients)"
+B3,BCE Seed 42 (Clean),Age,61-75,748,0.2465,0.6902,0.2451,Age AUC Gap,0.057,"Core cohort N=2,002 (201 patients)"
+B3,BCE Seed 42 (Clean),Age,>75,348,0.2787,0.6797,0.2415,Age AUC Gap,0.057,"Core cohort N=2,002 (151 patients)"
+B8,Baseline ERM,Sex Gap,Male vs Female,2002,0.2279,0.7054,0.4417,Sex AUC Gap,0.0431,5-seed mean +/- 0.0028
+B8,Group-Balanced Sex,Sex Gap,Male vs Female,2002,0.2279,0.7056,0.4409,Sex AUC Gap,0.0418,p=0.0063 vs ERM; Macro AUC preserved
+B8,Intersectional Reweighting,Sex Gap,Male vs Female,2002,0.2279,0.7039,0.4401,Sex AUC Gap,0.0396,p=0.0009 vs ERM (-8.1% relative gap reduction)
+B8,Baseline ERM,Age Gap,Max vs Min Age Bin,2002,0.2279,0.7054,0.4417,Age AUC Gap,0.0588,5-seed mean +/- 0.0016
+B8,Intersectional Reweighting,Age Gap,Max vs Min Age Bin,2002,0.2279,0.7039,0.4401,Age AUC Gap,0.06,5-seed mean +/- 0.0025; p=0.4810 vs ERM

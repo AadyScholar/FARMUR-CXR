@@ -1,0 +1,7 @@
+method,seed,macro_ece,macro_brier,notes
+Uncalibrated Raw Sigmoid,42,0.0543,0.1478,"Evaluated on 2,002 cohort"
+Temperature Scaling,42,0.0376,0.1459,"Fitted on 26,870 dev cohort"
+Platt Scaling (Affine),42,0.0228,0.1421,"Fitted on 26,870 dev cohort (-58% error)"
+Isotonic Regression,42,0.0225,0.1436,Non-parametric piecewise linear on dev cohort
+Uncalibrated 5-Seed Mean,5-Seed Mean,0.0543,0.1477,"Std: ECE 0.0217, Brier 0.0037"
+Platt Scaling 5-Seed Mean,5-Seed Mean,0.0228,0.1435,"Std: ECE 0.0023, Brier 0.0002"

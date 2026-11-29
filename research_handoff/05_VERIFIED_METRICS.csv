@@ -1,0 +1,40 @@
+stage_id,model_name,seed,condition,metric_name,subgroup,value,unit,sample_size,patient_count,source_artifact,evidence_classification,notes
+B0,DenseNet-121 Baseline (Notebook),1,Historical,Validation Macro F1,Overall,0.3991,score,16,Unknown,notebooke443e74d1d (1).ipynb Cell 29,HISTORICAL,Computed on single batch of 16 augmented images via next(generator)
+B0,DenseNet-121 Baseline (Notebook),1,Historical,Validation Soft-F1 Loss,Overall,0.5886,loss,16,Unknown,notebooke443e74d1d (1).ipynb Cell 29,HISTORICAL,Epoch 2 final validation loss
+B0,DenseNet-121 Baseline (Screenshot),Unknown,Historical,Reported Macro F1,Overall,0.56,score,16,Unknown,one 2026-11-05 at 10.55.33 PM.png,HISTORICAL,Screenshot claim; not reproducible from preserved notebook output
+B0,DenseNet-121 Baseline (Screenshot),Unknown,Historical,Reported Soft-F1 Loss,Overall,0.45,loss,16,Unknown,one 2026-11-05 at 10.55.33 PM.png,HISTORICAL,Screenshot claim; not reproducible from preserved notebook output
+B1,FARMUR_CXR_B0 (Bilinear),42,Clean Deterministic,Macro ROC-AUC,Overall,0.6019,score,202,200,results/b1_summary_metrics.json,VERIFIED,"Atelectasis, Edema, Effusion AUC=0.50 due to 100% positive saturation"
+B1,FARMUR_CXR_B0 (Bilinear),42,Clean Deterministic,Macro F1,Overall,0.437,score,202,200,results/b1_summary_metrics.json,VERIFIED,Threshold 0.50
+B1,FARMUR_CXR_B0 (Bilinear),42,Clean Deterministic,Macro Sensitivity,Overall,0.7527,rate,202,200,results/b1_summary_metrics.json,VERIFIED,Artificially high due to saturation
+B1,FARMUR_CXR_B0 (Bilinear),42,Clean Deterministic,Macro Specificity,Overall,0.3397,rate,202,200,results/b1_summary_metrics.json,CORRECTED,"Arithmetic mean of class specificities [0, 0.7279, 0.9706, 0, 0]; not 0.0000"
+B1-R,FARMUR_CXR_B0 (Nearest),42,Clean Deterministic,Macro Prob ROC-AUC,Overall,0.5953,score,202,200,results/b1_r_summary_metrics.json,VERIFIED,Nearest neighbor interpolation
+B1-R,FARMUR_CXR_B0 (Nearest),42,Clean Deterministic,Macro Logit ROC-AUC,Overall,0.5001,score,202,200,results/b1_r_summary_metrics.json,VERIFIED,Pre-sigmoid logits show inverse ranking on saturated classes
+B1-R,FARMUR_CXR_B0 (Nearest),42,Clean Deterministic,Macro Specificity,Overall,0.3094,rate,202,200,results/b1_r_summary_metrics.json,VERIFIED,Arithmetic mean across 5 classes
+B2,Arm B2-A (Soft-F1),5-Seed Mean,Internal Val,Macro Logit ROC-AUC,Overall,0.5619,score,28872,9680,results/b2/b2_seeds_summary.csv,VERIFIED,Standard deviation: 0.0461
+B2,Arm B2-B (BCE with Logits),5-Seed Mean,Internal Val,Macro Logit ROC-AUC,Overall,0.6983,score,28872,9680,results/b2/b2_seeds_summary.csv,VERIFIED,Standard deviation: 0.0006; p=0.0027 vs Soft-F1
+B2,Arm B2-A (Soft-F1),5-Seed Mean,Internal Val,Macro F1 (tau=0.50),Overall,0.4044,score,28872,9680,results/b2/b2_seeds_summary.csv,VERIFIED,Standard deviation: 0.0163
+B2,Arm B2-B (BCE with Logits),5-Seed Mean,Internal Val,Macro F1 (tau=0.50),Overall,0.2321,score,28872,9680,results/b2/b2_seeds_summary.csv,VERIFIED,Standard deviation: 0.0253; lower due to uncalibrated 0.50 threshold
+B3,B2-B DenseNet-121,5-Seed Mean,Clean,Macro ROC-AUC,Overall,0.7054,score,2002,660,results/b3/b3_five_seed_summary.json,VERIFIED,Standard deviation: 0.0019
+B3,B2-B DenseNet-121,5-Seed Mean,FGSM (eps=4/255),Macro ROC-AUC,Overall,0.0977,score,2002,660,results/b3/b3_five_seed_summary.json,VERIFIED,Standard deviation: 0.0148
+B3,B2-B DenseNet-121,5-Seed Mean,PGD-10 (eps=4/255),Macro ROC-AUC,Overall,0.0156,score,2002,660,results/b3/b3_five_seed_summary.json,VERIFIED,Standard deviation: 0.0085; near total rank inversion under attack
+B4,Fast-AT Head Pilot,42,Clean,Macro ROC-AUC,Overall,0.6541,score,2002,660,results/b4/b4_seed42_metrics.json,VERIFIED,Degradation: -0.0520 vs clean baseline
+B4,Fast-AT Head Pilot,42,PGD-10 (eps=4/255),Macro ROC-AUC,Overall,0.2595,score,2002,660,results/b4/b4_seed42_metrics.json,VERIFIED,Shift: +0.2428 vs B3 Seed 42; still < 0.50 (inverted ranking)
+B5,B2-B Seed 42 (Uncalibrated),42,Universal Threshold (0.50),Macro F1,Overall,0.2172,score,2002,660,research_advancement/B5/b5_strategy_comparison.csv,VERIFIED,"Sensitivity: 0.1348, Specificity: 0.9301"
+B5,B2-B Seed 42 (Dev-Optimized),42,Dev-Optimized F1 Thresholds,Macro F1,Overall,0.4414,score,2002,660,research_advancement/B5/b5_strategy_comparison.csv,VERIFIED,"Sensitivity: 0.6740, Specificity: 0.6180 (+103% F1 gain)"
+B5,B2-B Seed 42 (Uncalibrated),42,Raw Sigmoid Probabilities,Macro ECE,Overall,0.0543,error,2002,660,research_advancement/B5/b5_summary_results.json,VERIFIED,Brier score: 0.1478
+B5,B2-B Seed 42 (Platt Scaled),42,Platt Temperature Scaled,Macro ECE,Overall,0.0228,error,2002,660,research_advancement/B5/b5_summary_results.json,VERIFIED,Brier score: 0.1421 (-58% ECE error reduction)
+B6,Standard BCE,5-Seed Mean,Dev-Opt Thresholds,Macro ROC-AUC,Overall,0.7054,score,2002,660,research_advancement/B6/b6_loss_comparison.csv,VERIFIED,"Std: 0.0019, Macro F1: 0.4417 +/- 0.0036"
+B6,Weighted BCE,5-Seed Mean,Dev-Opt Thresholds,Macro ROC-AUC,Overall,0.7048,score,2002,660,research_advancement/B6/b6_loss_comparison.csv,VERIFIED,"Std: 0.0017, Diff vs BCE: -0.0006 (p=0.0189)"
+B6,Focal Loss,5-Seed Mean,Dev-Opt Thresholds,Macro ROC-AUC,Overall,0.6994,score,2002,660,research_advancement/B6/b6_loss_comparison.csv,VERIFIED,"Std: 0.0013, Diff vs BCE: -0.0060 (p=0.0002)"
+B6,Asymmetric Loss,5-Seed Mean,Dev-Opt Thresholds,Macro ROC-AUC,Overall,0.7,score,2002,660,research_advancement/B6/b6_loss_comparison.csv,VERIFIED,"Std: 0.0015, Diff vs BCE: -0.0054 (p=0.0001)"
+B6,Asymmetric Loss,5-Seed Mean,Raw Output,Macro ECE,Overall,0.2929,error,2002,660,research_advancement/B6/b6_loss_comparison.csv,VERIFIED,Severe calibration penalty (+439% over BCE ECE=0.0543)
+B7,Standard BCE Seed 42,42,Gaussian Blur (sigma=1.6),Macro ROC-AUC,Overall,0.6542,score,256,72,research_advancement/B7/b7_corruption_analysis.csv,VERIFIED,Retains 92.7% of clean baseline discrimination
+B7,Standard BCE Seed 42,42,Contrast Compression (factor=0.50),Macro ROC-AUC,Overall,0.7031,score,256,72,research_advancement/B7/b7_corruption_analysis.csv,VERIFIED,Retains 99.7% of clean baseline discrimination
+B7,Standard BCE Seed 42,42,FGSM (eps=1/255),Macro ROC-AUC,Overall,0.0725,score,128,36,research_advancement/B7/b7_robustness_curves.csv,VERIFIED,Catastrophic collapse under linear logit attack
+B7,Standard BCE Seed 42,42,PGD-10 (eps=4/255),Macro ROC-AUC,Overall,0.051,score,128,36,research_advancement/B7/b7_robustness_curves.csv,VERIFIED,"Evaluated on linear logits; higher than B3 due to cohort N=128 vs 2,002 and exact gradients"
+B7,Fast-AT Seed 42,42,PGD-10 (eps=4/255),Macro ROC-AUC,Overall,0.2283,score,128,36,research_advancement/B7/b7_robustness_curves.csv,VERIFIED,"Shift upward over BCE (+0.1773), but remains < 0.50 (inverted ranking)"
+B8,Baseline ERM,5-Seed Mean,Clean Val,Sex AUC Gap,Sex Disparity,0.0431,gap,2002,660,research_advancement/B8/b8_fairness_intervention.csv,VERIFIED,"Std: 0.0028; Male AUC: 0.7230, Female AUC: 0.6816"
+B8,Group-Balanced Sex,5-Seed Mean,Clean Val,Sex AUC Gap,Sex Disparity,0.0418,gap,2002,660,research_advancement/B8/b8_fairness_intervention.csv,VERIFIED,Std: 0.0025; Narrowed gap (p=0.0063) with zero AUC loss (0.7056 vs 0.7054)
+B8,Intersectional Reweighting,5-Seed Mean,Clean Val,Sex AUC Gap,Sex Disparity,0.0396,gap,2002,660,research_advancement/B8/b8_fairness_intervention.csv,VERIFIED,Std: 0.0033; 8.1% relative reduction (p=0.0009); Macro AUC: 0.7039
+B8,Intersectional Reweighting,5-Seed Mean,Clean Val,Age AUC Gap,Age Disparity,0.06,gap,2002,660,research_advancement/B8/b8_fairness_intervention.csv,VERIFIED,Age disparity unchanged due to geriatric clinical confounding in >75
+B9,MIMIC-CXR Harmonization,N/A,Theoretical Protocol,Feasibility Score,External Transfer,0.94,score / 1.00,377110,65379,research_advancement/B9/b9_external_feasibility_summary.json,THEORETICAL,Metadata & literature feasibility analysis; untested on physical DICOM files

@@ -1,0 +1,16 @@
+stage,model,pathology,positives,negatives,prevalence,roc_auc,pr_auc,f1_at_05,sensitivity,specificity,saturation_status
+B1,FARMUR_CXR_B0,Atelectasis,75,127,0.3713,0.5,0.3713,0.5415,1.0,0.0,100% Saturated (p=1.0)
+B1,FARMUR_CXR_B0,Cardiomegaly,66,136,0.3267,0.6966,0.5067,0.539,0.5758,0.7279,Continuous
+B1,FARMUR_CXR_B0,Consolidation,32,170,0.1584,0.8127,0.5455,0.2791,0.1875,0.9706,Continuous
+B1,FARMUR_CXR_B0,Edema,42,160,0.2079,0.5,0.2079,0.3443,1.0,0.0,100% Saturated (p=1.0)
+B1,FARMUR_CXR_B0,Pleural Effusion,64,138,0.3168,0.5,0.3168,0.4812,1.0,0.0,100% Saturated (p=1.0)
+B2-B,BCE Seed 42,Atelectasis,602,1400,0.3007,0.6931,0.4485,0.3951,0.2824,0.9329,Calibrated Logits
+B2-B,BCE Seed 42,Cardiomegaly,268,1734,0.1339,0.6925,0.2723,0.1884,0.1157,0.9752,Calibrated Logits
+B2-B,BCE Seed 42,Consolidation,121,1881,0.0604,0.6728,0.1384,0.0,0.0,0.9995,Calibrated Logits
+B2-B,BCE Seed 42,Edema,538,1464,0.2687,0.7051,0.4287,0.2014,0.1227,0.9631,Calibrated Logits
+B2-B,BCE Seed 42,Pleural Effusion,752,1250,0.3756,0.7669,0.653,0.3762,0.2527,0.9416,Calibrated Logits
+B5,BCE Seed 42 (Dev-Opt),Atelectasis,602,1400,0.3007,0.6931,0.4485,0.5186,0.6777,0.6071,Opt Tau = 0.24
+B5,BCE Seed 42 (Dev-Opt),Cardiomegaly,268,1734,0.1339,0.6925,0.2723,0.3284,0.4925,0.767,Opt Tau = 0.12
+B5,BCE Seed 42 (Dev-Opt),Consolidation,121,1881,0.0604,0.6728,0.1384,0.1983,0.8017,0.505,Opt Tau = 0.07
+B5,BCE Seed 42 (Dev-Opt),Edema,538,1464,0.2687,0.7051,0.4287,0.4789,0.7026,0.6052,Opt Tau = 0.21
+B5,BCE Seed 42 (Dev-Opt),Pleural Effusion,752,1250,0.3756,0.7669,0.653,0.6094,0.6955,0.6056,Opt Tau = 0.34

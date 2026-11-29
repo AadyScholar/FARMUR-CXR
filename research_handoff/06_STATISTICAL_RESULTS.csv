@@ -1,0 +1,16 @@
+test_id,comparison,metric,sample_unit,sample_size_n,mean_diff,ci_95_lower,ci_95_upper,test_type,test_statistic,df,p_value,significance_alpha_05,evidence_classification
+B2_Objective_Comparison_AUC,Arm B2-B (BCE) vs Arm B2-A (Soft-F1),Macro Logit ROC-AUC,Training Seed,5,0.1365,0.0892,0.1838,Paired Student t-test,6.6118,4.0,0.0027,True,VERIFIED
+B2_Objective_Comparison_AUC_Wilcoxon,Arm B2-B (BCE) vs Arm B2-A (Soft-F1),Macro Logit ROC-AUC,Training Seed,5,0.1365,,,Exact Wilcoxon signed-rank,0.0,,0.0625,False,VERIFIED
+B2_Objective_Comparison_AP,Arm B2-B (BCE) vs Arm B2-A (Soft-F1),Macro Average Precision,Training Seed,5,0.1157,0.076,0.1554,Paired Student t-test,8.0827,4.0,0.0012,True,VERIFIED
+B2_Objective_Comparison_F1_Univ,Arm B2-B (BCE) vs Arm B2-A (Soft-F1),Macro F1 at tau=0.50,Training Seed,5,-0.1723,-0.217,-0.1276,Paired Student t-test,-10.6966,4.0,0.0004,True,VERIFIED
+Bootstrap_Clean_Degradation_AUC,B4 Seed 42 vs B2-B Seed 42,Clean Macro ROC-AUC,Patient Cluster (patient_id),660,-0.052,-0.0647,-0.0394,"10,000 Patient-Clustered Bootstrap",,,< 0.0001,True,VERIFIED
+Bootstrap_PGD10_Shift_AUC,B4 Seed 42 vs B2-B Seed 42,PGD-10 Macro ROC-AUC,Patient Cluster (patient_id),660,0.2428,0.227,0.2596,"10,000 Patient-Clustered Bootstrap",,,< 0.0001,True,VERIFIED
+B6_Weighted_vs_BCE_AUC,Weighted BCE vs Standard BCE,Macro ROC-AUC,Training Seed,5,-0.0006,-0.001,-0.0002,Paired Student t-test,-3.8103,4.0,0.0189,True,VERIFIED
+B6_Weighted_vs_BCE_F1_Opt,Weighted BCE vs Standard BCE,Macro F1 (Dev-Opt),Training Seed,5,-0.0006,-0.0028,0.0017,Paired Student t-test,-0.7407,4.0,0.4999,False,VERIFIED
+B6_Focal_vs_BCE_AUC,Focal Loss vs Standard BCE,Macro ROC-AUC,Training Seed,5,-0.006,-0.0073,-0.0047,Paired Student t-test,-12.652,4.0,0.0002,True,VERIFIED
+B6_Focal_vs_BCE_ECE,Focal Loss vs Standard BCE,Macro ECE,Training Seed,5,0.0481,0.0263,0.07,Paired Student t-test,6.1138,4.0,0.0036,True,VERIFIED
+B6_ASL_vs_BCE_ECE,Asymmetric Loss vs Standard BCE,Macro ECE,Training Seed,5,0.2386,0.2106,0.2666,Paired Student t-test,23.6327,4.0,1e-05,True,VERIFIED
+B8_Group_Sex_Gap,Group-Balanced Sex vs Baseline ERM,Sex AUC Gap,Training Seed,5,-0.0013,-0.002,-0.0006,Paired Student t-test,-5.2519,4.0,0.0063,True,VERIFIED
+B8_Group_Sex_AUC,Group-Balanced Sex vs Baseline ERM,Macro ROC-AUC,Training Seed,5,0.0002,-0.0005,0.0009,Paired Student t-test,0.7161,4.0,0.5135,False,VERIFIED
+B8_Intersectional_Sex_Gap,Intersectional vs Baseline ERM,Sex AUC Gap,Training Seed,5,-0.0035,-0.0046,-0.0024,Paired Student t-test,-8.89,4.0,0.0009,True,VERIFIED
+B8_Combined_Arm_ECE,Combined Arm vs Baseline ERM,Macro ECE,Training Seed,5,0.0569,0.0361,0.0778,Paired Student t-test,7.5864,4.0,0.0016,True,VERIFIED
