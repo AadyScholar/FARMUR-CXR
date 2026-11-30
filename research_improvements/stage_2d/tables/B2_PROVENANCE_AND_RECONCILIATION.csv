@@ -1,0 +1,7 @@
+metric_name,source_file,sample_mean,sample_sd_ddof1,population_sd_ddof0,status,notes
+B2 Soft-F1 Macro ROC-AUC (Logits),results/b2/b2_seeds_summary.csv,0.561862,0.046081,0.041216,AUTHORITATIVE_MATCH,Pre-sigmoid logits; uncorrupted by numerical saturation
+B2 Soft-F1 Macro ROC-AUC (Probabilities),results/b2/b2_seeds_summary.csv,0.581858,0.037412,0.033462,AUTHORITATIVE_MATCH,Post-sigmoid probabilities; pulled to 0.50 due to >99.5% ties at 1.0 in Atelectasis and Pleural Effusion
+B2 BCE Macro ROC-AUC (Logits & Probs),results/b2/b2_seeds_summary.csv,0.698338,0.000626,0.00056,AUTHORITATIVE_MATCH,Logit and probability AUC are identical to 7 decimal places (zero saturation)
+B2 Soft-F1 Macro F1 (tau=0.50),results/b2/b2_seeds_summary.csv,0.404387,0.016347,0.014621,AUTHORITATIVE_MATCH,Sample SD is 0.0163 (corrects previous conflicting narrative reporting 0.0184)
+B2 BCE Macro F1 (tau=0.50),results/b2/b2_seeds_summary.csv,0.232101,0.025325,0.022651,AUTHORITATIVE_MATCH,Sample SD is 0.0253 (corrects previous conflicting narrative reporting 0.0156)
+B2 Paired Macro F1 Difference (BCE - Soft-F1),results/b2/b2_seeds_summary.csv,-0.172286,0.035993,0.032193,AUTHORITATIVE_MATCH,"BCE default F1 is 0.1723 lower than Soft-F1 (paired t = -10.703, p = 0.00043)"

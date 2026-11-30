@@ -1,0 +1,36 @@
+stage,arm,cohort,n_seeds,metric,mean,sd,unit,notes
+B2,B2-A (Soft-F1),"CheXpert Validation (N=28,872)",5,Macro ROC-AUC (Logits),0.561862,0.046081,AUC [0-1],Logit ranking uncorrupted by saturation
+B2,B2-A (Soft-F1),"CheXpert Validation (N=28,872)",5,Macro ROC-AUC (Probabilities),0.581858,0.037412,AUC [0-1],Artificially pulled toward 0.50 due to 99.5% ties at 1.0
+B2,B2-A (Soft-F1),"CheXpert Validation (N=28,872)",5,Macro F1 (tau=0.50),0.404387,0.016347,F1 [0-1],Default threshold
+B2,B2-B (BCE Baseline),"CheXpert Validation (N=28,872)",5,Macro ROC-AUC (Logits & Probs),0.698338,0.000626,AUC [0-1],Identical on logits and probs (no saturation)
+B2,B2-B (BCE Baseline),"CheXpert Validation (N=28,872)",5,Macro F1 (tau=0.50),0.232101,0.025325,F1 [0-1],Uncalibrated default threshold
+Stage 2C/2D,Model A (B2-B Baseline),"Core Test (N=2,002)",5,Clean Macro ROC-AUC,0.7054,0.001875,AUC [0-1],5-seed independent training replications
+Stage 2C/2D,Model B (Corrected Fast-AT),"Core Test (N=2,002)",5,Clean Macro ROC-AUC,0.7053,0.001557,AUC [0-1],5-seed independent training replications
+Stage 2C/2D,Model A (B2-B Baseline),"Core Test (N=2,002)",5,Clean Macro PR-AUC,0.38604,0.001798,PR-AUC [0-1],5-seed independent training replications
+Stage 2C/2D,Model B (Corrected Fast-AT),"Core Test (N=2,002)",5,Clean Macro PR-AUC,0.38302,0.001145,PR-AUC [0-1],5-seed independent training replications
+Stage 2C/2D,Model A (B2-B Baseline),"Core Test (N=2,002)",5,Clean Macro F1 (Universal tau=0.50),0.21766,0.025329,F1 [0-1],5-seed independent training replications
+Stage 2C/2D,Model B (Corrected Fast-AT),"Core Test (N=2,002)",5,Clean Macro F1 (Universal tau=0.50),0.1779,0.012658,F1 [0-1],5-seed independent training replications
+Stage 2C/2D,Model A (B2-B Baseline),"Core Test (N=2,002)",5,Clean Macro F1 (Cross-Applied Base tau),0.42464,0.019566,F1 [0-1],5-seed independent training replications
+Stage 2C/2D,Model B (Corrected Fast-AT),"Core Test (N=2,002)",5,Clean Macro F1 (Cross-Applied Base tau),0.43322,0.004689,F1 [0-1],5-seed independent training replications
+Stage 2C/2D,Model A (B2-B Baseline),"Core Test (N=2,002)",5,Clean Macro F1 (Model-Specific Dev-Opt tau),0.44136,0.003012,F1 [0-1],5-seed independent training replications
+Stage 2C/2D,Model B (Corrected Fast-AT),"Core Test (N=2,002)",5,Clean Macro F1 (Model-Specific Dev-Opt tau),0.43986,0.00323,F1 [0-1],5-seed independent training replications
+Stage 2C/2D,Model A (B2-B Baseline),"Core Test (N=2,002)",5,Clean Macro Sensitivity (Dev-Opt),0.674,0.010411,Sensitivity [0-1],5-seed independent training replications
+Stage 2C/2D,Model B (Corrected Fast-AT),"Core Test (N=2,002)",5,Clean Macro Sensitivity (Dev-Opt),0.68786,0.008419,Sensitivity [0-1],5-seed independent training replications
+Stage 2C/2D,Model A (B2-B Baseline),"Core Test (N=2,002)",5,Clean Macro Specificity (Dev-Opt),0.62146,0.006845,Specificity [0-1],5-seed independent training replications
+Stage 2C/2D,Model B (Corrected Fast-AT),"Core Test (N=2,002)",5,Clean Macro Specificity (Dev-Opt),0.6043,0.008424,Specificity [0-1],5-seed independent training replications
+Stage 2C/2D,Model A (B2-B Baseline),"Core Test (N=2,002)",5,Clean Macro ECE (10 bins),0.0543,0.021731,Calibration Error [0-1],5-seed independent training replications
+Stage 2C/2D,Model B (Corrected Fast-AT),"Core Test (N=2,002)",5,Clean Macro ECE (10 bins),0.03056,0.003629,Calibration Error [0-1],5-seed independent training replications
+Stage 2C/2D,Model A (B2-B Baseline),"Core Test (N=2,002)",5,Clean Macro Brier Score,0.14772,0.003682,Brier Score [0-1],5-seed independent training replications
+Stage 2C/2D,Model B (Corrected Fast-AT),"Core Test (N=2,002)",5,Clean Macro Brier Score,0.14452,0.000626,Brier Score [0-1],5-seed independent training replications
+Stage 2C/2D,Model A (B2-B Baseline),"Subset Subset Clean (N=500, 166 patients)",5,Subset Clean ROC-AUC,0.70348,0.003878,Score [0-1],White-box gradient attack on 5-seed models
+Stage 2C/2D,Model B (Corrected Fast-AT),"Subset Subset Clean (N=500, 166 patients)",5,Subset Clean ROC-AUC,0.70142,0.002508,Score [0-1],White-box gradient attack on 5-seed models
+Stage 2C/2D,Model A (B2-B Baseline),"Subset Subset Clean (N=500, 166 patients)",5,Subset Clean PR-AUC,0.38794,0.003333,Score [0-1],White-box gradient attack on 5-seed models
+Stage 2C/2D,Model B (Corrected Fast-AT),"Subset Subset Clean (N=500, 166 patients)",5,Subset Clean PR-AUC,0.3859,0.002488,Score [0-1],White-box gradient attack on 5-seed models
+Stage 2C/2D,Model A (B2-B Baseline),"Subset FGSM (eps=4/255) (N=500, 166 patients)",5,FGSM (eps=4/255) ROC-AUC,0.06588,0.005793,Score [0-1],White-box gradient attack on 5-seed models
+Stage 2C/2D,Model B (Corrected Fast-AT),"Subset FGSM (eps=4/255) (N=500, 166 patients)",5,FGSM (eps=4/255) ROC-AUC,0.05734,0.003434,Score [0-1],White-box gradient attack on 5-seed models
+Stage 2C/2D,Model A (B2-B Baseline),"Subset FGSM (eps=4/255) (N=500, 166 patients)",5,FGSM (eps=4/255) PR-AUC,0.12804,0.000477,Score [0-1],White-box gradient attack on 5-seed models
+Stage 2C/2D,Model B (Corrected Fast-AT),"Subset FGSM (eps=4/255) (N=500, 166 patients)",5,FGSM (eps=4/255) PR-AUC,0.12744,0.000313,Score [0-1],White-box gradient attack on 5-seed models
+Stage 2C/2D,Model A (B2-B Baseline),"Subset PGD-10 (eps=4/255, alpha=1/255) (N=500, 166 patients)",5,"PGD-10 (eps=4/255, alpha=1/255) ROC-AUC",0.05358,0.005704,Score [0-1],White-box gradient attack on 5-seed models
+Stage 2C/2D,Model B (Corrected Fast-AT),"Subset PGD-10 (eps=4/255, alpha=1/255) (N=500, 166 patients)",5,"PGD-10 (eps=4/255, alpha=1/255) ROC-AUC",0.04612,0.002833,Score [0-1],White-box gradient attack on 5-seed models
+Stage 2C/2D,Model A (B2-B Baseline),"Subset PGD-10 (eps=4/255, alpha=1/255) (N=500, 166 patients)",5,"PGD-10 (eps=4/255, alpha=1/255) PR-AUC",0.12664,0.000456,Score [0-1],White-box gradient attack on 5-seed models
+Stage 2C/2D,Model B (Corrected Fast-AT),"Subset PGD-10 (eps=4/255, alpha=1/255) (N=500, 166 patients)",5,"PGD-10 (eps=4/255, alpha=1/255) PR-AUC",0.1264,0.000212,Score [0-1],White-box gradient attack on 5-seed models

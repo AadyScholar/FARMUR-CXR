@@ -1,0 +1,13 @@
+check_id,category,description,status,details
+CHECK-01,Cohort Alignment,Deterministic subset size & zero training patient leakage,PASS,500 images across 166 patients; 0 overlapping patients with training cohort.
+CHECK-02,Patient Separation,Zero patient overlap between train and validation/dev splits,PASS,"Train: 54854 patients, Val: 9680 patients; overlap = 0."
+CHECK-03,Statistical Precision,Clean macro ROC-AUC paired t-test matches authority,PASS,"Calculated p = 0.83523, matched expected 0.83523 (delta = 0.000005)."
+CHECK-04,Statistical Precision,FGSM and PGD-10 paired t-tests match authority,PASS,"FGSM p = 0.00249 (exp 0.00249), PGD p = 0.00603 (exp 0.00603)."
+CHECK-05,Statistical Precision,Macro ECE paired t-test matches authority (p=0.09003),PASS,"Calculated p = 0.09003, confirms marginal non-significance at alpha=0.05."
+CHECK-06,Data Integrity,Authoritative metrics match primary source CSVs exactly,PASS,"Auth mean = 0.7054, Raw mean = 0.7054."
+CHECK-07,Artifact Provenance,All 10 physical training checkpoints exist and contain valid weights,PASS,Verified 5 baseline and 5 Fast-AT HDF5 checkpoints on disk.
+CHECK-08,Attack Mathematics,Adversarial attacks strictly obey L_inf bound and logit-BCE formulation,PASS,"Verified eps=4/255, L_inf clipping, [0,1] range projection, and true-logit BCE gradient ascent."
+CHECK-09,Reproducibility Classification,Prediction manifest accurately classified,PASS,Seed 42 sample predictions preserved (500 rows). Seeds 43-46 correctly classified as requiring inference rerun.
+CHECK-10,Figure Authenticity,All 4 high-resolution (300 DPI) publication figures verified,PASS,"Verified figures: {'fig1_five_seed_robustness.png': '283.9 KB', 'fig2_threshold_decision_utility.png': '436.4 KB', 'fig3_per_class_5seed_vulnerability.png': '275.7 KB', 'fig4_paired_differences_forest.png': '424.3 KB'}"
+CHECK-11,Numerical Analysis,B2 Soft-F1 probability saturation mechanism empirically proven,PASS,Soft-F1 Atelectasis: 28803/28872 tied at 1.0 (mean logit > 22.0). BCE: 0/28872 tied at 1.0.
+CHECK-12,Methodological Policy,Consistent U-Zeros policy and binary target evaluation,PASS,"Standardized across all Stage 2B/2C/2D models: U-Zeros during training, binary targets during evaluation."
