@@ -194,8 +194,17 @@ def make_fig3(df_stats: pd.DataFrame) -> None:
 
         ax.axvline(0.0, color="#333333", linestyle="--", linewidth=1.1)
         for idx, (yp, d, le, he, col, ps) in enumerate(zip(y_pos, diffs, lo_errs, hi_errs, colors, p_strs)):
-            ax.errorbar(d, yp, xerr=[[le], [he]], fmt="o", color=col, ecolor=col, elinewidth=1.8, capsize=4, markersize=6)
-            ax.annotate(f"{d:+.3f} ({ps})", xy=(d + he + 0.004, yp), va="center", ha="left", fontsize=8.5, color=col)
+            ax.errorbar(d, yp, xerr=[[le], [he]], fmt="o", color=col, ecolor=col, elinewidth=1.8, capsize=4, markersize=6, zorder=3)
+            ax.annotate(
+                f"{d:+.3f} ({ps})",
+                xy=(d + he + 0.004, yp),
+                va="center",
+                ha="left",
+                fontsize=8.5,
+                color=col,
+                bbox=dict(boxstyle="round,pad=0.12", facecolor="white", edgecolor="none", alpha=0.88),
+                zorder=4,
+            )
 
         ax.set_yticks(y_pos)
         ax.set_yticklabels([c[1] for c in conds])
