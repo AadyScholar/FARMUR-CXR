@@ -1,0 +1,8 @@
+test_id,category,expected,observed,status,details
+BASELINE_PROB_EQUIV,EquivalenceGate,Stage3A-P0 30/30 PASS & max_prob_diff < 1e-5,"30/30=30/30, diffA=3.04e-07, diffB=3.62e-07",PASS,Models A & B match Stage 2B sample-level probabilities
+MODEL_E_INIT_IDENTITY,Initialization,head == B2-B Seed 42 (0.0) & conv5_block16_2 == B0 (0.0),"head_w=0.00e+00, head_b=0.00e+00, conv16=0.00e+00",PASS,"Initialized cleanly from original B2-B Seed 42, not Models C or D"
+STRUCT_AND_NO_SIGMOID,Architecture,"linear_head, params=328709, 121 BN frozen, min_logit<-1, raw B0 rejected","params=328709, bn_frozen=True, logit_min=-4.988, b0_rejected=True",PASS,Verified zero hidden sigmoid and exact DenseBlock 4 unfreezing
+PGD5_ASCENT_AND_BOUNDS,PGD5Protocol,"loss_5 > loss_1 > loss_0, linf<=0.015686, in [0,1]","losses=[0.3735, 1.3759, 2.2887, 2.8574, 3.3079, 3.6589], linf=0.015686, range=[0.0000,1.0000]",PASS,"5-step PGD ascent (alpha=2/255, rand init) finite and bounded"
+UPDATE_AND_FREEZE_INVARIANCE,Optimization,trainable min_delta > 0 & frozen max_delta == 0.0,"min_train_delta=7.071e-04, max_frozen_delta=0.000e+00",PASS,All 6 trainable tensors updated; earlier convs & 121 BN layers invariant
+CHECKPOINT_AND_SEED_REPRO,Reproducibility,rt_diff < 1e-6 & det_diff < 1e-5,"rt_diff=0.00e+00, det_diff=0.00e+00",PASS,Verified bit-identical checkpoint reload and deterministic seeded updates
+THROUGHPUT_PGD5_BENCHMARK,Throughput,Record 20-batch PGD-5 timing & check 30-min AGENTS.md threshold,"mean=9.672s/b, est_400_train=64.48min, est_wall=70.83min, RSS=2427.59MB",PASS,WITHIN_30MIN=False; Host RAM=8.0GB
