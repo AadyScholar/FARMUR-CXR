@@ -286,6 +286,14 @@ def main():
     df_dev_slice = pd.read_csv(DEV_CALIB_CSV).iloc[:128]
     x_dev = load_image_batch(df_dev_slice["Path"].tolist())
     y_dev = df_dev_slice[LABEL_COLS].values.astype(np.float32)
+    for c_idx, c_name in enumerate(CLASSES):
+        pos_128 = int(np.sum(y_dev[:, c_idx] == 1))
+        neg_128 = int(np.sum(y_dev[:, c_idx] == 0))
+        pos_pgd = int(np.sum(y_dev[:args.dev_pgd_samples, c_idx] == 1))
+        neg_pgd = int(np.sum(y_dev[:args.dev_pgd_samples, c_idx] == 0))
+        assert pos_128 > 0 and neg_128 > 0, f"Clean dev slice lacks pos/neg for {c_name}"
+        assert pos_pgd > 0 and neg_pgd > 0, f"PGD dev slice lacks pos/neg for {c_name}"
+    print(f"[DevBalance] Verified pos>0 & neg>0 for all 5 pathologies in dev[:128] and dev[:{args.dev_pgd_samples}].")
     dev_noise = np.zeros_like(x_dev, dtype=np.float32)
     for i in range(len(x_dev)):
         dev_noise[i] = np.random.RandomState(42000 + i).uniform(-EPS_VAL, EPS_VAL, size=(224, 224, 3)).astype(np.float32)
@@ -335,7 +343,12 @@ def main():
             ) = [float(v.numpy()) for v in outs]
 
             assert np.isfinite(tot_l) and np.isfinite(l_mean), f"Non-finite loss/logits at step {global_step + 1}"
+            assert np.isfinite(head_gn) and np.isfinite(bbone_gn) and head_gn > 0.0 and bbone_gn > 0.0, (
+                f"Technical failure: invalid gradient norm at step {global_step + 1} (head={head_gn}, backbone={bbone_gn})"
+            )
             assert adv_linf <= EPS_VAL + 1e-6, f"PGD-5 L_inf budget exceeded: {adv_linf}"
+            rss_now = get_peak_rss_mb()
+            assert rss_now <= 7400.0, f"Technical failure: memory threshold exceeded ({rss_now} MB > 7400 MB)"
 
             global_step += 1
             batch_logs.append({
@@ -363,7 +376,7 @@ def main():
                 "init_delta_linf": init_linf,
                 "adv_delta_linf": adv_linf,
                 "step_time_sec": round(ts1 - ts0, 4),
-                "peak_rss_mb": get_peak_rss_mb()
+                "peak_rss_mb": rss_now
             })
 
             if (b + 1) % 25 == 0 or (b + 1) == n_batches:
@@ -377,6 +390,9 @@ def main():
                 d_step = run_dev_diagnostics(
                     model, diag_model, x_dev, y_dev, dev_noise, dev_pgd_iter,
                     step=global_step, run_pgd=run_pgd_now, pgd_samples=args.dev_pgd_samples
+                )
+                assert np.isfinite(d_step["dev_clean_roc_auc"]) and d_step["dev_logit_std"] >= 1e-4, (
+                    f"Technical failure: dev numerical collapse at step {global_step} (logit_std={d_step['dev_logit_std']})"
                 )
                 dev_diags.append(d_step)
                 pgd_auc_str = f"{d_step['dev_pgd10_roc_auc']:.4f}" if d_step["dev_pgd10_roc_auc"] is not None else "N/A"

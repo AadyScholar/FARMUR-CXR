@@ -1,0 +1,55 @@
+{
+  "training_summary": {
+    "model_id": "ModelE_PGD5",
+    "model_name": "Unfrozen DenseNet-121 + PGD-5 Mixed BCE (Stage 3B)",
+    "seed": 42,
+    "objective": "0.5*Clean + 0.5*PGD-5 BCE (eps=4/255, alpha=2/255, 5 steps, rand init)",
+    "optimizer": "legacy.RMSprop",
+    "head_lr": 0.0001,
+    "backbone_lr": 1e-05,
+    "trainable_params": 328709,
+    "epochs": 2,
+    "total_steps": 400,
+    "training_steps_runtime_sec": 4239.61,
+    "training_steps_runtime_min": 70.66,
+    "total_wall_runtime_sec": 4711.16,
+    "total_wall_runtime_min": 78.52,
+    "peak_rss_mb": 3892.62,
+    "epoch1_mean_clean_loss": 0.46410121768713,
+    "epoch1_mean_adv_loss": 3.1947579419612886,
+    "epoch1_mean_total_loss": 1.829429584145546,
+    "epoch2_mean_clean_loss": 0.46611176937818527,
+    "epoch2_mean_adv_loss": 2.693250540494919,
+    "epoch2_mean_total_loss": 1.5796811550855636,
+    "mean_head_grad_norm": 1.818653416931629,
+    "mean_backbone_grad_norm": 1.558527509868145,
+    "max_adv_delta_linf": 0.01568630337715149,
+    "final_dev_clean_roc_auc": 0.6758128809040554,
+    "final_dev_pgd10_roc_auc": 0.008258928571428573,
+    "final_dev_logit_std": 1.041077733039856,
+    "final_dev_gap_feat_var": 0.15090344846248627,
+    "selected_step": 100,
+    "final_checkpoint_sha256": "d34e0f46a14d22a8664977b3754eaa6765ac7d35ffd6cbf97f4abd03a9fadac5"
+  },
+  "selection": {
+    "selected_step": 100,
+    "selected_ckpt_source": "research_improvements/stage_3b/checkpoints/model_E_seed42_step100.weights.h5",
+    "eligible_steps": [
+      100,
+      200,
+      300,
+      400
+    ],
+    "dev_clean_roc_auc": 0.7023312049188848,
+    "dev_pgd10_roc_auc": 0.019419642857142858,
+    "selection_reason": "Passed dev eligibility gate; selected max dev_pgd10_roc_auc among steps {100,200,300,400}."
+  },
+  "param_deltas": {
+    "conv5_block15_1_conv/kernel:0": 0.2393808811903,
+    "conv5_block15_2_conv/kernel:0": 0.15838824212551117,
+    "conv5_block16_1_conv/kernel:0": 0.26579946279525757,
+    "conv5_block16_2_conv/kernel:0": 0.18318766355514526,
+    "linear_head/kernel:0": 0.65411376953125,
+    "linear_head/bias:0": 0.00481397844851017
+  }
+}
