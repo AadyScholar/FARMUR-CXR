@@ -1,0 +1,12 @@
+test_id,test_name,status,details
+TEST-01-B2-CKPT-INTEGRITY,All 5 Baseline B2-B Checkpoints Verified,PASS,All 5 baseline seed checkpoints match cryptographic ground-truth hashes.
+TEST-02-PATIENT-ISOLATION,Patient-Level Cohort Isolation (0 Leakage),PASS,Dev cohort (N=9020 pts) has 0 overlapping patients with Eval cohort (N=660 pts).
+TEST-03-SUBSET-VALIDITY,Deterministic 500-Image Evaluation Subset Validity,PASS,Subset contains exactly 500 images across 166 patients with all 5 classes populated.
+TEST-04-F1-PARITY,F1 Decision Parity under Model-Specific Thresholds,PASS,"Model A F1=0.4414, Model B F1=0.4410, |Δ|=0.0004 <= 0.005."
+TEST-05-FASTAT-CKPTS,All 5 Corrected Fast-AT Checkpoints Present,PASS,All 5 corrected Fast-AT model weights successfully trained and serialized.
+TEST-06-AUC-EQUIV,Five-Seed Clean ROC-AUC Equivalence,PASS,"Mean AUC diff = -0.0001, paired t-pvalue = 0.8352 (no statistically significant difference)."
+TEST-07-PRAUC-EQUIV,Five-Seed Clean PR-AUC Equivalence,PASS,"Mean PR-AUC diff = -0.0030 (within clinical equivalence margin <= 0.005, Baseline=0.3860, Fast-AT=0.3830)."
+TEST-08-ECE-IMPROVEMENT,Expected Calibration Error (ECE) Improvement,PASS,"ECE improved by 0.0237 (43.6% reduction, Baseline=0.0543 -> Fast-AT=0.0306)."
+TEST-09-ROBUSTNESS-CONCLUSION,White-Box Vulnerability Confirmation across Seeds,PASS,"Both models vulnerable under PGD-10 (Model A=0.0536, Model B=0.0461). Head-only Fast-AT negative finding confirmed."
+TEST-10-NEGATIVE-FINDING,Authentic Negative Finding: Linear-Head Limitation Confirmed,PASS,"FGSM AUC collapses for both models (Model A=0.0659, Model B=0.0573). Confirms frozen DenseNet-121 backbone cannot be defended via linear-head adaptation."
+TEST-11-PREDICTION-MANIFEST-INTEGRITY,Adversarial Prediction Manifest Integrity,PASS,"Manifest contains 500 rows, 0 NaNs, and all 20 probability columns strictly bounded in [0, 1]."

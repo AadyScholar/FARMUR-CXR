@@ -1,0 +1,6 @@
+comparison_id,stage,arm_a,arm_b,metric,sample_size,mean_diff,std_diff,t_statistic,p_value_parametric,nonparametric_test,w_statistic,p_value_nonparametric,conclusion
+B2_BCE_VS_SOFT_F1_AUC,B2,B2-B (Binary Cross-Entropy),B2-A (Soft-F1 Loss),Macro ROC-AUC,5,0.1365,0.0462,6.6118,0.00271,Exact Wilcoxon Signed-Rank,0.0,0.0625,BCE is statistically significantly superior to Soft-F1 (p = 0.0027)
+B6_WEIGHTED_BCE_VS_BCE,B6,weighted_bce,bce,Eval Macro ROC-AUC,5,-0.0006,0.0003,-3.8103,0.01893,Paired t-test,,,Statistically significant difference from BCE (p = 0.01893)
+B6_FOCAL_LOSS_VS_BCE,B6,focal_loss,bce,Eval Macro ROC-AUC,5,-0.006,0.0011,-12.652,0.00022,Paired t-test,,,Statistically significant difference from BCE (p = 0.00022)
+B6_ASYMMETRIC_LOSS_VS_BCE,B6,asymmetric_loss,bce,Eval Macro ROC-AUC,5,-0.0054,0.0008,-15.9312,9e-05,Paired t-test,,,Statistically significant difference from BCE (p = 0.00009)
+B8_INTERSECTIONAL_VS_BCE_SEX_GAP,B8,group_balanced_intersection,bce_erm,Sex AUC Gap,5,-0.0035,0.0009,-8.89,0.00088,Paired t-test,,,Statistically significant reduction in sex disparity (p = 0.00088)

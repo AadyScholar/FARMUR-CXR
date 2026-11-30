@@ -1,0 +1,1527 @@
+{
+  "metadata": {
+    "task": "Phase_B5_Threshold_Optimization_and_Calibration",
+    "dev_cohort_n": 26870,
+    "eval_cohort_n": 2002,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "timestamp": "2026-11-26 12:17:13 UTC"
+  },
+  "threshold_strategy_summary_5seeds": {
+    "universal_0.50": {
+      "macro_f1_mean": 0.2177,
+      "macro_f1_std": 0.0253,
+      "macro_sens_mean": 0.1894,
+      "macro_sens_std": 0.0427,
+      "macro_spec_mean": 0.9304,
+      "macro_spec_std": 0.0215,
+      "macro_prec_mean": 0.4625,
+      "macro_prec_std": 0.0458,
+      "macro_pos_rate_mean": 0.1082,
+      "macro_roc_auc_mean": 0.7054,
+      "macro_pr_auc_mean": 0.386
+    },
+    "f1_optimized": {
+      "macro_f1_mean": 0.4414,
+      "macro_f1_std": 0.003,
+      "macro_sens_mean": 0.674,
+      "macro_sens_std": 0.0104,
+      "macro_spec_mean": 0.6215,
+      "macro_spec_std": 0.0068,
+      "macro_prec_mean": 0.3414,
+      "macro_prec_std": 0.0028,
+      "macro_pos_rate_mean": 0.4521,
+      "macro_roc_auc_mean": 0.7054,
+      "macro_pr_auc_mean": 0.386
+    },
+    "sensitivity_80": {
+      "macro_f1_mean": 0.4329,
+      "macro_f1_std": 0.0022,
+      "macro_sens_mean": 0.8055,
+      "macro_sens_std": 0.0067,
+      "macro_spec_mean": 0.4951,
+      "macro_spec_std": 0.0051,
+      "macro_prec_mean": 0.3253,
+      "macro_prec_std": 0.0019,
+      "macro_pos_rate_mean": 0.5803,
+      "macro_roc_auc_mean": 0.7054,
+      "macro_pr_auc_mean": 0.386
+    },
+    "youden_j": {
+      "macro_f1_mean": 0.4353,
+      "macro_f1_std": 0.0033,
+      "macro_sens_mean": 0.693,
+      "macro_sens_std": 0.0206,
+      "macro_spec_mean": 0.6138,
+      "macro_spec_std": 0.0183,
+      "macro_prec_mean": 0.3438,
+      "macro_prec_std": 0.0029,
+      "macro_pos_rate_mean": 0.4626,
+      "macro_roc_auc_mean": 0.7054,
+      "macro_pr_auc_mean": 0.386
+    }
+  },
+  "calibration_summary_5seeds": {
+    "uncalibrated": {
+      "ece_mean": 0.0543,
+      "ece_std": 0.0217,
+      "brier_mean": 0.1477,
+      "brier_std": 0.0037
+    },
+    "temperature_scaling": {
+      "ece_mean": 0.0376,
+      "ece_std": 0.0149,
+      "brier_mean": 0.1459,
+      "brier_std": 0.0026
+    },
+    "platt_scaling": {
+      "ece_mean": 0.0228,
+      "ece_std": 0.0023,
+      "brier_mean": 0.1435,
+      "brier_std": 0.0002
+    },
+    "isotonic_regression": {
+      "ece_mean": 0.0225,
+      "ece_std": 0.0012,
+      "brier_mean": 0.1436,
+      "brier_std": 0.0001
+    }
+  },
+  "detailed_results_by_seed": {
+    "seed_42": {
+      "threshold_strategies": {
+        "f1_optimized": {
+          "thresholds": [
+            0.24,
+            0.12,
+            0.075,
+            0.21,
+            0.345
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7061,
+            "macro_pr_auc": 0.3882,
+            "macro_f1": 0.4414,
+            "macro_precision": 0.3393,
+            "macro_sensitivity": 0.68,
+            "macro_specificity": 0.6118,
+            "macro_pos_rate": 0.4607,
+            "macro_brier": 0.1451
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 533,
+              "fp": 955,
+              "tn": 445,
+              "fn": 69
+            },
+            "Cardiomegaly": {
+              "tp": 132,
+              "fp": 404,
+              "tn": 1330,
+              "fn": 136
+            },
+            "Consolidation": {
+              "tp": 60,
+              "fp": 542,
+              "tn": 1339,
+              "fn": 61
+            },
+            "Edema": {
+              "tp": 374,
+              "fp": 445,
+              "tn": 1019,
+              "fn": 164
+            },
+            "Pleural Effusion": {
+              "tp": 625,
+              "fp": 542,
+              "tn": 708,
+              "fn": 127
+            }
+          }
+        },
+        "sensitivity_80": {
+          "thresholds": [
+            0.275,
+            0.065,
+            0.035,
+            0.17,
+            0.385
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7061,
+            "macro_pr_auc": 0.3882,
+            "macro_f1": 0.4311,
+            "macro_precision": 0.3228,
+            "macro_sensitivity": 0.81,
+            "macro_specificity": 0.4863,
+            "macro_pos_rate": 0.5877,
+            "macro_brier": 0.1451
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 486,
+              "fp": 825,
+              "tn": 575,
+              "fn": 116
+            },
+            "Cardiomegaly": {
+              "tp": 213,
+              "fp": 915,
+              "tn": 819,
+              "fn": 55
+            },
+            "Consolidation": {
+              "tp": 106,
+              "fp": 1277,
+              "tn": 604,
+              "fn": 15
+            },
+            "Edema": {
+              "tp": 425,
+              "fp": 561,
+              "tn": 903,
+              "fn": 113
+            },
+            "Pleural Effusion": {
+              "tp": 588,
+              "fp": 487,
+              "tn": 763,
+              "fn": 164
+            }
+          }
+        },
+        "youden_j": {
+          "thresholds": [
+            0.315,
+            0.105,
+            0.05,
+            0.21,
+            0.43
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7061,
+            "macro_pr_auc": 0.3882,
+            "macro_f1": 0.4332,
+            "macro_precision": 0.3475,
+            "macro_sensitivity": 0.6764,
+            "macro_specificity": 0.6254,
+            "macro_pos_rate": 0.4494,
+            "macro_brier": 0.1451
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 415,
+              "fp": 634,
+              "tn": 766,
+              "fn": 187
+            },
+            "Cardiomegaly": {
+              "tp": 148,
+              "fp": 501,
+              "tn": 1233,
+              "fn": 120
+            },
+            "Consolidation": {
+              "tp": 88,
+              "fp": 950,
+              "tn": 931,
+              "fn": 33
+            },
+            "Edema": {
+              "tp": 374,
+              "fp": 445,
+              "tn": 1019,
+              "fn": 164
+            },
+            "Pleural Effusion": {
+              "tp": 540,
+              "fp": 403,
+              "tn": 847,
+              "fn": 212
+            }
+          }
+        },
+        "universal_0.50": {
+          "thresholds": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7061,
+            "macro_pr_auc": 0.3882,
+            "macro_f1": 0.193,
+            "macro_precision": 0.3961,
+            "macro_sensitivity": 0.1665,
+            "macro_specificity": 0.9381,
+            "macro_pos_rate": 0.0989,
+            "macro_brier": 0.1451
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 70,
+              "fp": 61,
+              "tn": 1339,
+              "fn": 532
+            },
+            "Cardiomegaly": {
+              "tp": 1,
+              "fp": 2,
+              "tn": 1732,
+              "fn": 267
+            },
+            "Consolidation": {
+              "tp": 0,
+              "fp": 0,
+              "tn": 1881,
+              "fn": 121
+            },
+            "Edema": {
+              "tp": 45,
+              "fp": 46,
+              "tn": 1418,
+              "fn": 493
+            },
+            "Pleural Effusion": {
+              "tp": 473,
+              "fp": 292,
+              "tn": 958,
+              "fn": 279
+            }
+          }
+        }
+      },
+      "calibration_performance": {
+        "uncalibrated": {
+          "macro_ece": 0.0384,
+          "macro_mce": 0.3595,
+          "macro_brier": 0.1451,
+          "per_class_ece": [
+            0.0215,
+            0.0399,
+            0.0089,
+            0.0783,
+            0.0436
+          ],
+          "per_class_brier": [
+            0.1961,
+            0.1103,
+            0.0559,
+            0.1743,
+            0.1888
+          ]
+        },
+        "temperature_scaling": {
+          "macro_ece": 0.0292,
+          "macro_mce": 0.2801,
+          "macro_brier": 0.144,
+          "per_class_ece": [
+            0.0202,
+            0.017,
+            0.016,
+            0.0465,
+            0.0463
+          ],
+          "per_class_brier": [
+            0.1961,
+            0.1089,
+            0.0562,
+            0.1703,
+            0.1887
+          ]
+        },
+        "platt_scaling": {
+          "macro_ece": 0.0238,
+          "macro_mce": 0.1841,
+          "macro_brier": 0.1435,
+          "per_class_ece": [
+            0.0204,
+            0.017,
+            0.0116,
+            0.0442,
+            0.0259
+          ],
+          "per_class_brier": [
+            0.1961,
+            0.109,
+            0.0559,
+            0.1691,
+            0.1876
+          ]
+        },
+        "isotonic_regression": {
+          "macro_ece": 0.0238,
+          "macro_mce": 0.1243,
+          "macro_brier": 0.1435,
+          "per_class_ece": [
+            0.0193,
+            0.0168,
+            0.0115,
+            0.0421,
+            0.0291
+          ],
+          "per_class_brier": [
+            0.1962,
+            0.1092,
+            0.0559,
+            0.1686,
+            0.1879
+          ]
+        }
+      }
+    },
+    "seed_43": {
+      "threshold_strategies": {
+        "f1_optimized": {
+          "thresholds": [
+            0.14,
+            0.25,
+            0.085,
+            0.375,
+            0.445
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7068,
+            "macro_pr_auc": 0.3864,
+            "macro_f1": 0.4434,
+            "macro_precision": 0.3454,
+            "macro_sensitivity": 0.6861,
+            "macro_specificity": 0.6172,
+            "macro_pos_rate": 0.4568,
+            "macro_brier": 0.1502
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 511,
+              "fp": 889,
+              "tn": 511,
+              "fn": 91
+            },
+            "Cardiomegaly": {
+              "tp": 125,
+              "fp": 362,
+              "tn": 1372,
+              "fn": 143
+            },
+            "Consolidation": {
+              "tp": 74,
+              "fp": 677,
+              "tn": 1204,
+              "fn": 47
+            },
+            "Edema": {
+              "tp": 359,
+              "fp": 406,
+              "tn": 1058,
+              "fn": 179
+            },
+            "Pleural Effusion": {
+              "tp": 629,
+              "fp": 541,
+              "tn": 709,
+              "fn": 123
+            }
+          }
+        },
+        "sensitivity_80": {
+          "thresholds": [
+            0.15,
+            0.135,
+            0.045,
+            0.295,
+            0.495
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7068,
+            "macro_pr_auc": 0.3864,
+            "macro_f1": 0.4365,
+            "macro_precision": 0.3281,
+            "macro_sensitivity": 0.8124,
+            "macro_specificity": 0.4959,
+            "macro_pos_rate": 0.5819,
+            "macro_brier": 0.1502
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 494,
+              "fp": 818,
+              "tn": 582,
+              "fn": 108
+            },
+            "Cardiomegaly": {
+              "tp": 211,
+              "fp": 910,
+              "tn": 824,
+              "fn": 57
+            },
+            "Consolidation": {
+              "tp": 105,
+              "fp": 1246,
+              "tn": 635,
+              "fn": 16
+            },
+            "Edema": {
+              "tp": 427,
+              "fp": 561,
+              "tn": 903,
+              "fn": 111
+            },
+            "Pleural Effusion": {
+              "tp": 596,
+              "fp": 457,
+              "tn": 793,
+              "fn": 156
+            }
+          }
+        },
+        "youden_j": {
+          "thresholds": [
+            0.19,
+            0.2,
+            0.075,
+            0.31,
+            0.53
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7068,
+            "macro_pr_auc": 0.3864,
+            "macro_f1": 0.4359,
+            "macro_precision": 0.3448,
+            "macro_sensitivity": 0.6818,
+            "macro_specificity": 0.6279,
+            "macro_pos_rate": 0.449,
+            "macro_brier": 0.1502
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 381,
+              "fp": 590,
+              "tn": 810,
+              "fn": 221
+            },
+            "Cardiomegaly": {
+              "tp": 155,
+              "fp": 556,
+              "tn": 1178,
+              "fn": 113
+            },
+            "Consolidation": {
+              "tp": 81,
+              "fp": 812,
+              "tn": 1069,
+              "fn": 40
+            },
+            "Edema": {
+              "tp": 418,
+              "fp": 529,
+              "tn": 935,
+              "fn": 120
+            },
+            "Pleural Effusion": {
+              "tp": 565,
+              "fp": 407,
+              "tn": 843,
+              "fn": 187
+            }
+          }
+        },
+        "universal_0.50": {
+          "thresholds": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7068,
+            "macro_pr_auc": 0.3864,
+            "macro_f1": 0.2455,
+            "macro_precision": 0.494,
+            "macro_sensitivity": 0.2505,
+            "macro_specificity": 0.8952,
+            "macro_pos_rate": 0.1514,
+            "macro_brier": 0.1502
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 1,
+              "fp": 0,
+              "tn": 1400,
+              "fn": 601
+            },
+            "Cardiomegaly": {
+              "tp": 22,
+              "fp": 31,
+              "tn": 1703,
+              "fn": 246
+            },
+            "Consolidation": {
+              "tp": 0,
+              "fp": 0,
+              "tn": 1881,
+              "fn": 121
+            },
+            "Edema": {
+              "tp": 203,
+              "fp": 216,
+              "tn": 1248,
+              "fn": 335
+            },
+            "Pleural Effusion": {
+              "tp": 595,
+              "fp": 448,
+              "tn": 802,
+              "fn": 157
+            }
+          }
+        }
+      },
+      "calibration_performance": {
+        "uncalibrated": {
+          "macro_ece": 0.07,
+          "macro_mce": 0.301,
+          "macro_brier": 0.1502,
+          "per_class_ece": [
+            0.1099,
+            0.0512,
+            0.0206,
+            0.0489,
+            0.1192
+          ],
+          "per_class_brier": [
+            0.2099,
+            0.1128,
+            0.0571,
+            0.1713,
+            0.2
+          ]
+        },
+        "temperature_scaling": {
+          "macro_ece": 0.0506,
+          "macro_mce": 0.293,
+          "macro_brier": 0.1476,
+          "per_class_ece": [
+            0.0309,
+            0.0357,
+            0.0188,
+            0.0521,
+            0.1155
+          ],
+          "per_class_brier": [
+            0.1985,
+            0.1114,
+            0.057,
+            0.1715,
+            0.1994
+          ]
+        },
+        "platt_scaling": {
+          "macro_ece": 0.0259,
+          "macro_mce": 0.345,
+          "macro_brier": 0.1433,
+          "per_class_ece": [
+            0.02,
+            0.017,
+            0.0145,
+            0.0496,
+            0.0285
+          ],
+          "per_class_brier": [
+            0.1972,
+            0.1088,
+            0.0559,
+            0.1695,
+            0.185
+          ]
+        },
+        "isotonic_regression": {
+          "macro_ece": 0.0236,
+          "macro_mce": 0.1579,
+          "macro_brier": 0.1435,
+          "per_class_ece": [
+            0.0133,
+            0.0158,
+            0.0131,
+            0.0391,
+            0.0365
+          ],
+          "per_class_brier": [
+            0.198,
+            0.1091,
+            0.0559,
+            0.169,
+            0.1858
+          ]
+        }
+      }
+    },
+    "seed_44": {
+      "threshold_strategies": {
+        "f1_optimized": {
+          "thresholds": [
+            0.275,
+            0.155,
+            0.045,
+            0.205,
+            0.32
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7025,
+            "macro_pr_auc": 0.3872,
+            "macro_f1": 0.4364,
+            "macro_precision": 0.3387,
+            "macro_sensitivity": 0.6605,
+            "macro_specificity": 0.6234,
+            "macro_pos_rate": 0.4492,
+            "macro_brier": 0.1449
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 522,
+              "fp": 908,
+              "tn": 492,
+              "fn": 80
+            },
+            "Cardiomegaly": {
+              "tp": 120,
+              "fp": 380,
+              "tn": 1354,
+              "fn": 148
+            },
+            "Consolidation": {
+              "tp": 58,
+              "fp": 555,
+              "tn": 1326,
+              "fn": 63
+            },
+            "Edema": {
+              "tp": 380,
+              "fp": 476,
+              "tn": 988,
+              "fn": 158
+            },
+            "Pleural Effusion": {
+              "tp": 603,
+              "fp": 494,
+              "tn": 756,
+              "fn": 149
+            }
+          }
+        },
+        "sensitivity_80": {
+          "thresholds": [
+            0.3,
+            0.08,
+            0.02,
+            0.17,
+            0.34
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7025,
+            "macro_pr_auc": 0.3872,
+            "macro_f1": 0.4311,
+            "macro_precision": 0.3247,
+            "macro_sensitivity": 0.7954,
+            "macro_specificity": 0.4975,
+            "macro_pos_rate": 0.5773,
+            "macro_brier": 0.1449
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 492,
+              "fp": 813,
+              "tn": 587,
+              "fn": 110
+            },
+            "Cardiomegaly": {
+              "tp": 209,
+              "fp": 914,
+              "tn": 820,
+              "fn": 59
+            },
+            "Consolidation": {
+              "tp": 100,
+              "fp": 1226,
+              "tn": 655,
+              "fn": 21
+            },
+            "Edema": {
+              "tp": 418,
+              "fp": 558,
+              "tn": 906,
+              "fn": 120
+            },
+            "Pleural Effusion": {
+              "tp": 584,
+              "fp": 465,
+              "tn": 785,
+              "fn": 168
+            }
+          }
+        },
+        "youden_j": {
+          "thresholds": [
+            0.335,
+            0.12,
+            0.025,
+            0.185,
+            0.345
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7025,
+            "macro_pr_auc": 0.3872,
+            "macro_f1": 0.4375,
+            "macro_precision": 0.3395,
+            "macro_sensitivity": 0.7234,
+            "macro_specificity": 0.5837,
+            "macro_pos_rate": 0.4931,
+            "macro_brier": 0.1449
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 436,
+              "fp": 670,
+              "tn": 730,
+              "fn": 166
+            },
+            "Cardiomegaly": {
+              "tp": 162,
+              "fp": 556,
+              "tn": 1178,
+              "fn": 106
+            },
+            "Consolidation": {
+              "tp": 92,
+              "fp": 1054,
+              "tn": 827,
+              "fn": 29
+            },
+            "Edema": {
+              "tp": 407,
+              "fp": 522,
+              "tn": 942,
+              "fn": 131
+            },
+            "Pleural Effusion": {
+              "tp": 580,
+              "fp": 457,
+              "tn": 793,
+              "fn": 172
+            }
+          }
+        },
+        "universal_0.50": {
+          "thresholds": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7025,
+            "macro_pr_auc": 0.3872,
+            "macro_f1": 0.2239,
+            "macro_precision": 0.4385,
+            "macro_sensitivity": 0.183,
+            "macro_specificity": 0.9332,
+            "macro_pos_rate": 0.1064,
+            "macro_brier": 0.1449
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 145,
+              "fp": 159,
+              "tn": 1241,
+              "fn": 457
+            },
+            "Cardiomegaly": {
+              "tp": 5,
+              "fp": 4,
+              "tn": 1730,
+              "fn": 263
+            },
+            "Consolidation": {
+              "tp": 0,
+              "fp": 0,
+              "tn": 1881,
+              "fn": 121
+            },
+            "Edema": {
+              "tp": 53,
+              "fp": 50,
+              "tn": 1414,
+              "fn": 485
+            },
+            "Pleural Effusion": {
+              "tp": 419,
+              "fp": 230,
+              "tn": 1020,
+              "fn": 333
+            }
+          }
+        }
+      },
+      "calibration_performance": {
+        "uncalibrated": {
+          "macro_ece": 0.0387,
+          "macro_mce": 0.1462,
+          "macro_brier": 0.1449,
+          "per_class_ece": [
+            0.0525,
+            0.0188,
+            0.024,
+            0.0754,
+            0.0229
+          ],
+          "per_class_brier": [
+            0.1986,
+            0.1091,
+            0.0565,
+            0.175,
+            0.1856
+          ]
+        },
+        "temperature_scaling": {
+          "macro_ece": 0.0273,
+          "macro_mce": 0.1101,
+          "macro_brier": 0.1439,
+          "per_class_ece": [
+            0.0448,
+            0.0152,
+            0.0143,
+            0.0437,
+            0.0184
+          ],
+          "per_class_brier": [
+            0.198,
+            0.1091,
+            0.0562,
+            0.1708,
+            0.1855
+          ]
+        },
+        "platt_scaling": {
+          "macro_ece": 0.0211,
+          "macro_mce": 0.1218,
+          "macro_brier": 0.1434,
+          "per_class_ece": [
+            0.0134,
+            0.0163,
+            0.0112,
+            0.0394,
+            0.025
+          ],
+          "per_class_brier": [
+            0.1959,
+            0.1091,
+            0.056,
+            0.1701,
+            0.1858
+          ]
+        },
+        "isotonic_regression": {
+          "macro_ece": 0.0211,
+          "macro_mce": 0.1153,
+          "macro_brier": 0.1434,
+          "per_class_ece": [
+            0.0142,
+            0.0133,
+            0.0119,
+            0.0364,
+            0.0294
+          ],
+          "per_class_brier": [
+            0.1958,
+            0.1092,
+            0.0561,
+            0.1696,
+            0.1866
+          ]
+        }
+      }
+    },
+    "seed_45": {
+      "threshold_strategies": {
+        "f1_optimized": {
+          "thresholds": [
+            0.225,
+            0.125,
+            0.14,
+            0.26,
+            0.28
+          ],
+          "summary": {
+            "macro_roc_auc": 0.707,
+            "macro_pr_auc": 0.3843,
+            "macro_f1": 0.4441,
+            "macro_precision": 0.3433,
+            "macro_sensitivity": 0.6771,
+            "macro_specificity": 0.6279,
+            "macro_pos_rate": 0.4468,
+            "macro_brier": 0.1454
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 511,
+              "fp": 884,
+              "tn": 516,
+              "fn": 91
+            },
+            "Cardiomegaly": {
+              "tp": 132,
+              "fp": 431,
+              "tn": 1303,
+              "fn": 136
+            },
+            "Consolidation": {
+              "tp": 64,
+              "fp": 510,
+              "tn": 1371,
+              "fn": 57
+            },
+            "Edema": {
+              "tp": 388,
+              "fp": 469,
+              "tn": 995,
+              "fn": 150
+            },
+            "Pleural Effusion": {
+              "tp": 597,
+              "fp": 486,
+              "tn": 764,
+              "fn": 155
+            }
+          }
+        },
+        "sensitivity_80": {
+          "thresholds": [
+            0.24,
+            0.07,
+            0.07,
+            0.225,
+            0.29
+          ],
+          "summary": {
+            "macro_roc_auc": 0.707,
+            "macro_pr_auc": 0.3843,
+            "macro_f1": 0.4328,
+            "macro_precision": 0.3256,
+            "macro_sensitivity": 0.8071,
+            "macro_specificity": 0.4969,
+            "macro_pos_rate": 0.5783,
+            "macro_brier": 0.1454
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 481,
+              "fp": 819,
+              "tn": 581,
+              "fn": 121
+            },
+            "Cardiomegaly": {
+              "tp": 210,
+              "fp": 922,
+              "tn": 812,
+              "fn": 58
+            },
+            "Consolidation": {
+              "tp": 107,
+              "fp": 1221,
+              "tn": 660,
+              "fn": 14
+            },
+            "Edema": {
+              "tp": 424,
+              "fp": 555,
+              "tn": 909,
+              "fn": 114
+            },
+            "Pleural Effusion": {
+              "tp": 587,
+              "fp": 463,
+              "tn": 787,
+              "fn": 165
+            }
+          }
+        },
+        "youden_j": {
+          "thresholds": [
+            0.27,
+            0.105,
+            0.1,
+            0.24,
+            0.32
+          ],
+          "summary": {
+            "macro_roc_auc": 0.707,
+            "macro_pr_auc": 0.3843,
+            "macro_f1": 0.4391,
+            "macro_precision": 0.3441,
+            "macro_sensitivity": 0.7053,
+            "macro_specificity": 0.6093,
+            "macro_pos_rate": 0.4681,
+            "macro_brier": 0.1454
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 424,
+              "fp": 686,
+              "tn": 714,
+              "fn": 178
+            },
+            "Cardiomegaly": {
+              "tp": 163,
+              "fp": 576,
+              "tn": 1158,
+              "fn": 105
+            },
+            "Consolidation": {
+              "tp": 85,
+              "fp": 867,
+              "tn": 1014,
+              "fn": 36
+            },
+            "Edema": {
+              "tp": 414,
+              "fp": 511,
+              "tn": 953,
+              "fn": 124
+            },
+            "Pleural Effusion": {
+              "tp": 558,
+              "fp": 402,
+              "tn": 848,
+              "fn": 194
+            }
+          }
+        },
+        "universal_0.50": {
+          "thresholds": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "summary": {
+            "macro_roc_auc": 0.707,
+            "macro_pr_auc": 0.3843,
+            "macro_f1": 0.1895,
+            "macro_precision": 0.5102,
+            "macro_sensitivity": 0.1381,
+            "macro_specificity": 0.9538,
+            "macro_pos_rate": 0.0765,
+            "macro_brier": 0.1454
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 45,
+              "fp": 49,
+              "tn": 1351,
+              "fn": 557
+            },
+            "Cardiomegaly": {
+              "tp": 4,
+              "fp": 3,
+              "tn": 1731,
+              "fn": 264
+            },
+            "Consolidation": {
+              "tp": 1,
+              "fp": 2,
+              "tn": 1879,
+              "fn": 120
+            },
+            "Edema": {
+              "tp": 97,
+              "fp": 93,
+              "tn": 1371,
+              "fn": 441
+            },
+            "Pleural Effusion": {
+              "tp": 310,
+              "fp": 162,
+              "tn": 1088,
+              "fn": 442
+            }
+          }
+        }
+      },
+      "calibration_performance": {
+        "uncalibrated": {
+          "macro_ece": 0.0396,
+          "macro_mce": 0.2941,
+          "macro_brier": 0.1454,
+          "per_class_ece": [
+            0.0224,
+            0.0321,
+            0.0541,
+            0.0392,
+            0.0503
+          ],
+          "per_class_brier": [
+            0.1981,
+            0.1092,
+            0.0609,
+            0.1699,
+            0.1889
+          ]
+        },
+        "temperature_scaling": {
+          "macro_ece": 0.0244,
+          "macro_mce": 0.2612,
+          "macro_brier": 0.1445,
+          "per_class_ece": [
+            0.0101,
+            0.0165,
+            0.0251,
+            0.035,
+            0.0351
+          ],
+          "per_class_brier": [
+            0.1978,
+            0.1084,
+            0.0583,
+            0.1696,
+            0.1882
+          ]
+        },
+        "platt_scaling": {
+          "macro_ece": 0.0202,
+          "macro_mce": 0.2534,
+          "macro_brier": 0.1437,
+          "per_class_ece": [
+            0.012,
+            0.0163,
+            0.0118,
+            0.0383,
+            0.0225
+          ],
+          "per_class_brier": [
+            0.1978,
+            0.1084,
+            0.0559,
+            0.17,
+            0.1866
+          ]
+        },
+        "isotonic_regression": {
+          "macro_ece": 0.022,
+          "macro_mce": 0.2384,
+          "macro_brier": 0.1437,
+          "per_class_ece": [
+            0.0122,
+            0.0183,
+            0.0112,
+            0.0383,
+            0.0298
+          ],
+          "per_class_brier": [
+            0.1981,
+            0.1085,
+            0.0558,
+            0.1695,
+            0.1864
+          ]
+        }
+      }
+    },
+    "seed_46": {
+      "threshold_strategies": {
+        "f1_optimized": {
+          "thresholds": [
+            0.17,
+            0.305,
+            0.12,
+            0.425,
+            0.185
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7046,
+            "macro_pr_auc": 0.3841,
+            "macro_f1": 0.4415,
+            "macro_precision": 0.3404,
+            "macro_sensitivity": 0.6663,
+            "macro_specificity": 0.627,
+            "macro_pos_rate": 0.4472,
+            "macro_brier": 0.153
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 511,
+              "fp": 868,
+              "tn": 532,
+              "fn": 91
+            },
+            "Cardiomegaly": {
+              "tp": 121,
+              "fp": 374,
+              "tn": 1360,
+              "fn": 147
+            },
+            "Consolidation": {
+              "tp": 57,
+              "fp": 508,
+              "tn": 1373,
+              "fn": 64
+            },
+            "Edema": {
+              "tp": 393,
+              "fp": 485,
+              "tn": 979,
+              "fn": 145
+            },
+            "Pleural Effusion": {
+              "tp": 624,
+              "fp": 535,
+              "tn": 715,
+              "fn": 128
+            }
+          }
+        },
+        "sensitivity_80": {
+          "thresholds": [
+            0.18,
+            0.18,
+            0.055,
+            0.39,
+            0.215
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7046,
+            "macro_pr_auc": 0.3841,
+            "macro_f1": 0.4328,
+            "macro_precision": 0.3254,
+            "macro_sensitivity": 0.8026,
+            "macro_specificity": 0.499,
+            "macro_pos_rate": 0.5761,
+            "macro_brier": 0.153
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 490,
+              "fp": 822,
+              "tn": 578,
+              "fn": 112
+            },
+            "Cardiomegaly": {
+              "tp": 209,
+              "fp": 893,
+              "tn": 841,
+              "fn": 59
+            },
+            "Consolidation": {
+              "tp": 104,
+              "fp": 1218,
+              "tn": 663,
+              "fn": 17
+            },
+            "Edema": {
+              "tp": 422,
+              "fp": 559,
+              "tn": 905,
+              "fn": 116
+            },
+            "Pleural Effusion": {
+              "tp": 583,
+              "fp": 467,
+              "tn": 783,
+              "fn": 169
+            }
+          }
+        },
+        "youden_j": {
+          "thresholds": [
+            0.235,
+            0.265,
+            0.075,
+            0.385,
+            0.23
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7046,
+            "macro_pr_auc": 0.3841,
+            "macro_f1": 0.4309,
+            "macro_precision": 0.3431,
+            "macro_sensitivity": 0.6783,
+            "macro_specificity": 0.6225,
+            "macro_pos_rate": 0.4532,
+            "macro_brier": 0.153
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 364,
+              "fp": 507,
+              "tn": 893,
+              "fn": 238
+            },
+            "Cardiomegaly": {
+              "tp": 138,
+              "fp": 499,
+              "tn": 1235,
+              "fn": 130
+            },
+            "Consolidation": {
+              "tp": 88,
+              "fp": 950,
+              "tn": 931,
+              "fn": 33
+            },
+            "Edema": {
+              "tp": 426,
+              "fp": 569,
+              "tn": 895,
+              "fn": 112
+            },
+            "Pleural Effusion": {
+              "tp": 566,
+              "fp": 430,
+              "tn": 820,
+              "fn": 186
+            }
+          }
+        },
+        "universal_0.50": {
+          "thresholds": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "summary": {
+            "macro_roc_auc": 0.7046,
+            "macro_pr_auc": 0.3841,
+            "macro_f1": 0.2364,
+            "macro_precision": 0.4735,
+            "macro_sensitivity": 0.2087,
+            "macro_specificity": 0.9315,
+            "macro_pos_rate": 0.1079,
+            "macro_brier": 0.153
+          },
+          "confusion_matrices": {
+            "Atelectasis": {
+              "tp": 7,
+              "fp": 8,
+              "tn": 1392,
+              "fn": 595
+            },
+            "Cardiomegaly": {
+              "tp": 38,
+              "fp": 73,
+              "tn": 1661,
+              "fn": 230
+            },
+            "Consolidation": {
+              "tp": 1,
+              "fp": 2,
+              "tn": 1879,
+              "fn": 120
+            },
+            "Edema": {
+              "tp": 325,
+              "fp": 343,
+              "tn": 1121,
+              "fn": 213
+            },
+            "Pleural Effusion": {
+              "tp": 209,
+              "fp": 74,
+              "tn": 1176,
+              "fn": 543
+            }
+          }
+        }
+      },
+      "calibration_performance": {
+        "uncalibrated": {
+          "macro_ece": 0.0848,
+          "macro_mce": 0.3101,
+          "macro_brier": 0.153,
+          "per_class_ece": [
+            0.0801,
+            0.0899,
+            0.0348,
+            0.1097,
+            0.1094
+          ],
+          "per_class_brier": [
+            0.2026,
+            0.1211,
+            0.0586,
+            0.1827,
+            0.1999
+          ]
+        },
+        "temperature_scaling": {
+          "macro_ece": 0.0567,
+          "macro_mce": 0.2615,
+          "macro_brier": 0.1496,
+          "per_class_ece": [
+            0.0355,
+            0.0577,
+            0.0223,
+            0.1038,
+            0.064
+          ],
+          "per_class_brier": [
+            0.1971,
+            0.1167,
+            0.0577,
+            0.1827,
+            0.1936
+          ]
+        },
+        "platt_scaling": {
+          "macro_ece": 0.0232,
+          "macro_mce": 0.1555,
+          "macro_brier": 0.1437,
+          "per_class_ece": [
+            0.0275,
+            0.0139,
+            0.0117,
+            0.0365,
+            0.0265
+          ],
+          "per_class_brier": [
+            0.1963,
+            0.1095,
+            0.0559,
+            0.1697,
+            0.1873
+          ]
+        },
+        "isotonic_regression": {
+          "macro_ece": 0.022,
+          "macro_mce": 0.1461,
+          "macro_brier": 0.1437,
+          "per_class_ece": [
+            0.0213,
+            0.0161,
+            0.0112,
+            0.0331,
+            0.0283
+          ],
+          "per_class_brier": [
+            0.1961,
+            0.1095,
+            0.056,
+            0.1691,
+            0.1877
+          ]
+        }
+      }
+    }
+  }
+}

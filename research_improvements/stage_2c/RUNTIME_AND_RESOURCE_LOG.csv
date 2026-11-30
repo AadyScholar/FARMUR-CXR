@@ -1,0 +1,9 @@
+component,hardware,runtime_seconds,runtime_minutes,peak_rss_mb,notes
+"Part 1: Numerical & Provenance Audit (B2 Recomputations)",Apple M1 (8GB),1.5,0.03,150.0,"Recomputed sample SDs and dissected logit vs. probability demographic gaps"
+"Part 2: B4-Specific Threshold Optimization (N=26,870 Dev set)",Apple M1 (8GB),28.4,0.47,450.0,"Evaluated 100 threshold grid points per pathology on patient-disjoint development set"
+"Part 3: Multi-Seed Fast-AT Training (Seeds 43-46, 4 seeds)",Apple M1 (8GB),4028.6,67.14,2533.6,"4 seeds x 2 epochs x 3,200 radiographs; uint8 RAM buffer; compiled tf.function"
+"Part 4: Five-Seed Clean Core Evaluation (N=2,002, 10 models)",Apple M1 (8GB),35.8,0.60,1850.0,"Evaluated Seeds 42-46 for Baseline BCE and Corrected Fast-AT on cached features"
+"Part 5: Five-Seed Matched Adversarial Evaluation (N=500, 10 models)",Apple M1 (8GB),8147.7,135.80,2641.9,"Matched Clean, FGSM, PGD-10 across 10 models; 12,500 forward/backward passes"
+"Part 6: Publication Figures Generation (4 figures, 300 DPI)",Apple M1 (8GB),3.2,0.05,420.0,"Generated 4 high-resolution figures directly from empirical outputs"
+"Part 7: 11-Point Automated Regression Test Suite",Apple M1 (8GB),6.1,0.10,410.0,"All 11 cryptographic, clinical, statistical, and architectural assertions verified PASS"
+"Total Stage 2C Pipeline Execution",Apple M1 (8GB),12251.3,204.19,2641.9,"Complete empirical validation across 5 independent random training seeds"

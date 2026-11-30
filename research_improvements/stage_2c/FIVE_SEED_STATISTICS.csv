@@ -1,0 +1,10 @@
+metric,baseline_mean,baseline_sd,fastat_mean,fastat_sd,mean_difference,sd_difference,paired_t_stat,paired_t_pvalue,wilcoxon_stat,wilcoxon_pvalue,statistically_significant_005
+Macro ROC-AUC,0.7054,0.0019,0.7053,0.0016,-0.0001,0.001,-0.2219,0.83523,7.0,1.0,False
+Macro PR-AUC,0.386,0.0018,0.383,0.0011,-0.003,0.0009,-7.8661,0.00141,0.0,0.0625,True
+Macro F1 (Universal 0.50),0.2177,0.0253,0.1779,0.0127,-0.0398,0.0256,-3.4675,0.02564,0.0,0.0625,True
+Macro F1 (Common B5 Thresholds),0.4246,0.0196,0.4332,0.0047,0.0086,0.0218,0.8789,0.42909,5.0,0.625,False
+Macro F1 (Model-Specific Dev-Opt),0.4414,0.003,0.4399,0.0032,-0.0015,0.0023,-1.4758,0.21402,3.0,0.3125,False
+Macro Sensitivity (Dev-Opt),0.674,0.0104,0.6879,0.0084,0.0139,0.0034,9.1042,0.00081,0.0,0.0625,True
+Macro Specificity (Dev-Opt),0.6215,0.0068,0.6043,0.0084,-0.0172,0.0053,-7.2253,0.00195,0.0,0.0625,True
+Macro ECE,0.0543,0.0217,0.0306,0.0036,-0.0237,0.0238,-2.2258,0.09003,0.0,0.0625,False
+Macro Brier Score,0.1477,0.0037,0.1445,0.0006,-0.0032,0.0039,-1.829,0.14139,1.0,0.125,False
