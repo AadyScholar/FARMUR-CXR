@@ -1,0 +1,31 @@
+test_id,category,cohort,metric_or_target,expected,observed,abs_diff,tolerance,status,notes
+ARCH_LINEAR_A,Architecture,ModelA,final_layer_activation,linear,linear,0.0,0.0,PASS,"Dense(5, activation=None) attached to global_average_pooling2d"
+ARCH_LINEAR_B,Architecture,ModelB,final_layer_activation,linear,linear,0.0,0.0,PASS,"Dense(5, activation=None) attached to global_average_pooling2d"
+CORE_LOGIT_A,SampleLogits,CoreTest_N2002,ModelA_max_abs_logit_diff,0.0,2.362060547156375e-07,2.4e-07,0.0001,PASS,"10,010 logits compared"
+CORE_PROB_A,SampleProbs,CoreTest_N2002,ModelA_max_abs_prob_diff,0.0,2.9783630339785816e-08,3e-08,1e-05,PASS,"10,010 probs compared"
+CORE_LOGIT_B,SampleLogits,CoreTest_N2002,ModelB_max_abs_logit_diff,0.0,2.3287963824003555e-07,2.3e-07,0.0001,PASS,"10,010 logits compared"
+CORE_PROB_B,SampleProbs,CoreTest_N2002,ModelB_max_abs_prob_diff,0.0,2.9734802287073592e-08,3e-08,1e-05,PASS,"10,010 probs compared"
+CORE_AUC_A,CoreMetrics,CoreTest_N2002,ModelA_Macro_ROC_AUC,0.7061,0.706149,4.889e-05,0.0002,PASS,
+CORE_PR_A,CoreMetrics,CoreTest_N2002,ModelA_Macro_PR_AUC,0.3882,0.388206,6.16e-06,0.0002,PASS,
+CORE_F1U05_A,CoreMetrics,CoreTest_N2002,ModelA_Macro_F1_0.50,0.193,0.193012,1.189e-05,0.0002,PASS,
+CORE_SPECU05_A,CoreMetrics,CoreTest_N2002,ModelA_Macro_Spec_0.50,0.9381,0.938051,4.912e-05,0.0002,PASS,
+CORE_F1DEV_A,CoreMetrics,CoreTest_N2002,ModelA_Macro_F1_DevOpt,0.4414,0.441396,4.4e-06,0.0002,PASS,
+CORE_ECE_A,CoreMetrics,CoreTest_N2002,ModelA_Macro_ECE,0.0384,0.038443,4.258e-05,0.0002,PASS,
+CORE_BRIER_A,CoreMetrics,CoreTest_N2002,ModelA_Macro_Brier,0.1451,0.145075,2.477e-05,0.0002,PASS,
+CORE_AUC_B,CoreMetrics,CoreTest_N2002,ModelB_Macro_ROC_AUC,0.7055,0.705514,1.386e-05,0.0002,PASS,
+CORE_PR_B,CoreMetrics,CoreTest_N2002,ModelB_Macro_PR_AUC,0.3839,0.383944,4.405e-05,0.0002,PASS,
+CORE_F1U05_B,CoreMetrics,CoreTest_N2002,ModelB_Macro_F1_0.50,0.1865,0.186454,4.582e-05,0.0002,PASS,
+CORE_SPECU05_B,CoreMetrics,CoreTest_N2002,ModelB_Macro_Spec_0.50,0.9522,0.95215,4.981e-05,0.0002,PASS,
+CORE_F1DEV_B,CoreMetrics,CoreTest_N2002,ModelB_Macro_F1_DevOpt_ModelB,0.441,0.440979,2.075e-05,0.0002,PASS,
+CORE_ECE_B,CoreMetrics,CoreTest_N2002,ModelB_Macro_ECE,0.0316,0.031642,4.249e-05,0.0002,PASS,
+CORE_BRIER_B,CoreMetrics,CoreTest_N2002,ModelB_Macro_Brier,0.1444,0.144388,1.225e-05,0.0002,PASS,
+FGSM_PROB_A,AttackGradientEquiv,CoreTest_First64,ModelA_FGSM_max_abs_prob_diff,0.0,2.978515623031086e-08,3e-08,0.0001,PASS,Verifies true-logit input gradient equivalence
+FGSM_PROB_B,AttackGradientEquiv,CoreTest_First64,ModelB_FGSM_max_abs_prob_diff,0.0,2.82043457477954e-08,3e-08,0.0001,PASS,Verifies true-logit input gradient equivalence
+EXPERT_PROB_A,SampleProbs,ExpertVal_N202,ModelA_max_abs_prob_diff,0.0,5.123767852777128e-06,5.12e-06,0.0001,PASS,Stage 2E manifest rounded to 5 decimals
+EXPERT_PROB_B,SampleProbs,ExpertVal_N202,ModelB_max_abs_prob_diff,0.0,5.2644252777067635e-06,5.26e-06,0.0001,PASS,Stage 2E manifest rounded to 5 decimals
+EXPERT_AUC_A,ExpertMetrics,ExpertVal_N202,ModelA_Macro_ROC_AUC,0.77061,0.770633,2.256e-05,0.0002,PASS,
+EXPERT_F1U05_A,ExpertMetrics,ExpertVal_N202,ModelA_Macro_F1_0.50,0.173633,0.173633,1.5e-07,0.0002,PASS,
+EXPERT_F1DEV_A,ExpertMetrics,ExpertVal_N202,ModelA_Macro_F1_DevOpt,0.563269,0.563269,6e-08,0.0002,PASS,
+EXPERT_AUC_B,ExpertMetrics,ExpertVal_N202,ModelB_Macro_ROC_AUC,0.777638,0.777638,4.5e-07,0.0002,PASS,
+EXPERT_F1U05_B,ExpertMetrics,ExpertVal_N202,ModelB_Macro_F1_0.50,0.171974,0.171974,3.2e-07,0.0002,PASS,
+EXPERT_F1DEV_B,ExpertMetrics,ExpertVal_N202,ModelB_Macro_F1_DevOpt,0.577431,0.577431,4.3e-07,0.0002,PASS,

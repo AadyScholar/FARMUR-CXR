@@ -1,0 +1,11 @@
+test_id,category,expected,observed,status,details
+STRUCT_LINEAR_HEAD,Architecture,"activation=linear, params=328709","activation=linear, params=328709",PASS,Linear head attached directly to GAP
+EMPIRICAL_LOGIT_RANGE,OutputDomain,finite & min < -1.0 (unbounded),"finite=True, range=[-4.9884, 1.3698]",PASS,"Raw logits span negative domain outside [0, 1]"
+REFERENCE_BCE_MATCH,LossEquivalence,diff < 1e-6,"tf=0.359996, np=0.359996, diff=9.17e-09",PASS,Verifies exactly one sigmoid inside BCE-with-logits
+REGRESSION_REJECT_RAW_B0,RegressionGuard,raises ValueError & detects double-sigmoid,"rejected=True, buggy_bce=0.7219 vs true_bce=0.3600, double_sig_min=0.5017",PASS,Final layer 'dense' has non-linear activation 'sigmoid' (config='sigmoid'); expected linear logits (activation=None / 'linear').
+INPUT_GRADIENT_CHECK,Gradients,finite & norm > 0,"finite=True, norm=0.548922",PASS,Non-zero pixel-space gradient at x_tilde
+FASTAT_BUDGET_AND_ASCENT,FastATProtocol,"linf<=0.015686, in [0,1], loss_adv>loss_tilde","init_linf=0.015686, adv_linf=0.015686, range=[0.0000,1.0000], loss=0.3735->1.4083",PASS,"Random uniform init [-4/255,4/255], alpha=5/255, L_inf projection & [0,1] clip"
+TRAINABLE_WEIGHTS_UPDATE,Optimization,all 6 trainable tensors updated (delta > 0),"all_updated=True, min_delta=7.070e-04",PASS,4 unfrozen conv kernels + linear_head kernel/bias
+FROZEN_AND_BN_INVARIANCE,LayerFreezing,all deltas == 0.0,"c1=0.0, c14=0.0, bn_m=0.0, bn_v=0.0, bn16_m=0.0, bn16_v=0.0",PASS,All 121 BatchNorm layers and non-selected conv layers strictly invariant
+CHECKPOINT_SAVE_RELOAD_IDENTITY,Serialization,max_logit_diff < 1e-6,"max_logit_diff=0.00e+00, max_prob_diff=0.00e+00, gap_var=0.1271",PASS,save_weights -> build_corrected_model(full_weights_ckpt) exact match
+THROUGHPUT_30MIN_BUDGET,Resources,ModelC & ModelD est < 30 min,"C=2.63min (0.394s/b), D=13.78min (2.067s/b), RSS=3284.12MB",PASS,"Host RAM=8.0GB, 400 batches"
