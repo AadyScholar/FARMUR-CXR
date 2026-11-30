@@ -1,0 +1,27 @@
+{
+  "rule": "ModelE_pgd10_macro_roc_auc - ModelC_pgd10_macro_roc_auc >= 0.01 at eps in {1/255, 2/255}",
+  "checks": [
+    {
+      "epsilon_str": "1/255",
+      "epsilon_float": 0.00392156862745098,
+      "epsilon_tag": "eps1_255",
+      "modelE_pgd10_roc_auc": 0.03091793285346281,
+      "modelC_pgd10_roc_auc": 0.06196715146841526,
+      "delta_E_minus_C": -0.031049218614952453,
+      "threshold": 0.01,
+      "triggered": false
+    },
+    {
+      "epsilon_str": "2/255",
+      "epsilon_float": 0.00784313725490196,
+      "epsilon_tag": "eps2_255",
+      "modelE_pgd10_roc_auc": 0.026022913883778653,
+      "modelC_pgd10_roc_auc": 0.05367291790839392,
+      "delta_E_minus_C": -0.02765000402461527,
+      "threshold": 0.01,
+      "triggered": false
+    }
+  ],
+  "any_triggered": false,
+  "qualifying_eps_tags": []
+}

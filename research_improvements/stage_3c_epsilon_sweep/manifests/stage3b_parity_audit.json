@@ -1,0 +1,90 @@
+{
+  "models": {
+    "ModelA": {
+      "clean": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      },
+      "fgsm": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      },
+      "pgd10": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      }
+    },
+    "ModelB": {
+      "clean": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      },
+      "fgsm": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      },
+      "pgd10": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      }
+    },
+    "ModelC": {
+      "clean": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      },
+      "fgsm": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      },
+      "pgd10": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      }
+    },
+    "ModelD": {
+      "clean": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      },
+      "fgsm": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      },
+      "pgd10": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      }
+    },
+    "ModelE": {
+      "clean": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      },
+      "fgsm": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      },
+      "pgd10": {
+        "max_logit_diff": 0.0,
+        "max_prob_diff": 0.0,
+        "passed": true
+      }
+    }
+  },
+  "all_passed": true
+}

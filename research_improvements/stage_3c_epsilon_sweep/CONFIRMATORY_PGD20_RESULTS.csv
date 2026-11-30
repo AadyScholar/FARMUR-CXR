@@ -1,0 +1,3 @@
+status,epsilon_str,epsilon_tag,modelE_pgd10_roc_auc,modelC_pgd10_roc_auc,delta_E_minus_C,trigger_threshold,model_id,bce_loss,macro_roc_auc,macro_pr_auc,macro_f1_devopt,macro_brier,macro_ece,max_observed_linf
+NOT_TRIGGERED,1/255,eps1_255,0.03091793285346281,0.06196715146841526,-0.031049218614952453,0.01,N/A,,,,,,,
+NOT_TRIGGERED,2/255,eps2_255,0.026022913883778653,0.05367291790839392,-0.02765000402461527,0.01,N/A,,,,,,,
