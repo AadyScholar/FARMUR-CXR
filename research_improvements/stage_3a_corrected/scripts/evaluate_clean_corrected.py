@@ -49,6 +49,7 @@ from model_utils import (
     UNIV_05_THRESHOLDS,
     load_image_batch,
     build_corrected_model,
+    validated_logits_to_probs,
     evaluate_predictions,
     find_f1_thresholds
 )
@@ -68,7 +69,7 @@ def predict_cohort(model, paths: List[str], batch_size: int = 32) -> Tuple[np.nd
         lg = model(xb, training=False).numpy()
         logits_list.append(lg)
     logits = np.concatenate(logits_list, axis=0)
-    probs = tf.nn.sigmoid(logits).numpy()
+    probs = validated_logits_to_probs(logits, model=model)
     return logits, probs
 
 
@@ -204,7 +205,9 @@ def main():
             unfreeze_backbone=unfreeze,
             init_head_ckpt=init_h,
             full_weights_ckpt=full_ckpt,
-            model_name=f"{m_id}_CleanEval"
+            model_name=f"{m_id}_CleanEval",
+            stage_label=f"Stage3A-P0_CleanEval:{m_id}",
+            reference_model_id=m_id if m_id in ("ModelA", "ModelB") else None,
         )
         _, dp = predict_cohort(model, dev_paths)
         tl, tp = predict_cohort(model, test_paths)

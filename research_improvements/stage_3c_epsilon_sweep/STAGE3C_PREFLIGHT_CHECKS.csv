@@ -1,0 +1,11 @@
+check_id,description,expected,observed,status
+PRE-CKPT,Verify 5 frozen checkpoints & Stage 3B thresholds,All files exist with valid SHA256,"5 checkpoints hashed; threshold models=['ModelA', 'ModelB', 'ModelC', 'ModelD', 'ModelE']",PASS
+PRE-EPS0-ModelA,ModelA eps=0 clean parity vs Stage 3B (16 imgs),max_diff <= 1e-5,"max_logit_diff=0.00e+00, max_prob_diff=0.00e+00, t=0.53s",PASS
+PRE-EPS1-ModelA,ModelA attack bounds & ascent eps=1/255,Bounds & loss ascent,"clean=0.2902->fgsm=1.0300->pgd10=2.3344, linf=(0.003922,0.003922)<=eps(0.003922)",PASS
+PRE-EPS2-ModelA,ModelA attack bounds & ascent eps=2/255,Bounds & loss ascent,"clean=0.2902->fgsm=1.1629->pgd10=3.6829, linf=(0.007843,0.007843)<=eps(0.007843)",PASS
+PRE-EPS4-ModelA,ModelA attack bounds & ascent eps=4/255,Bounds & loss ascent,"clean=0.2902->fgsm=1.1350->pgd10=4.8776, linf=(0.015686,0.015686)<=eps(0.015686), 3B_fgsm_d=0.00e+00, 3B_pgd_d=0.00e+00",PASS
+PRE-EPS0-ModelE,ModelE eps=0 clean parity vs Stage 3B (16 imgs),max_diff <= 1e-5,"max_logit_diff=0.00e+00, max_prob_diff=0.00e+00, t=0.55s",PASS
+PRE-EPS1-ModelE,ModelE attack bounds & ascent eps=1/255,Bounds & loss ascent,"clean=0.2853->fgsm=0.8187->pgd10=1.9083, linf=(0.003922,0.003922)<=eps(0.003922)",PASS
+PRE-EPS2-ModelE,ModelE attack bounds & ascent eps=2/255,Bounds & loss ascent,"clean=0.2853->fgsm=0.8768->pgd10=3.1328, linf=(0.007843,0.007843)<=eps(0.007843)",PASS
+PRE-EPS4-ModelE,ModelE attack bounds & ascent eps=4/255,Bounds & loss ascent,"clean=0.2853->fgsm=0.8303->pgd10=4.2126, linf=(0.015686,0.015686)<=eps(0.015686), 3B_fgsm_d=0.00e+00, 3B_pgd_d=0.00e+00",PASS
+PRE-BENCH,5-batch Clean + FGSM + PGD-10 throughput & M1 resource check,Record exact timing & memory,"clean=0.55s/b (17.5s/500), atk=15.59s/b (498.7s/500), 1_model_all_eps=25.2m, 5_models_3_nonzero_eps=126.1m, RSS=2853.03MB/8.0GB, free_disk=97.97GB",PASS

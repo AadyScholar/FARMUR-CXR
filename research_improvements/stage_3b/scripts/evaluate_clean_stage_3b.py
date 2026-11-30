@@ -41,6 +41,7 @@ from model_utils import (
     UNIV_05_THRESHOLDS,
     load_image_batch,
     build_corrected_model,
+    validated_logits_to_probs,
     evaluate_predictions,
     find_f1_thresholds
 )
@@ -74,8 +75,7 @@ def predict_cohort_full_precision(model, paths: List[str], batch_size: int = 32)
         lg = model(xb, training=False).numpy().astype(np.float64)
         logits_list.append(lg)
     logits = np.concatenate(logits_list, axis=0)
-    # Numerically stable float64 sigmoid at full precision
-    probs = 1.0 / (1.0 + np.exp(-np.clip(logits, -60.0, 60.0)))
+    probs = validated_logits_to_probs(logits, model=model)
     return logits, probs
 
 
@@ -227,7 +227,9 @@ def main():
             unfreeze_backbone=unfreeze,
             init_head_ckpt=init_h,
             full_weights_ckpt=full_ckpt,
-            model_name=f"{m_id}_Stage3B_Clean"
+            model_name=f"{m_id}_Stage3B_Clean",
+            stage_label=f"Stage3B_Clean:{m_id}",
+            reference_model_id=m_id if m_id in ("ModelA", "ModelB") else None,
         )
         _, dp = predict_cohort_full_precision(model, dev_paths)
         tl, tp = predict_cohort_full_precision(model, test_paths)

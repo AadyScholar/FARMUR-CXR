@@ -47,6 +47,8 @@ from model_utils import (
     load_image_batch,
     build_corrected_model,
     build_gap_and_logit_model,
+    validated_bce_with_logits,
+    validated_logits_to_probs,
     compute_sha256
 )
 
@@ -85,10 +87,10 @@ def run_dev_diagnostics(
 
     gaps = np.concatenate(gaps_list, axis=0)
     clean_logits = np.concatenate(clean_logits_list, axis=0)
-    clean_probs = tf.nn.sigmoid(clean_logits).numpy()
+    clean_probs = validated_logits_to_probs(clean_logits, model=model)
 
     clean_loss = float(tf.reduce_mean(
-        tf.nn.sigmoid_cross_entropy_with_logits(labels=y_dev, logits=clean_logits)
+        validated_bce_with_logits(labels=y_dev, logits=clean_logits, model=model)
     ).numpy())
     clean_auc = float(np.mean([roc_auc_score(y_dev[:, c], clean_probs[:, c]) for c in range(len(CLASSES))]))
 
@@ -107,9 +109,9 @@ def run_dev_diagnostics(
                 x_pgd = pgd_iter_fn(x_pgd, xb, yb, eps_tf, alpha_tf)
             pgd_logits_list.append(model(x_pgd, training=False).numpy())
         pgd_logits = np.concatenate(pgd_logits_list, axis=0)
-        pgd_probs = tf.nn.sigmoid(pgd_logits).numpy()
+        pgd_probs = validated_logits_to_probs(pgd_logits, model=model)
         pgd_loss = float(tf.reduce_mean(
-            tf.nn.sigmoid_cross_entropy_with_logits(labels=y_dev[:n_pgd], logits=pgd_logits)
+            validated_bce_with_logits(labels=y_dev[:n_pgd], logits=pgd_logits, model=model)
         ).numpy())
         pgd_auc = float(np.mean([roc_auc_score(y_dev[:n_pgd, c], pgd_probs[:, c]) for c in range(len(CLASSES))]))
 
@@ -228,7 +230,7 @@ def main():
             with tf.GradientTape(watch_accessed_variables=False) as tx:
                 tx.watch(x_adv)
                 lg_in = model(x_adv, training=False)
-                loss_in = tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(labels=y, logits=lg_in))
+                loss_in = tf.reduce_mean(validated_bce_with_logits(labels=y, logits=lg_in, model=model))
             gx = tx.gradient(loss_in, x_adv)
             x_adv = x_adv + alpha_pgd5_tf * tf.sign(gx)
             x_adv = tf.clip_by_value(x_adv, x - eps_tf, x + eps_tf)
@@ -239,8 +241,8 @@ def main():
         with tf.GradientTape() as tw:
             gap_b, logits_clean = diag_model(x, training=False)
             logits_adv = model(x_adv, training=False)
-            loss_clean = tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(labels=y, logits=logits_clean))
-            loss_adv = tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(labels=y, logits=logits_adv))
+            loss_clean = tf.reduce_mean(validated_bce_with_logits(labels=y, logits=logits_clean, model=model))
+            loss_adv = tf.reduce_mean(validated_bce_with_logits(labels=y, logits=logits_adv, model=model))
             total_loss = 0.5 * loss_clean + 0.5 * loss_adv
 
         grads = tw.gradient(total_loss, all_trainable_vars)
@@ -251,7 +253,7 @@ def main():
 
         backbone_gn = tf.linalg.global_norm(grads_conv)
         head_gn = tf.linalg.global_norm(grads_head)
-        probs = tf.nn.sigmoid(logits_clean)
+        probs = validated_logits_to_probs(logits_clean, model=model, as_numpy=False)
         gap_mean = tf.reduce_mean(gap_b)
         gap_var = tf.reduce_mean(tf.math.reduce_variance(gap_b, axis=0))
         sat_low = tf.reduce_mean(tf.cast(probs < 0.01, tf.float32))
@@ -272,7 +274,7 @@ def main():
         with tf.GradientTape(watch_accessed_variables=False) as tape:
             tape.watch(x_adv)
             lg = model(x_adv, training=False)
-            loss = tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(labels=y, logits=lg))
+            loss = tf.reduce_mean(validated_bce_with_logits(labels=y, logits=lg, model=model))
         g = tape.gradient(loss, x_adv)
         x_next = x_adv + alpha * tf.sign(g)
         x_next = tf.clip_by_value(x_next, x_orig - eps, x_orig + eps)

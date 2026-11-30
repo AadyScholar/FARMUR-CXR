@@ -43,6 +43,8 @@ from model_utils import (
     PGD_ALPHA,
     load_image_batch,
     build_corrected_model,
+    validated_bce_with_logits,
+    validated_logits_to_probs,
     evaluate_predictions
 )
 
@@ -101,7 +103,7 @@ def evaluate_model_adversarial(model, df_subset: pd.DataFrame, batch_size: int =
         with tf.GradientTape(watch_accessed_variables=False) as tape:
             tape.watch(x)
             lg = model(x, training=False)
-            loss_c = tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(labels=y, logits=lg))
+            loss_c = tf.reduce_mean(validated_bce_with_logits(labels=y, logits=lg, model=model))
         grad = tape.gradient(loss_c, x)
         x_adv = tf.clip_by_value(x + eps_tf * tf.sign(grad), x - eps_tf, x + eps_tf)
         x_adv = tf.clip_by_value(x_adv, 0.0, 1.0)
@@ -114,7 +116,7 @@ def evaluate_model_adversarial(model, df_subset: pd.DataFrame, batch_size: int =
         with tf.GradientTape(watch_accessed_variables=False) as tape:
             tape.watch(x_adv)
             lg = model(x_adv, training=False)
-            loss = tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(labels=y, logits=lg))
+            loss = tf.reduce_mean(validated_bce_with_logits(labels=y, logits=lg, model=model))
         grad = tape.gradient(loss, x_adv)
         x_next = x_adv + alpha_tf * tf.sign(grad)
         x_next = tf.clip_by_value(x_next, x_orig - eps_tf, x_orig + eps_tf)
@@ -157,9 +159,9 @@ def evaluate_model_adversarial(model, df_subset: pd.DataFrame, batch_size: int =
     f_lg = np.concatenate(fgsm_logits, axis=0)
     p_lg = np.concatenate(pgd_logits, axis=0)
 
-    c_loss = float(tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(labels=y_true, logits=c_lg.astype(np.float32))).numpy())
-    f_loss = float(tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(labels=y_true, logits=f_lg.astype(np.float32))).numpy())
-    p_loss = float(tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(labels=y_true, logits=p_lg.astype(np.float32))).numpy())
+    c_loss = float(tf.reduce_mean(validated_bce_with_logits(labels=y_true, logits=c_lg.astype(np.float32), model=model)).numpy())
+    f_loss = float(tf.reduce_mean(validated_bce_with_logits(labels=y_true, logits=f_lg.astype(np.float32), model=model)).numpy())
+    p_loss = float(tf.reduce_mean(validated_bce_with_logits(labels=y_true, logits=p_lg.astype(np.float32), model=model)).numpy())
 
     assert p_loss > c_loss, f"Expected PGD-10 gradient ascent (pgd_loss={p_loss} <= clean_loss={c_loss})"
 
@@ -187,7 +189,7 @@ def run_pgd20_3restart(model, df_sub: pd.DataFrame, batch_size: int = 16) -> Dic
         with tf.GradientTape(watch_accessed_variables=False) as tape:
             tape.watch(x_adv)
             lg = model(x_adv, training=False)
-            loss = tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(labels=y, logits=lg))
+            loss = tf.reduce_mean(validated_bce_with_logits(labels=y, logits=lg, model=model))
         grad = tape.gradient(loss, x_adv)
         x_next = x_adv + alpha_tf * tf.sign(grad)
         x_next = tf.clip_by_value(x_next, x_orig - eps_tf, x_orig + eps_tf)
@@ -211,7 +213,7 @@ def run_pgd20_3restart(model, df_sub: pd.DataFrame, batch_size: int = 16) -> Dic
                 x_pgd = pgd_iter(x_pgd, xb, yb)
             lg_r = model(x_pgd, training=False).numpy().astype(np.float64)
             sample_losses = tf.reduce_mean(
-                tf.nn.sigmoid_cross_entropy_with_logits(labels=yb, logits=lg_r.astype(np.float32)), axis=1
+                validated_bce_with_logits(labels=yb, logits=lg_r.astype(np.float32), model=model), axis=1
             ).numpy().astype(np.float64)
             mask = sample_losses > worst_losses[start:end]
             worst_losses[start:end][mask] = sample_losses[mask]
@@ -340,11 +342,13 @@ def main():
                 unfreeze_backbone=unfreeze,
                 init_head_ckpt=init_h,
                 full_weights_ckpt=full_ckpt,
-                model_name=f"{m_id}_Stage3B_Adv"
+                model_name=f"{m_id}_Stage3B_Adv",
+                stage_label=f"Stage3B_Adv:{m_id}",
+                reference_model_id=m_id if m_id in ("ModelA", "ModelB") else None,
             )
             res = evaluate_model_adversarial(model, df_subset, batch_size=16)
-            clean_probs = full_precision_sigmoid(res["clean_logits"])
-            pgd_probs = full_precision_sigmoid(res["pgd_logits"])
+            clean_probs = validated_logits_to_probs(res["clean_logits"], model=model)
+            pgd_probs = validated_logits_to_probs(res["pgd_logits"], model=model)
             clean_auc = float(np.mean([roc_auc_score(y_true[:, c], clean_probs[:, c]) for c in range(5)]))
             pgd_auc = float(np.mean([roc_auc_score(y_true[:, c], pgd_probs[:, c]) for c in range(5)]))
 
@@ -401,9 +405,9 @@ def main():
             l_clean = c_data["clean_logits"].astype(np.float64)
             l_fgsm = c_data["fgsm_logits"].astype(np.float64)
             l_pgd = c_data["pgd_logits"].astype(np.float64)
-            p_clean = full_precision_sigmoid(l_clean)
-            p_fgsm = full_precision_sigmoid(l_fgsm)
-            p_pgd = full_precision_sigmoid(l_pgd)
+            p_clean = validated_logits_to_probs(l_clean)
+            p_fgsm = validated_logits_to_probs(l_fgsm)
+            p_pgd = validated_logits_to_probs(l_pgd)
             clean_loss = float(c_data["clean_loss"][0])
             fgsm_loss = float(c_data["fgsm_loss"][0])
             pgd_loss = float(c_data["pgd_loss"][0])
@@ -476,7 +480,7 @@ def main():
             if int(c_data["has_pgd20"][0]) == 1:
                 n20 = int(c_data["pgd20_n"][0])
                 l20 = c_data["pgd20_logits"].astype(np.float64)
-                p20 = full_precision_sigmoid(l20)
+                p20 = validated_logits_to_probs(l20)
                 y20 = y_true[:n20]
                 loss20 = float(c_data["pgd20_loss"][0])
                 ev20_dev = evaluate_predictions(p20, y20, th_dev)

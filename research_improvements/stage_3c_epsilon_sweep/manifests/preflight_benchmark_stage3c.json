@@ -1,0 +1,59 @@
+{
+  "system": {
+    "total_ram_gb": 8.0,
+    "process_rss_mb": 2853.03,
+    "free_disk_gb": 97.97
+  },
+  "checkpoints": {
+    "ModelA": {
+      "path": "checkpoints/b2/b2_b_seed42_step23880.weights.h5",
+      "bytes": 31512,
+      "sha256": "d4ff77a06bc20604c198687508171faac4e4d65d14559ae8da8eab8da1c84628"
+    },
+    "ModelB": {
+      "path": "checkpoints/b4_corrected/b4_corrected_seed42_final.weights.h5",
+      "bytes": 27044,
+      "sha256": "b1176d8042fff97dfe563686a3fe6442c5d0b8c9bf7524b25a874d186cd0470c"
+    },
+    "ModelC": {
+      "path": "research_improvements/stage_3a_corrected/checkpoints/model_C_corrected_seed42_final.weights.h5",
+      "bytes": 29213608,
+      "sha256": "461af115fe3c475a2a9d8ca577c7b91509be9926b662277995518c444a48b276"
+    },
+    "ModelD": {
+      "path": "research_improvements/stage_3a_corrected/checkpoints/model_D_corrected_seed42_final.weights.h5",
+      "bytes": 29213608,
+      "sha256": "f491c2bd76af7127cce6076f5af2f8425e05ae15760ac185405a0bfc55091af9"
+    },
+    "ModelE": {
+      "path": "research_improvements/stage_3b/checkpoints/model_E_seed42_selected.weights.h5",
+      "bytes": 29213608,
+      "sha256": "d34e0f46a14d22a8664977b3754eaa6765ac7d35ffd6cbf97f4abd03a9fadac5"
+    }
+  },
+  "n_bench_batches": 5,
+  "batch_size": 16,
+  "batches_per_500": 32,
+  "clean_batch_times_sec": [
+    0.57,
+    0.5207,
+    0.5547,
+    0.5256,
+    0.5573
+  ],
+  "attack_batch_times_sec": [
+    15.2818,
+    15.5858,
+    15.7505,
+    15.6213,
+    15.686
+  ],
+  "mean_sec_per_clean_batch": 0.5457,
+  "mean_sec_per_attack_batch": 15.5851,
+  "projected_sec_clean_500_per_model": 17.46,
+  "projected_sec_one_eps_500_per_model": 498.72,
+  "projected_min_one_model_all_eps": 25.23,
+  "projected_min_5models_3nonzero_eps_plus_clean": 126.14,
+  "projected_min_5models_only_1_2_255_plus_clean": 84.58,
+  "exceeds_30min_gate": true
+}
