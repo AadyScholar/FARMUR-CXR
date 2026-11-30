@@ -1,0 +1,32 @@
+{
+  "model_id": "ModelD_Corrected",
+  "model_type": "D",
+  "seed": 42,
+  "objective": "Stage 2B Fast-AT (eps=4/255, alpha=5/255, rand init)",
+  "optimizer": "legacy.RMSprop",
+  "head_lr": 0.0001,
+  "backbone_lr": 1e-05,
+  "trainable_params": 328709,
+  "epochs": 2,
+  "total_steps": 400,
+  "training_step_sum_sec": 960.99,
+  "total_runtime_sec": 1342.34,
+  "total_runtime_min": 22.37,
+  "peak_rss_mb": 3952.95,
+  "initial_batch_loss": 0.812196,
+  "final_batch_loss": 0.728132,
+  "final_dev_clean_roc_auc": 0.695291,
+  "final_dev_pgd10_roc_auc": 0.023103,
+  "final_dev_logit_std": 1.089119,
+  "final_dev_gap_feat_var": 0.149346,
+  "final_checkpoint": "research_improvements/stage_3a_corrected/checkpoints/model_D_corrected_seed42_final.weights.h5",
+  "final_checkpoint_sha256": "f491c2bd76af7127cce6076f5af2f8425e05ae15760ac185405a0bfc55091af9",
+  "param_deltas": {
+    "conv5_block15_1_conv/kernel:0": 0.16341611742973328,
+    "conv5_block15_2_conv/kernel:0": 0.10857556760311127,
+    "conv5_block16_1_conv/kernel:0": 0.18271073698997498,
+    "conv5_block16_2_conv/kernel:0": 0.12578268349170685,
+    "linear_head/kernel:0": 0.39867842197418213,
+    "linear_head/bias:0": 0.003969509620219469
+  }
+}

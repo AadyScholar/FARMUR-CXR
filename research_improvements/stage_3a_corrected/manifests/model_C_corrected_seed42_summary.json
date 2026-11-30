@@ -1,0 +1,31 @@
+{
+  "model_id": "ModelC_Corrected",
+  "model_type": "C",
+  "seed": 42,
+  "objective": "Standard BCE",
+  "optimizer": "legacy.RMSprop",
+  "head_lr": 0.0001,
+  "backbone_lr": 1e-05,
+  "trainable_params": 328709,
+  "epochs": 2,
+  "total_steps": 400,
+  "total_runtime_sec": 1553.1,
+  "total_runtime_min": 25.89,
+  "peak_rss_mb": 4179.36,
+  "initial_batch_loss": 0.337685,
+  "final_batch_loss": 0.432789,
+  "final_dev_clean_roc_auc": 0.718475,
+  "final_dev_pgd10_roc_auc": 0.046435,
+  "final_dev_logit_std": 1.467965,
+  "final_dev_gap_feat_var": 0.157262,
+  "final_checkpoint": "research_improvements/stage_3a_corrected/checkpoints/model_C_corrected_seed42_final.weights.h5",
+  "final_checkpoint_sha256": "461af115fe3c475a2a9d8ca577c7b91509be9926b662277995518c444a48b276",
+  "param_deltas": {
+    "conv5_block15_1_conv/kernel:0": 0.06582596153020859,
+    "conv5_block15_2_conv/kernel:0": 0.04440870136022568,
+    "conv5_block16_1_conv/kernel:0": 0.06762184202671051,
+    "conv5_block16_2_conv/kernel:0": 0.04628641903400421,
+    "linear_head/kernel:0": 0.10622864961624146,
+    "linear_head/bias:0": 0.0014935560757294297
+  }
+}
