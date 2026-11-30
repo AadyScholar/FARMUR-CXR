@@ -1,0 +1,9 @@
+model_id,cohort,metric,mean,sd,ci_95_lower,ci_95_upper
+ModelA,"Internal Core Test (N=2,002)",Macro ROC-AUC,0.705874,0.009059,0.688384,0.723316
+ModelB,"Internal Core Test (N=2,002)",Macro ROC-AUC,0.705285,0.009229,0.687371,0.72231
+ModelC,"Internal Core Test (N=2,002)",Macro ROC-AUC,0.665953,0.009159,0.647488,0.683939
+ModelD,"Internal Core Test (N=2,002)",Macro ROC-AUC,0.5,0.0,0.5,0.5
+ModelA,CheXpert Expert Validation (N=202),Macro ROC-AUC,0.771035,0.017564,0.735023,0.802911
+ModelB,CheXpert Expert Validation (N=202),Macro ROC-AUC,0.777976,0.017538,0.742294,0.811466
+ModelC,CheXpert Expert Validation (N=202),Macro ROC-AUC,0.778236,0.018396,0.740975,0.813252
+ModelD,CheXpert Expert Validation (N=202),Macro ROC-AUC,0.5,0.0,0.5,0.5

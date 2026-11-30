@@ -1,0 +1,9 @@
+model_id,model_name,cohort,macro_roc_auc,macro_pr_auc,macro_f1_univ05,macro_f1_devopt,macro_sensitivity_devopt,macro_specificity_devopt,macro_brier,macro_ece,auc_ci_lower,auc_ci_upper
+ModelA,Frozen DenseNet-121 + BCE (B2-B Baseline),"Internal Core Test (N=2,002)",0.706149,0.388206,0.356443,0.356443,1.0,0.0,0.267344,0.326294,0.688384,0.723316
+ModelB,Frozen DenseNet-121 + Fast-AT (Stage 2C),"Internal Core Test (N=2,002)",0.705514,0.383944,0.356443,0.356443,1.0,0.0,0.271762,0.329722,0.687371,0.72231
+ModelC,Unfrozen DenseNet-121 + BCE (Stage 3A),"Internal Core Test (N=2,002)",0.666255,0.356368,0.356443,0.374069,0.969947,0.10016,0.249627,0.286301,0.647488,0.683939
+ModelD,Unfrozen DenseNet-121 + Fast-AT (Stage 3A),"Internal Core Test (N=2,002)",0.5,0.227872,0.356443,0.356443,1.0,0.0,0.25,0.272128,0.5,0.5
+ModelA,Frozen DenseNet-121 + BCE (B2-B Baseline),CheXpert Expert Validation (N=202),0.770621,0.533985,0.426605,0.426605,1.0,0.0,0.260204,0.272683,0.735023,0.802911
+ModelB,Frozen DenseNet-121 + Fast-AT (Stage 2C),CheXpert Expert Validation (N=202),0.777638,0.552885,0.426605,0.426605,1.0,0.0,0.262801,0.284678,0.742294,0.811466
+ModelC,Unfrozen DenseNet-121 + BCE (Stage 3A),CheXpert Expert Validation (N=202),0.777855,0.563773,0.426605,0.458075,0.965625,0.128986,0.249441,0.239584,0.740975,0.813252
+ModelD,Unfrozen DenseNet-121 + Fast-AT (Stage 3A),CheXpert Expert Validation (N=202),0.5,0.276238,0.426605,0.426605,1.0,0.0,0.25,0.223762,0.5,0.5

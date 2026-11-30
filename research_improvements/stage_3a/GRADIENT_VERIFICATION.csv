@@ -1,0 +1,9 @@
+component,shape,norm,max_abs,is_finite,is_zero,status
+Input Images (pixel-space),"[16, 224, 224, 3]",0.126218,0.003952,True,False,PASS
+conv5_block15_1_conv/kernel:0,"[1, 1, 960, 128]",0.237576,0.01641,True,False,PASS
+conv5_block15_2_conv/kernel:0,"[3, 3, 128, 32]",0.121476,0.010726,True,False,PASS
+conv5_block16_1_conv/kernel:0,"[1, 1, 992, 128]",0.317326,0.018995,True,False,PASS
+conv5_block16_2_conv/kernel:0,"[3, 3, 128, 32]",0.128717,0.008587,True,False,PASS
+dense/kernel:0,"[1024, 5]",0.398626,0.061248,True,False,PASS
+dense/bias:0,[5],0.014639,0.010594,True,False,PASS
+conv5_block14_2_conv/kernel:0 (FROZEN),"[3, 3, 128, 32]",0.060765426605939865,0.004138878080993891,True,True,PASS
