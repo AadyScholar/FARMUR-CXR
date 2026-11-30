@@ -1,0 +1,11 @@
+model_id,model_name,metric,internal_test_mean_2002,internal_test_sd_2002,expert_valid_mean_202,expert_valid_sd_202,domain_difference_expert_minus_internal,interpretation
+ModelA,B2-B Baseline,Macro ROC-AUC,0.7054,0.001875,0.770437,0.00667,0.065037,"Discrimination is higher (+0.065 AUC) under expert consensus labels; difference reflects joint impact of cleaner labels, cohort curation, and enriched prevalence."
+ModelA,B2-B Baseline,Macro PR-AUC,0.38604,0.001798,0.536353,0.01342,0.150313,PR-AUC is markedly higher on expert cohort due to higher positive prevalence and cleaner consensus annotations.
+ModelA,B2-B Baseline,Macro F1 (Univ 0.50),0.347,0.0041,0.199657,0.030662,-0.147343,"Universal threshold 0.50 fails severely on both cohorts, demonstrating severe sensitivity collapse due to class imbalance."
+ModelA,B2-B Baseline,Macro F1 (Dev-Opt),0.44136,0.003012,0.565759,0.002897,0.124399,F1 increases from ~0.44 to ~0.57 when operating at development-optimized decision thresholds.
+ModelA,B2-B Baseline,Macro ECE (10 bins),0.0543,0.021731,0.109874,0.008991,0.055574,Expected calibration error increases on expert cohort due to baseline uncalibrated probabilities.
+ModelB,Corrected Fast-AT,Macro ROC-AUC,0.7053,0.001557,0.777411,0.006075,0.072111,"Discrimination is higher (+0.072 AUC) under expert consensus labels; difference reflects joint impact of cleaner labels, cohort curation, and enriched prevalence."
+ModelB,Corrected Fast-AT,Macro PR-AUC,0.38302,0.001145,0.546778,0.014228,0.163758,PR-AUC is markedly higher on expert cohort due to higher positive prevalence and cleaner consensus annotations.
+ModelB,Corrected Fast-AT,Macro F1 (Univ 0.50),0.3395,0.0039,0.159604,0.02353,-0.179896,"Universal threshold 0.50 fails severely on both cohorts, demonstrating severe sensitivity collapse due to class imbalance."
+ModelB,Corrected Fast-AT,Macro F1 (Dev-Opt),0.43986,0.00323,0.569519,0.009973,0.129659,F1 increases from ~0.44 to ~0.57 when operating at development-optimized decision thresholds.
+ModelB,Corrected Fast-AT,Macro ECE (10 bins),0.03056,0.003629,0.099369,0.002515,0.068809,Fast-AT achieves lower calibration error than baseline on both cohorts.
