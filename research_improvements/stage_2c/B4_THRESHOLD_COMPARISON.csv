@@ -1,0 +1,8 @@
+comparison,model,macro_roc_auc,macro_pr_auc,macro_f1,macro_sensitivity,macro_specificity,macro_ece,macro_brier,thresholds
+1. Universal Threshold (0.50),Model A (Baseline),0.7061,0.3882,0.193,0.1665,0.9381,0.0384,0.1451,"[0.5, 0.5, 0.5, 0.5, 0.5]"
+1. Universal Threshold (0.50),Model B (Fast-AT),0.7055,0.3839,0.1865,0.1403,0.9522,0.0316,0.1444,"[0.5, 0.5, 0.5, 0.5, 0.5]"
+2. Common B5 Thresholds,Model A (Baseline),0.7061,0.3882,0.4414,0.68,0.6118,0.0384,0.1451,"[0.24, 0.12, 0.075, 0.21, 0.345]"
+2. Common B5 Thresholds,Model B (Fast-AT),0.7055,0.3839,0.4271,0.7792,0.5051,0.0316,0.1444,"[0.24, 0.12, 0.075, 0.21, 0.345]"
+3. Model-Specific Dev-Optimized,Model A (Baseline),0.7061,0.3882,0.4414,0.68,0.6118,0.0384,0.1451,"[0.24, 0.12, 0.075, 0.21, 0.345]"
+3. Model-Specific Dev-Optimized,Model B (Fast-AT),0.7055,0.3839,0.441,0.694,0.5998,0.0316,0.1444,"[0.23, 0.22, 0.09, 0.295, 0.27]"
+3b. Model B Sensitivity >= 0.80,Model B (Fast-AT),0.7055,0.3839,0.437,0.8196,0.4894,0.0316,0.1444,"[0.245, 0.14, 0.045, 0.27, 0.315]"
